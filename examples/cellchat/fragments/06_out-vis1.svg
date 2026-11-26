@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 798 760">
+<g id="out-vis1" data-ai-layer="Output">
+  <rect id="out-vis1-r1" x="402.00" y="102.00" width="318.00" height="30.00" fill="#a9dfb0"/>
+  <text id="out-vis1-t2" x="561.00" y="115.00" font-family="Arial" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#111">Visualization</text>
+  <text id="out-vis1-t3" x="561.00" y="127.08" font-family="Arial" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#111">(Steps 9-11; 35)</text>
+  <rect id="out-vis1-r4" x="417.00" y="136.00" width="52.00" height="12.00" fill="#e8e8e8"/>
+  <text id="out-vis1-t5" x="443.00" y="144.60" font-family="Arial" font-size="8" font-weight="normal" text-anchor="middle" fill="#111">Circle plot</text>
+  <rect id="out-vis1-r6" x="517.00" y="136.00" width="66.00" height="12.00" fill="#e8e8e8"/>
+  <text id="out-vis1-t7" x="550.00" y="144.60" font-family="Arial" font-size="8" font-weight="normal" text-anchor="middle" fill="#111">Hierarchy plot</text>
+  <rect id="out-vis1-r8" x="644.00" y="136.00" width="66.00" height="12.00" fill="#e8e8e8"/>
+  <text id="out-vis1-t9" x="677.00" y="144.60" font-family="Arial" font-size="8" font-weight="normal" text-anchor="middle" fill="#111">Chord diagram</text>
+  <path id="out-vis1-p10" d="M474,196 Q440,185 405,196" fill="none" stroke="#e5383b" stroke-width="7" opacity="0.75" stroke-linecap="round"/>
+  <path id="out-vis1-p11" d="M474,196 Q452,205 421,230" fill="none" stroke="#e5383b" stroke-width="5" opacity="0.75" stroke-linecap="round"/>
+  <path id="out-vis1-p12" d="M474,196 Q462,210 457,230" fill="none" stroke="#e5383b" stroke-width="3" opacity="0.75" stroke-linecap="round"/>
+  <path id="out-vis1-p13" d="M474,196 Q447,178 421,163" fill="none" stroke="#e5383b" stroke-width="2.5" opacity="0.75" stroke-linecap="round"/>
+  <path id="out-vis1-p14" d="M457,163 Q430,178 405,196" fill="none" stroke="#6f9fd8" stroke-width="3" opacity="0.75" stroke-linecap="round"/>
+  <path id="out-vis1-p15" d="M457,163 Q440,195 421,230" fill="none" stroke="#6f9fd8" stroke-width="2.5" opacity="0.75" stroke-linecap="round"/>
+  <path id="out-vis1-p16" d="M457,163 Q440,158 421,163" fill="none" stroke="#a8c8ec" stroke-width="1.5" opacity="0.75" stroke-linecap="round"/>
+  <path id="out-vis1-p17" d="M457,163 Q462,195 457,230" fill="none" stroke="#6f9fd8" stroke-width="2" opacity="0.75" stroke-linecap="round"/>
+  <circle id="out-vis1-c18" cx="474.00" cy="196.00" r="6.00" fill="#e5383b"/>
+  <text id="out-vis1-t19" x="481.00" y="193.00" font-family="Arial" font-size="7" font-weight="normal" text-anchor="middle" fill="#222">C1</text>
+  <circle id="out-vis1-c20" cx="457.00" cy="163.00" r="2.60" fill="#3a7dc2"/>
+  <text id="out-vis1-t21" x="455.00" y="159.00" font-family="Arial" font-size="7" font-weight="normal" text-anchor="middle" fill="#222">C2</text>
+  <circle id="out-vis1-c22" cx="421.00" cy="163.00" r="2.60" fill="#4caf50"/>
+  <text id="out-vis1-t23" x="415.00" y="160.00" font-family="Arial" font-size="7" font-weight="normal" text-anchor="middle" fill="#222">C3</text>
+  <circle id="out-vis1-c24" cx="405.00" cy="196.00" r="2.60" fill="#9b59b6"/>
+  <text id="out-vis1-t25" x="402.00" y="191.00" font-family="Arial" font-size="7" font-weight="normal" text-anchor="middle" fill="#222">C4</text>
+  <circle id="out-vis1-c26" cx="421.00" cy="230.00" r="2.60" fill="#f39c12"/>
+  <text id="out-vis1-t27" x="419.00" y="239.00" font-family="Arial" font-size="7" font-weight="normal" text-anchor="middle" fill="#222">C5</text>
+  <circle id="out-vis1-c28" cx="457.00" cy="230.00" r="2.60" fill="#f28cc4"/>
+  <text id="out-vis1-t29" x="460.00" y="239.00" font-family="Arial" font-size="7" font-weight="normal" text-anchor="middle" fill="#222">C6</text>
+  <text id="out-vis1-t30" x="522.00" y="154.00" font-family="Arial" font-size="5.5" font-weight="normal" text-anchor="middle" fill="#222">Signaling to C1/C2/C3</text>
+  <path id="out-vis1-p31" d="M499,160 v-3 h46 v3 M522,157 v-1.5" fill="none" stroke="#111" stroke-width="0.5"/>
+  <text id="out-vis1-t32" x="501.00" y="168.00" font-family="Arial" font-size="5.3" font-weight="normal" text-anchor="middle" fill="#d6338c">Autocrine</text>
+  <text id="out-vis1-t33" x="501.00" y="175.00" font-family="Arial" font-size="5.3" font-weight="normal" text-anchor="middle" fill="#d6338c">Source</text>
+  <text id="out-vis1-t34" x="522.00" y="175.00" font-family="Arial" font-size="5.3" font-weight="normal" text-anchor="middle" fill="#111">Target</text>
+  <text id="out-vis1-t35" x="543.00" y="168.00" font-family="Arial" font-size="5.3" font-weight="normal" text-anchor="middle" fill="#16a085">Paracrine</text>
+  <text id="out-vis1-t36" x="543.00" y="175.00" font-family="Arial" font-size="5.3" font-weight="normal" text-anchor="middle" fill="#16a085">Source</text>
+  <line id="out-vis1-l37" x1="495.00" y1="179.00" x2="520.00" y2="179.00" stroke="#d6338c" stroke-width="0.8"/>
+  <line id="out-vis1-l38" x1="524.00" y1="179.00" x2="549.00" y2="179.00" stroke="#16a085" stroke-width="0.8"/>
+  <path id="out-vis1-p39" d="M520,176.5 l2.5,2.5 l-2.5,2.5 Z" fill="#d6338c"/>
+  <path id="out-vis1-p40" d="M524,176.5 l-2.5,2.5 l2.5,2.5 Z" fill="#16a085"/>
+  <line id="out-vis1-l41" x1="501.00" y1="188.00" x2="522.00" y2="236.00" stroke="#e5383b" stroke-width="1.2"/>
+  <line id="out-vis1-l42" x1="501.00" y1="212.00" x2="522.00" y2="236.00" stroke="#6f9fd8" stroke-width="0.8"/>
+  <circle id="out-vis1-c43" cx="501.00" cy="188.00" r="4.50" fill="#e5383b"/>
+  <text id="out-vis1-t44" x="492.00" y="190.50" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="end" fill="#222">C1</text>
+  <circle id="out-vis1-c45" cx="522.00" cy="188.00" r="3.38" fill="#fff" stroke="#e5383b" stroke-width="1.4"/>
+  <circle id="out-vis1-c46" cx="501.00" cy="212.00" r="2.20" fill="#3a7dc2"/>
+  <text id="out-vis1-t47" x="492.00" y="214.50" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="end" fill="#222">C2</text>
+  <circle id="out-vis1-c48" cx="522.00" cy="212.00" r="1.65" fill="#fff" stroke="#3a7dc2" stroke-width="1.4"/>
+  <circle id="out-vis1-c49" cx="501.00" cy="236.00" r="1.80" fill="#4caf50"/>
+  <text id="out-vis1-t50" x="492.00" y="238.50" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="end" fill="#222">C3</text>
+  <circle id="out-vis1-c51" cx="522.00" cy="236.00" r="1.35" fill="#fff" stroke="#4caf50" stroke-width="1.4"/>
+  <circle id="out-vis1-c52" cx="543.00" cy="188.00" r="1.80" fill="#9b59b6"/>
+  <text id="out-vis1-t53" x="548.00" y="190.50" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="start" fill="#222">C4</text>
+  <circle id="out-vis1-c54" cx="543.00" cy="212.00" r="1.80" fill="#f39c12"/>
+  <text id="out-vis1-t55" x="548.00" y="214.50" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="start" fill="#222">C5</text>
+  <circle id="out-vis1-c56" cx="543.00" cy="236.00" r="3.00" fill="#f28cc4"/>
+  <text id="out-vis1-t57" x="548.00" y="238.50" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="start" fill="#222">C6</text>
+  <text id="out-vis1-t58" x="600.00" y="154.00" font-family="Arial" font-size="5.5" font-weight="normal" text-anchor="middle" fill="#222">Signaling to C4/C5/C6</text>
+  <path id="out-vis1-p59" d="M577,160 v-3 h46 v3 M600,157 v-1.5" fill="none" stroke="#111" stroke-width="0.5"/>
+  <text id="out-vis1-t60" x="579.00" y="168.00" font-family="Arial" font-size="5.3" font-weight="normal" text-anchor="middle" fill="#16a085">Paracrine</text>
+  <text id="out-vis1-t61" x="579.00" y="175.00" font-family="Arial" font-size="5.3" font-weight="normal" text-anchor="middle" fill="#16a085">Source</text>
+  <text id="out-vis1-t62" x="600.00" y="175.00" font-family="Arial" font-size="5.3" font-weight="normal" text-anchor="middle" fill="#111">Target</text>
+  <text id="out-vis1-t63" x="621.00" y="168.00" font-family="Arial" font-size="5.3" font-weight="normal" text-anchor="middle" fill="#d6338c">Autocrine</text>
+  <text id="out-vis1-t64" x="621.00" y="175.00" font-family="Arial" font-size="5.3" font-weight="normal" text-anchor="middle" fill="#d6338c">Source</text>
+  <line id="out-vis1-l65" x1="573.00" y1="179.00" x2="598.00" y2="179.00" stroke="#16a085" stroke-width="0.8"/>
+  <line id="out-vis1-l66" x1="602.00" y1="179.00" x2="627.00" y2="179.00" stroke="#d6338c" stroke-width="0.8"/>
+  <path id="out-vis1-p67" d="M598,176.5 l2.5,2.5 l-2.5,2.5 Z" fill="#16a085"/>
+  <path id="out-vis1-p68" d="M602,176.5 l-2.5,2.5 l2.5,2.5 Z" fill="#d6338c"/>
+  <line id="out-vis1-l69" x1="579.00" y1="188.00" x2="600.00" y2="188.00" stroke="#e5383b" stroke-width="5"/>
+  <line id="out-vis1-l70" x1="579.00" y1="188.00" x2="600.00" y2="236.00" stroke="#e5383b" stroke-width="4"/>
+  <line id="out-vis1-l71" x1="579.00" y1="188.00" x2="600.00" y2="212.00" stroke="#f19c9c" stroke-width="2"/>
+  <line id="out-vis1-l72" x1="579.00" y1="212.00" x2="600.00" y2="188.00" stroke="#6f9fd8" stroke-width="1.5"/>
+  <line id="out-vis1-l73" x1="579.00" y1="212.00" x2="600.00" y2="236.00" stroke="#6f9fd8" stroke-width="1"/>
+  <line id="out-vis1-l74" x1="579.00" y1="236.00" x2="600.00" y2="212.00" stroke="#6f9fd8" stroke-width="0.8"/>
+  <circle id="out-vis1-c75" cx="579.00" cy="188.00" r="4.50" fill="#e5383b"/>
+  <text id="out-vis1-t76" x="570.00" y="190.50" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="end" fill="#222">C1</text>
+  <circle id="out-vis1-c77" cx="600.00" cy="188.00" r="3.38" fill="#fff" stroke="#e5383b" stroke-width="1.4"/>
+  <circle id="out-vis1-c78" cx="579.00" cy="212.00" r="2.20" fill="#3a7dc2"/>
+  <text id="out-vis1-t79" x="570.00" y="214.50" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="end" fill="#222">C2</text>
+  <circle id="out-vis1-c80" cx="600.00" cy="212.00" r="1.65" fill="#fff" stroke="#3a7dc2" stroke-width="1.4"/>
+  <circle id="out-vis1-c81" cx="579.00" cy="236.00" r="1.80" fill="#4caf50"/>
+  <text id="out-vis1-t82" x="570.00" y="238.50" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="end" fill="#222">C3</text>
+  <circle id="out-vis1-c83" cx="600.00" cy="236.00" r="1.35" fill="#fff" stroke="#4caf50" stroke-width="1.4"/>
+  <circle id="out-vis1-c84" cx="621.00" cy="188.00" r="1.80" fill="#9b59b6"/>
+  <text id="out-vis1-t85" x="626.00" y="190.50" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="start" fill="#222">C4</text>
+  <circle id="out-vis1-c86" cx="621.00" cy="212.00" r="1.80" fill="#f39c12"/>
+  <text id="out-vis1-t87" x="626.00" y="214.50" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="start" fill="#222">C5</text>
+  <circle id="out-vis1-c88" cx="621.00" cy="236.00" r="3.00" fill="#f28cc4"/>
+  <text id="out-vis1-t89" x="626.00" y="238.50" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="start" fill="#222">C6</text>
+  <path id="out-vis1-p90" d="M710.83,181.69 A36,36 0 0 1 708.18,212.00 Q677,194 645.82,212.00 A36,36 0 0 1 643.17,181.69 Q677,194 710.83,181.69 Z" fill="#ec6b6b" opacity="0.75"/>
+  <path id="out-vis1-p91" d="M664.69,160.17 A36,36 0 0 1 689.31,160.17 Q677,194 695.00,225.18 A36,36 0 0 1 670.75,229.45 Q677,194 664.69,160.17 Z" fill="#ec6b6b" opacity="0.75"/>
+  <path id="out-vis1-p92" d="M643.17,206.31 A36,36 0 0 1 651.54,168.54 Q677,194 659.00,162.82 A36,36 0 0 1 677.00,158.00 Q677,194 643.17,206.31 Z" fill="#ec6b6b" opacity="0.75"/>
+  <path id="out-vis1-p93" d="M697.65,164.51 A36,36 0 0 1 707.53,174.92 Q677,194 670.75,229.45 A36,36 0 0 1 653.86,221.58 Q677,194 697.65,164.51 Z" fill="#6fa3d8" opacity="0.75"/>
+  <path id="out-vis1-p94" d="M707.53,213.08 A36,36 0 0 1 704.58,217.14 Q677,194 644.37,178.79 A36,36 0 0 1 652.91,167.25 Q677,194 707.53,213.08 Z" fill="#6fa3d8" opacity="0.75"/>
+  <path id="out-vis1-p95" d="M702.46,219.46 A36,36 0 0 1 696.08,224.53 Q677,194 651.54,219.46 A36,36 0 0 1 649.42,217.14 Q677,194 702.46,219.46 Z" fill="#6fa3d8" opacity="0.75"/>
+  <path id="out-vis1-p96" d="M654.63,162.05 A39,39 0 0 1 695.31,159.57" fill="none" stroke="#f39c12" stroke-width="2.6"/>
+  <text id="out-vis1-t97" x="674.17" y="147.69" font-family="Arial" font-size="7" font-weight="normal" text-anchor="middle" fill="#222" transform="rotate(-3.5 674.17 147.69)">C5</text>
+  <path id="out-vis1-p98" d="M697.67,160.93 A39,39 0 0 1 710.77,174.50" fill="none" stroke="#f28cc4" stroke-width="2.6"/>
+  <text id="out-vis1-t99" x="710.38" y="161.77" font-family="Arial" font-size="7" font-weight="normal" text-anchor="middle" fill="#222" transform="rotate(46.0 710.38 161.77)">C6</text>
+  <path id="out-vis1-p100" d="M712.05,176.90 A39,39 0 0 1 706.88,219.07" fill="none" stroke="#e5383b" stroke-width="2.6"/>
+  <text id="out-vis1-t101" x="723.05" y="199.65" font-family="Arial" font-size="7" font-weight="normal" text-anchor="middle" fill="#222" transform="rotate(-83.0 723.05 199.65)">C1</text>
+  <path id="out-vis1-p102" d="M705.05,221.09 A39,39 0 0 1 649.42,221.58" fill="none" stroke="#3a7dc2" stroke-width="2.6"/>
+  <text id="out-vis1-t103" x="677.40" y="240.40" font-family="Arial" font-size="7" font-weight="normal" text-anchor="middle" fill="#222" transform="rotate(-0.5 677.40 240.40)">C2</text>
+  <path id="out-vis1-p104" d="M647.57,219.59 A39,39 0 0 1 641.65,177.52" fill="none" stroke="#4caf50" stroke-width="2.6"/>
+  <text id="out-vis1-t105" x="631.05" y="200.46" font-family="Arial" font-size="7" font-weight="normal" text-anchor="middle" fill="#222" transform="rotate(82.0 631.05 200.46)">C3</text>
+  <path id="out-vis1-p106" d="M642.89,175.09 A39,39 0 0 1 652.46,163.69" fill="none" stroke="#9b59b6" stroke-width="2.6"/>
+  <text id="out-vis1-t107" x="641.46" y="164.17" font-family="Arial" font-size="7" font-weight="normal" text-anchor="middle" fill="#222" transform="rotate(310.0 641.46 164.17)">C4</text>
+</g>
+</svg>

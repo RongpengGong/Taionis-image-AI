@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+.call.jsx
+.append.lock
+out/
+taionis_*/
+.bin/

@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 798 760">
+<g id="out-quant1" data-ai-layer="Output">
+  <rect id="out-quant1-r1" x="402.00" y="373.00" width="318.00" height="31.00" fill="#a9dfb0"/>
+  <text id="out-quant1-t2" x="561.00" y="386.50" font-family="Arial" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#111">Quantitative analysis</text>
+  <text id="out-quant1-t3" x="561.00" y="398.58" font-family="Arial" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#111">(Steps 12-29)</text>
+  <rect id="out-quant1-r4" x="404.00" y="409.00" width="170.00" height="29.00" fill="#ebebeb"/>
+  <text id="out-quant1-t5" x="489.00" y="421.00" font-family="Arial" font-size="8" font-weight="normal" text-anchor="middle" fill="#222">Identification of signaling roles for cells</text>
+  <text id="out-quant1-t6" x="489.00" y="433.00" font-family="Arial" font-size="8" font-weight="normal" text-anchor="middle" fill="#222">using network centrality analysis</text>
+  <rect id="out-quant1-r7" x="580.00" y="409.00" width="140.00" height="29.00" fill="#ebebeb"/>
+  <text id="out-quant1-t8" x="650.00" y="421.00" font-family="Arial" font-size="8" font-weight="normal" text-anchor="middle" fill="#222">Discovery of cell group and</text>
+  <text id="out-quant1-t9" x="650.00" y="433.00" font-family="Arial" font-size="8" font-weight="normal" text-anchor="middle" fill="#222">signaling’s coordinated behavior</text>
+  <line id="out-quant1-l10" x1="411.00" y1="445.00" x2="411.00" y2="532.00" stroke="#555" stroke-width="0.7"/>
+  <line id="out-quant1-l11" x1="411.00" y1="532.00" x2="488.00" y2="532.00" stroke="#555" stroke-width="0.7"/>
+  <circle id="out-quant1-c12" cx="457.00" cy="448.00" r="5.50" fill="#9b59b6"/>
+  <text id="out-quant1-t13" x="465.00" y="450.50" font-family="Arial" font-size="7" font-weight="normal" text-anchor="start" fill="#9b59b6">C4</text>
+  <circle id="out-quant1-c14" cx="429.00" cy="464.00" r="2.80" fill="#f39c12"/>
+  <text id="out-quant1-t15" x="434.00" y="466.50" font-family="Arial" font-size="7" font-weight="normal" text-anchor="start" fill="#f39c12">C5</text>
+  <circle id="out-quant1-c16" cx="459.00" cy="493.00" r="4.00" fill="#f28cc4"/>
+  <text id="out-quant1-t17" x="466.00" y="495.50" font-family="Arial" font-size="7" font-weight="normal" text-anchor="start" fill="#f28cc4">C6</text>
+  <circle id="out-quant1-c18" cx="414.00" cy="512.00" r="2.40" fill="#4caf50"/>
+  <text id="out-quant1-t19" x="419.00" y="514.50" font-family="Arial" font-size="7" font-weight="normal" text-anchor="start" fill="#4caf50">C3</text>
+  <circle id="out-quant1-c20" cx="439.00" cy="527.00" r="4.50" fill="#3a7dc2"/>
+  <text id="out-quant1-t21" x="446.00" y="529.50" font-family="Arial" font-size="7" font-weight="normal" text-anchor="start" fill="#3a7dc2">C2</text>
+  <circle id="out-quant1-c22" cx="477.00" cy="527.00" r="4.50" fill="#e5383b"/>
+  <text id="out-quant1-t23" x="474.00" y="521.00" font-family="Arial" font-size="7" font-weight="normal" text-anchor="start" fill="#e5383b">C1</text>
+  <text id="out-quant1-t24" x="447.00" y="540.00" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="middle" fill="#333">Outgoing centrality score</text>
+  <text id="out-quant1-t25" x="406.00" y="488.00" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="middle" fill="#333" transform="rotate(-90 406.00 488.00)">Incoming centrality score</text>
+  <rect id="out-quant1-r26" x="500.00" y="449.00" width="6.50" height="9.00" fill="#e5383b"/>
+  <rect id="out-quant1-r27" x="509.50" y="454.00" width="6.50" height="4.00" fill="#3a7dc2"/>
+  <rect id="out-quant1-r28" x="519.00" y="450.00" width="6.50" height="8.00" fill="#4caf50"/>
+  <rect id="out-quant1-r29" x="528.50" y="451.00" width="6.50" height="7.00" fill="#9b59b6"/>
+  <rect id="out-quant1-r30" x="538.00" y="457.00" width="6.50" height="1.00" fill="#f39c12"/>
+  <rect id="out-quant1-r31" x="547.50" y="450.00" width="6.50" height="8.00" fill="#f28cc4"/>
+  <rect id="out-quant1-r32" x="517.00" y="461.00" width="9.50" height="9.50" fill="#145a32"/>
+  <rect id="out-quant1-r33" x="498.00" y="470.50" width="9.50" height="9.50" fill="#145a32"/>
+  <rect id="out-quant1-r34" x="517.00" y="470.50" width="9.50" height="9.50" fill="#1e8449"/>
+  <rect id="out-quant1-r35" x="498.00" y="480.00" width="9.50" height="9.50" fill="#e8f6f0"/>
+  <rect id="out-quant1-r36" x="507.50" y="480.00" width="9.50" height="9.50" fill="#d1f0e4"/>
+  <rect id="out-quant1-r37" x="517.00" y="480.00" width="9.50" height="9.50" fill="#5fbfa0"/>
+  <rect id="out-quant1-r38" x="526.50" y="480.00" width="9.50" height="9.50" fill="#d1f0e4"/>
+  <rect id="out-quant1-r39" x="536.00" y="480.00" width="9.50" height="9.50" fill="#e8f6f0"/>
+  <rect id="out-quant1-r40" x="545.50" y="480.00" width="9.50" height="9.50" fill="#e8f6f0"/>
+  <rect id="out-quant1-r41" x="536.00" y="489.50" width="9.50" height="9.50" fill="#1e8449"/>
+  <rect id="out-quant1-r42" x="498.00" y="499.00" width="9.50" height="9.50" fill="#1e8449"/>
+  <rect id="out-quant1-r43" x="507.50" y="499.00" width="9.50" height="9.50" fill="#3cb371"/>
+  <rect id="out-quant1-r44" x="545.50" y="508.50" width="9.50" height="9.50" fill="#145a32"/>
+  <rect id="out-quant1-r45" x="498.00" y="518.00" width="9.50" height="9.50" fill="#5fbfa0"/>
+  <rect id="out-quant1-r46" x="498.00" y="528.00" width="9.50" height="3.00" fill="#e5383b"/>
+  <rect id="out-quant1-r47" x="507.50" y="528.00" width="9.50" height="3.00" fill="#3a7dc2"/>
+  <rect id="out-quant1-r48" x="517.00" y="528.00" width="9.50" height="3.00" fill="#4caf50"/>
+  <rect id="out-quant1-r49" x="526.50" y="528.00" width="9.50" height="3.00" fill="#9b59b6"/>
+  <rect id="out-quant1-r50" x="536.00" y="528.00" width="9.50" height="3.00" fill="#f39c12"/>
+  <rect id="out-quant1-r51" x="545.50" y="528.00" width="9.50" height="3.00" fill="#f28cc4"/>
+  <rect id="out-quant1-r52" x="560.00" y="463.00" width="3.00" height="5.00" fill="#7a7a7a"/>
+  <rect id="out-quant1-r53" x="560.00" y="472.50" width="8.00" height="5.00" fill="#7a7a7a"/>
+  <rect id="out-quant1-r54" x="560.00" y="482.00" width="10.00" height="5.00" fill="#7a7a7a"/>
+  <rect id="out-quant1-r55" x="560.00" y="491.50" width="4.00" height="5.00" fill="#7a7a7a"/>
+  <rect id="out-quant1-r56" x="560.00" y="501.00" width="7.00" height="5.00" fill="#7a7a7a"/>
+  <rect id="out-quant1-r57" x="560.00" y="510.50" width="5.00" height="5.00" fill="#7a7a7a"/>
+  <rect id="out-quant1-r58" x="560.00" y="520.00" width="3.00" height="5.00" fill="#7a7a7a"/>
+  <text id="out-quant1-t59" x="494.00" y="494.00" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="middle" fill="#333" transform="rotate(-90 494.00 494.00)">Signaling</text>
+  <text id="out-quant1-t60" x="528.00" y="541.00" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="middle" fill="#333">Cell groups</text>
+  <path id="out-quant1-p61" d="M610,445.00 C625,445.00 625,444.50 637,444.50 L637,457.50 C625,457.50 625,457.50 610,457.50 Z" fill="#f4a3a3" opacity="0.45"/>
+  <path id="out-quant1-p62" d="M610,459.50 C625,459.50 625,458.50 637,458.50 L637,471.50 C625,471.50 625,472.00 610,472.00 Z" fill="#f4a3a3" opacity="0.45"/>
+  <path id="out-quant1-p63" d="M610,474.00 C625,474.00 625,486.50 637,486.50 L637,495.50 C625,495.50 625,486.50 610,486.50 Z" fill="#8fd49b" opacity="0.45"/>
+  <path id="out-quant1-p64" d="M610,488.50 C625,488.50 625,496.50 637,496.50 L637,505.50 C625,505.50 625,501.00 610,501.00 Z" fill="#8fd49b" opacity="0.45"/>
+  <path id="out-quant1-p65" d="M610,503.00 C625,503.00 625,506.50 637,506.50 L637,515.50 C625,515.50 625,515.50 610,515.50 Z" fill="#8fd49b" opacity="0.45"/>
+  <path id="out-quant1-p66" d="M610,517.50 C625,517.50 625,516.50 637,516.50 L637,530.50 C625,530.50 625,530.00 610,530.00 Z" fill="#a9c4ea" opacity="0.45"/>
+  <path id="out-quant1-p67" d="M610,474.00 C625,474.00 625,472.50 637,472.50 L637,485.50 C625,485.50 625,486.50 610,486.50 Z" fill="#f4a3a3" opacity="0.45"/>
+  <path id="out-quant1-p68" d="M680,449.10 C690,449.10 690,445.00 703,445.00 L703,451.70 C690,451.70 690,455.10 680,455.10 Z" fill="#f4a3a3" opacity="0.45"/>
+  <path id="out-quant1-p69" d="M680,455.90 C690,455.90 690,453.70 703,453.70 L703,460.40 C690,460.40 690,461.90 680,461.90 Z" fill="#f4a3a3" opacity="0.45"/>
+  <path id="out-quant1-p70" d="M680,498.90 C690,498.90 690,462.40 703,462.40 L703,469.10 C690,469.10 690,504.90 680,504.90 Z" fill="#8fd49b" opacity="0.45"/>
+  <path id="out-quant1-p71" d="M680,449.10 C690,449.10 690,471.10 703,471.10 L703,477.80 C690,477.80 690,455.10 680,455.10 Z" fill="#f4a3a3" opacity="0.45"/>
+  <path id="out-quant1-p72" d="M680,491.30 C690,491.30 690,479.80 703,479.80 L703,486.50 C690,486.50 690,497.30 680,497.30 Z" fill="#8fd49b" opacity="0.45"/>
+  <path id="out-quant1-p73" d="M680,498.90 C690,498.90 690,488.50 703,488.50 L703,495.20 C690,495.20 690,504.90 680,504.90 Z" fill="#8fd49b" opacity="0.45"/>
+  <path id="out-quant1-p74" d="M680,449.10 C690,449.10 690,497.20 703,497.20 L703,503.90 C690,503.90 690,455.10 680,455.10 Z" fill="#f4a3a3" opacity="0.45"/>
+  <path id="out-quant1-p75" d="M680,491.30 C690,491.30 690,505.90 703,505.90 L703,512.60 C690,512.60 690,497.30 680,497.30 Z" fill="#8fd49b" opacity="0.45"/>
+  <path id="out-quant1-p76" d="M680,524.25 C690,524.25 690,514.60 703,514.60 L703,521.30 C690,521.30 690,530.25 680,530.25 Z" fill="#a9c4ea" opacity="0.45"/>
+  <path id="out-quant1-p77" d="M680,518.25 C690,518.25 690,523.30 703,523.30 L703,530.00 C690,530.00 690,524.25 680,524.25 Z" fill="#a9c4ea" opacity="0.45"/>
+  <rect id="out-quant1-r78" x="595.00" y="444.00" width="15.00" height="14.50" fill="#e5383b" stroke="#555" stroke-width="0.4"/>
+  <text id="out-quant1-t79" x="602.50" y="453.70" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="middle" fill="#222">C1</text>
+  <rect id="out-quant1-r80" x="595.00" y="458.50" width="15.00" height="14.50" fill="#3a7dc2" stroke="#555" stroke-width="0.4"/>
+  <text id="out-quant1-t81" x="602.50" y="468.20" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="middle" fill="#222">C2</text>
+  <rect id="out-quant1-r82" x="595.00" y="473.00" width="15.00" height="14.50" fill="#4caf50" stroke="#555" stroke-width="0.4"/>
+  <text id="out-quant1-t83" x="602.50" y="482.70" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="middle" fill="#222">C3</text>
+  <rect id="out-quant1-r84" x="595.00" y="487.50" width="15.00" height="14.50" fill="#9b59b6" stroke="#555" stroke-width="0.4"/>
+  <text id="out-quant1-t85" x="602.50" y="497.20" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="middle" fill="#222">C4</text>
+  <rect id="out-quant1-r86" x="595.00" y="502.00" width="15.00" height="14.50" fill="#f39c12" stroke="#555" stroke-width="0.4"/>
+  <text id="out-quant1-t87" x="602.50" y="511.70" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="middle" fill="#222">C5</text>
+  <rect id="out-quant1-r88" x="595.00" y="516.50" width="15.00" height="14.50" fill="#f28cc4" stroke="#555" stroke-width="0.4"/>
+  <text id="out-quant1-t89" x="602.50" y="526.20" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="middle" fill="#222">C6</text>
+  <rect id="out-quant1-r90" x="637.00" y="444.00" width="17.00" height="42.00" fill="#f4a3a3" stroke="#555" stroke-width="0.4"/>
+  <text id="out-quant1-t91" x="645.50" y="467.30" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="middle" fill="#222">P1</text>
+  <rect id="out-quant1-r92" x="637.00" y="486.00" width="17.00" height="30.00" fill="#8fd49b" stroke="#555" stroke-width="0.4"/>
+  <text id="out-quant1-t93" x="645.50" y="503.30" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="middle" fill="#222">P2</text>
+  <rect id="out-quant1-r94" x="637.00" y="516.00" width="17.00" height="15.00" fill="#a9c4ea" stroke="#555" stroke-width="0.4"/>
+  <text id="out-quant1-t95" x="645.50" y="525.80" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="middle" fill="#222">P3</text>
+  <rect id="out-quant1-r96" x="663.00" y="444.00" width="17.00" height="34.00" fill="#f4a3a3" stroke="#555" stroke-width="0.4"/>
+  <text id="out-quant1-t97" x="671.50" y="463.30" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="middle" fill="#222">P1</text>
+  <rect id="out-quant1-r98" x="663.00" y="478.00" width="17.00" height="38.00" fill="#8fd49b" stroke="#555" stroke-width="0.4"/>
+  <text id="out-quant1-t99" x="671.50" y="499.30" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="middle" fill="#222">P2</text>
+  <rect id="out-quant1-r100" x="663.00" y="516.00" width="17.00" height="15.00" fill="#a9c4ea" stroke="#555" stroke-width="0.4"/>
+  <text id="out-quant1-t101" x="671.50" y="525.80" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="middle" fill="#222">P3</text>
+  <rect id="out-quant1-r102" x="703.00" y="444.00" width="15.00" height="8.70" fill="#8c8c8c" stroke="#555" stroke-width="0.4"/>
+  <text id="out-quant1-t103" x="710.50" y="450.30" font-family="Arial" font-size="5" font-weight="normal" text-anchor="middle" fill="#111">FGF</text>
+  <rect id="out-quant1-r104" x="703.00" y="452.70" width="15.00" height="8.70" fill="#8c8c8c" stroke="#555" stroke-width="0.4"/>
+  <text id="out-quant1-t105" x="710.50" y="459.00" font-family="Arial" font-size="5" font-weight="normal" text-anchor="middle" fill="#111">VEGF</text>
+  <rect id="out-quant1-r106" x="703.00" y="461.40" width="15.00" height="8.70" fill="#8c8c8c" stroke="#555" stroke-width="0.4"/>
+  <text id="out-quant1-t107" x="710.50" y="467.70" font-family="Arial" font-size="5" font-weight="normal" text-anchor="middle" fill="#111">CCL</text>
+  <rect id="out-quant1-r108" x="703.00" y="470.10" width="15.00" height="8.70" fill="#8c8c8c" stroke="#555" stroke-width="0.4"/>
+  <text id="out-quant1-t109" x="710.50" y="476.40" font-family="Arial" font-size="5" font-weight="normal" text-anchor="middle" fill="#111">CXCL</text>
+  <rect id="out-quant1-r110" x="703.00" y="478.80" width="15.00" height="8.70" fill="#8c8c8c" stroke="#555" stroke-width="0.4"/>
+  <text id="out-quant1-t111" x="710.50" y="485.10" font-family="Arial" font-size="5" font-weight="normal" text-anchor="middle" fill="#111">CSF</text>
+  <rect id="out-quant1-r112" x="703.00" y="487.50" width="15.00" height="8.70" fill="#8c8c8c" stroke="#555" stroke-width="0.4"/>
+  <text id="out-quant1-t113" x="710.50" y="493.80" font-family="Arial" font-size="5" font-weight="normal" text-anchor="middle" fill="#111">TNF</text>
+  <rect id="out-quant1-r114" x="703.00" y="496.20" width="15.00" height="8.70" fill="#8c8c8c" stroke="#555" stroke-width="0.4"/>
+  <text id="out-quant1-t115" x="710.50" y="502.50" font-family="Arial" font-size="5" font-weight="normal" text-anchor="middle" fill="#111">CD40</text>
+  <rect id="out-quant1-r116" x="703.00" y="504.90" width="15.00" height="8.70" fill="#8c8c8c" stroke="#555" stroke-width="0.4"/>
+  <text id="out-quant1-t117" x="710.50" y="511.20" font-family="Arial" font-size="5" font-weight="normal" text-anchor="middle" fill="#111">WNT</text>
+  <rect id="out-quant1-r118" x="703.00" y="513.60" width="15.00" height="8.70" fill="#8c8c8c" stroke="#555" stroke-width="0.4"/>
+  <text id="out-quant1-t119" x="710.50" y="519.90" font-family="Arial" font-size="5" font-weight="normal" text-anchor="middle" fill="#111">GAS</text>
+  <rect id="out-quant1-r120" x="703.00" y="522.30" width="15.00" height="8.70" fill="#8c8c8c" stroke="#555" stroke-width="0.4"/>
+  <text id="out-quant1-t121" x="710.50" y="528.60" font-family="Arial" font-size="5" font-weight="normal" text-anchor="middle" fill="#111">TGFb</text>
+  <text id="out-quant1-t122" x="602.00" y="541.00" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="middle" fill="#333">Cell groups</text>
+  <text id="out-quant1-t123" x="645.00" y="541.00" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="middle" fill="#333">Patterns</text>
+  <text id="out-quant1-t124" x="711.00" y="541.00" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="middle" fill="#333">Signaling</text>
+</g>
+</svg>

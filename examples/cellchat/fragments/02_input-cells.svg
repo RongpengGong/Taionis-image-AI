@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 798 760">
+<g id="input-cells" data-ai-layer="Input">
+  <rect id="input-cells-r1" x="30.00" y="104.00" width="140.00" height="29.00" fill="#a9dbf3"/>
+  <text id="input-cells-t2" x="100.00" y="116.50" font-family="Arial" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#111">Single-cell data</text>
+  <text id="input-cells-t3" x="100.00" y="128.58" font-family="Arial" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#111">(Steps 1-2; 30-31)</text>
+  <text id="input-cells-t4" x="100.00" y="143.00" font-family="Arial" font-size="7" font-weight="bold" text-anchor="middle" fill="#111">Expression profile</text>
+  <rect id="input-cells-r5" x="46.00" y="147.00" width="10.00" height="8.40" fill="#d7263d"/>
+  <rect id="input-cells-r6" x="56.00" y="147.00" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r7" x="66.00" y="147.00" width="10.00" height="8.40" fill="#f39c5a"/>
+  <rect id="input-cells-r8" x="76.00" y="147.00" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r9" x="86.00" y="147.00" width="10.00" height="8.40" fill="#5fbfa0"/>
+  <rect id="input-cells-r10" x="96.00" y="147.00" width="10.00" height="8.40" fill="#d7263d"/>
+  <rect id="input-cells-r11" x="106.00" y="147.00" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r12" x="116.00" y="147.00" width="10.00" height="8.40" fill="#5fbfa0"/>
+  <rect id="input-cells-r13" x="126.00" y="147.00" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r14" x="136.00" y="147.00" width="10.00" height="8.40" fill="#5fbfa0"/>
+  <rect id="input-cells-r15" x="146.00" y="147.00" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r16" x="156.00" y="147.00" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r17" x="46.00" y="155.40" width="10.00" height="8.40" fill="#5fbfa0"/>
+  <rect id="input-cells-r18" x="56.00" y="155.40" width="10.00" height="8.40" fill="#a8d5a2"/>
+  <rect id="input-cells-r19" x="66.00" y="155.40" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r20" x="76.00" y="155.40" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r21" x="86.00" y="155.40" width="10.00" height="8.40" fill="#f5d76e"/>
+  <rect id="input-cells-r22" x="96.00" y="155.40" width="10.00" height="8.40" fill="#7fb3d5"/>
+  <rect id="input-cells-r23" x="106.00" y="155.40" width="10.00" height="8.40" fill="#f5d76e"/>
+  <rect id="input-cells-r24" x="116.00" y="155.40" width="10.00" height="8.40" fill="#d7263d"/>
+  <rect id="input-cells-r25" x="126.00" y="155.40" width="10.00" height="8.40" fill="#7fb3d5"/>
+  <rect id="input-cells-r26" x="136.00" y="155.40" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r27" x="146.00" y="155.40" width="10.00" height="8.40" fill="#e06c75"/>
+  <rect id="input-cells-r28" x="156.00" y="155.40" width="10.00" height="8.40" fill="#d7263d"/>
+  <rect id="input-cells-r29" x="46.00" y="163.80" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r30" x="56.00" y="163.80" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r31" x="66.00" y="163.80" width="10.00" height="8.40" fill="#d7263d"/>
+  <rect id="input-cells-r32" x="76.00" y="163.80" width="10.00" height="8.40" fill="#a8d5a2"/>
+  <rect id="input-cells-r33" x="86.00" y="163.80" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r34" x="96.00" y="163.80" width="10.00" height="8.40" fill="#f5d76e"/>
+  <rect id="input-cells-r35" x="106.00" y="163.80" width="10.00" height="8.40" fill="#f5d76e"/>
+  <rect id="input-cells-r36" x="116.00" y="163.80" width="10.00" height="8.40" fill="#d7263d"/>
+  <rect id="input-cells-r37" x="126.00" y="163.80" width="10.00" height="8.40" fill="#5fbfa0"/>
+  <rect id="input-cells-r38" x="136.00" y="163.80" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r39" x="146.00" y="163.80" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r40" x="156.00" y="163.80" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r41" x="46.00" y="172.20" width="10.00" height="8.40" fill="#f39c5a"/>
+  <rect id="input-cells-r42" x="56.00" y="172.20" width="10.00" height="8.40" fill="#5fbfa0"/>
+  <rect id="input-cells-r43" x="66.00" y="172.20" width="10.00" height="8.40" fill="#d7263d"/>
+  <rect id="input-cells-r44" x="76.00" y="172.20" width="10.00" height="8.40" fill="#f5d76e"/>
+  <rect id="input-cells-r45" x="86.00" y="172.20" width="10.00" height="8.40" fill="#5fbfa0"/>
+  <rect id="input-cells-r46" x="96.00" y="172.20" width="10.00" height="8.40" fill="#d7263d"/>
+  <rect id="input-cells-r47" x="106.00" y="172.20" width="10.00" height="8.40" fill="#a8d5a2"/>
+  <rect id="input-cells-r48" x="116.00" y="172.20" width="10.00" height="8.40" fill="#f39c5a"/>
+  <rect id="input-cells-r49" x="126.00" y="172.20" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r50" x="136.00" y="172.20" width="10.00" height="8.40" fill="#f5d76e"/>
+  <rect id="input-cells-r51" x="146.00" y="172.20" width="10.00" height="8.40" fill="#5fbfa0"/>
+  <rect id="input-cells-r52" x="156.00" y="172.20" width="10.00" height="8.40" fill="#e06c75"/>
+  <rect id="input-cells-r53" x="46.00" y="180.60" width="10.00" height="8.40" fill="#f39c5a"/>
+  <rect id="input-cells-r54" x="56.00" y="180.60" width="10.00" height="8.40" fill="#d7263d"/>
+  <rect id="input-cells-r55" x="66.00" y="180.60" width="10.00" height="8.40" fill="#7fb3d5"/>
+  <rect id="input-cells-r56" x="76.00" y="180.60" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r57" x="86.00" y="180.60" width="10.00" height="8.40" fill="#5fbfa0"/>
+  <rect id="input-cells-r58" x="96.00" y="180.60" width="10.00" height="8.40" fill="#a8d5a2"/>
+  <rect id="input-cells-r59" x="106.00" y="180.60" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r60" x="116.00" y="180.60" width="10.00" height="8.40" fill="#5fbfa0"/>
+  <rect id="input-cells-r61" x="126.00" y="180.60" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r62" x="136.00" y="180.60" width="10.00" height="8.40" fill="#f39c5a"/>
+  <rect id="input-cells-r63" x="146.00" y="180.60" width="10.00" height="8.40" fill="#a8d5a2"/>
+  <rect id="input-cells-r64" x="156.00" y="180.60" width="10.00" height="8.40" fill="#f5d76e"/>
+  <rect id="input-cells-r65" x="46.00" y="189.00" width="10.00" height="8.40" fill="#e06c75"/>
+  <rect id="input-cells-r66" x="56.00" y="189.00" width="10.00" height="8.40" fill="#d7263d"/>
+  <rect id="input-cells-r67" x="66.00" y="189.00" width="10.00" height="8.40" fill="#f39c5a"/>
+  <rect id="input-cells-r68" x="76.00" y="189.00" width="10.00" height="8.40" fill="#f5d76e"/>
+  <rect id="input-cells-r69" x="86.00" y="189.00" width="10.00" height="8.40" fill="#f5d76e"/>
+  <rect id="input-cells-r70" x="96.00" y="189.00" width="10.00" height="8.40" fill="#5fbfa0"/>
+  <rect id="input-cells-r71" x="106.00" y="189.00" width="10.00" height="8.40" fill="#a8d5a2"/>
+  <rect id="input-cells-r72" x="116.00" y="189.00" width="10.00" height="8.40" fill="#7fb3d5"/>
+  <rect id="input-cells-r73" x="126.00" y="189.00" width="10.00" height="8.40" fill="#5fbfa0"/>
+  <rect id="input-cells-r74" x="136.00" y="189.00" width="10.00" height="8.40" fill="#f39c5a"/>
+  <rect id="input-cells-r75" x="146.00" y="189.00" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r76" x="156.00" y="189.00" width="10.00" height="8.40" fill="#f39c5a"/>
+  <rect id="input-cells-r77" x="46.00" y="197.40" width="10.00" height="8.40" fill="#f5d76e"/>
+  <rect id="input-cells-r78" x="56.00" y="197.40" width="10.00" height="8.40" fill="#7fb3d5"/>
+  <rect id="input-cells-r79" x="66.00" y="197.40" width="10.00" height="8.40" fill="#a8d5a2"/>
+  <rect id="input-cells-r80" x="76.00" y="197.40" width="10.00" height="8.40" fill="#d7263d"/>
+  <rect id="input-cells-r81" x="86.00" y="197.40" width="10.00" height="8.40" fill="#d7263d"/>
+  <rect id="input-cells-r82" x="96.00" y="197.40" width="10.00" height="8.40" fill="#f39c5a"/>
+  <rect id="input-cells-r83" x="106.00" y="197.40" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r84" x="116.00" y="197.40" width="10.00" height="8.40" fill="#5fbfa0"/>
+  <rect id="input-cells-r85" x="126.00" y="197.40" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r86" x="136.00" y="197.40" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r87" x="146.00" y="197.40" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r88" x="156.00" y="197.40" width="10.00" height="8.40" fill="#a8d5a2"/>
+  <rect id="input-cells-r89" x="46.00" y="205.80" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r90" x="56.00" y="205.80" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r91" x="66.00" y="205.80" width="10.00" height="8.40" fill="#d7263d"/>
+  <rect id="input-cells-r92" x="76.00" y="205.80" width="10.00" height="8.40" fill="#e06c75"/>
+  <rect id="input-cells-r93" x="86.00" y="205.80" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r94" x="96.00" y="205.80" width="10.00" height="8.40" fill="#5fbfa0"/>
+  <rect id="input-cells-r95" x="106.00" y="205.80" width="10.00" height="8.40" fill="#5fbfa0"/>
+  <rect id="input-cells-r96" x="116.00" y="205.80" width="10.00" height="8.40" fill="#e06c75"/>
+  <rect id="input-cells-r97" x="126.00" y="205.80" width="10.00" height="8.40" fill="#a8d5a2"/>
+  <rect id="input-cells-r98" x="136.00" y="205.80" width="10.00" height="8.40" fill="#e06c75"/>
+  <rect id="input-cells-r99" x="146.00" y="205.80" width="10.00" height="8.40" fill="#d7263d"/>
+  <rect id="input-cells-r100" x="156.00" y="205.80" width="10.00" height="8.40" fill="#5fbfa0"/>
+  <rect id="input-cells-r101" x="46.00" y="214.20" width="10.00" height="8.40" fill="#d7263d"/>
+  <rect id="input-cells-r102" x="56.00" y="214.20" width="10.00" height="8.40" fill="#e06c75"/>
+  <rect id="input-cells-r103" x="66.00" y="214.20" width="10.00" height="8.40" fill="#7fb3d5"/>
+  <rect id="input-cells-r104" x="76.00" y="214.20" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r105" x="86.00" y="214.20" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r106" x="96.00" y="214.20" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r107" x="106.00" y="214.20" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r108" x="116.00" y="214.20" width="10.00" height="8.40" fill="#5fbfa0"/>
+  <rect id="input-cells-r109" x="126.00" y="214.20" width="10.00" height="8.40" fill="#f5d76e"/>
+  <rect id="input-cells-r110" x="136.00" y="214.20" width="10.00" height="8.40" fill="#d7263d"/>
+  <rect id="input-cells-r111" x="146.00" y="214.20" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r112" x="156.00" y="214.20" width="10.00" height="8.40" fill="#5fbfa0"/>
+  <rect id="input-cells-r113" x="46.00" y="222.60" width="10.00" height="8.40" fill="#d7263d"/>
+  <rect id="input-cells-r114" x="56.00" y="222.60" width="10.00" height="8.40" fill="#f5d76e"/>
+  <rect id="input-cells-r115" x="66.00" y="222.60" width="10.00" height="8.40" fill="#7fb3d5"/>
+  <rect id="input-cells-r116" x="76.00" y="222.60" width="10.00" height="8.40" fill="#f39c5a"/>
+  <rect id="input-cells-r117" x="86.00" y="222.60" width="10.00" height="8.40" fill="#5fbfa0"/>
+  <rect id="input-cells-r118" x="96.00" y="222.60" width="10.00" height="8.40" fill="#f5d76e"/>
+  <rect id="input-cells-r119" x="106.00" y="222.60" width="10.00" height="8.40" fill="#f39c5a"/>
+  <rect id="input-cells-r120" x="116.00" y="222.60" width="10.00" height="8.40" fill="#2a7fc1"/>
+  <rect id="input-cells-r121" x="126.00" y="222.60" width="10.00" height="8.40" fill="#e06c75"/>
+  <rect id="input-cells-r122" x="136.00" y="222.60" width="10.00" height="8.40" fill="#a8d5a2"/>
+  <rect id="input-cells-r123" x="146.00" y="222.60" width="10.00" height="8.40" fill="#e06c75"/>
+  <rect id="input-cells-r124" x="156.00" y="222.60" width="10.00" height="8.40" fill="#a8d5a2"/>
+  <text id="input-cells-t125" x="41.00" y="190.00" font-family="Arial" font-size="7" font-weight="normal" text-anchor="middle" fill="#777" transform="rotate(-90 41.00 190.00)">Genes</text>
+  <ellipse id="input-cells-e126" cx="51.00" cy="238.00" rx="3.20" ry="1.84" fill="#e5383b"/>
+  <circle id="input-cells-c127" cx="51.00" cy="238.00" r="0.88" fill="#fff"/>
+  <polygon id="input-cells-g128" points="61.00,235.44 61.66,237.09 63.43,237.21 62.07,238.35 62.50,240.07 61.00,239.12 59.50,240.07 59.93,238.35 58.57,237.21 60.34,237.09" fill="#c08a3e"/>
+  <ellipse id="input-cells-e129" cx="71.00" cy="238.00" rx="3.60" ry="1.20" fill="#9b59b6"/>
+  <circle id="input-cells-c130" cx="81.00" cy="238.00" r="2.08" fill="#4caf50"/>
+  <circle id="input-cells-c131" cx="81.00" cy="238.00" r="0.80" fill="#1a1a1a"/>
+  <circle id="input-cells-c132" cx="91.00" cy="238.00" r="2.08" fill="#9b59b6"/>
+  <circle id="input-cells-c133" cx="91.00" cy="238.00" r="0.80" fill="#1a1a1a"/>
+  <ellipse id="input-cells-e134" cx="101.00" cy="238.00" rx="3.20" ry="1.84" fill="#e88fb0"/>
+  <circle id="input-cells-c135" cx="101.00" cy="238.00" r="0.88" fill="#fff"/>
+  <polygon id="input-cells-g136" points="111.00,235.44 111.66,237.09 113.43,237.21 112.07,238.35 112.50,240.07 111.00,239.12 109.50,240.07 109.93,238.35 108.57,237.21 110.34,237.09" fill="#c08a3e"/>
+  <circle id="input-cells-c137" cx="121.00" cy="238.00" r="2.08" fill="#4caf50"/>
+  <circle id="input-cells-c138" cx="121.00" cy="238.00" r="0.80" fill="#1a1a1a"/>
+  <circle id="input-cells-c139" cx="131.00" cy="238.00" r="2.08" fill="#4caf50"/>
+  <circle id="input-cells-c140" cx="131.00" cy="238.00" r="0.80" fill="#1a1a1a"/>
+  <ellipse id="input-cells-e141" cx="141.00" cy="238.00" rx="3.20" ry="1.84" fill="#e5383b"/>
+  <circle id="input-cells-c142" cx="141.00" cy="238.00" r="0.88" fill="#fff"/>
+  <circle id="input-cells-c143" cx="151.00" cy="238.00" r="2.08" fill="#4caf50"/>
+  <circle id="input-cells-c144" cx="151.00" cy="238.00" r="0.80" fill="#1a1a1a"/>
+  <ellipse id="input-cells-e145" cx="161.00" cy="238.00" rx="3.60" ry="1.20" fill="#3a7dc2"/>
+  <text id="input-cells-t146" x="104.00" y="251.00" font-family="Arial" font-size="7" font-weight="normal" text-anchor="middle" fill="#777">Cells</text>
+  <rect id="input-cells-r147" x="29.00" y="259.00" width="142.00" height="54.00" fill="#ececec"/>
+  <rect id="input-cells-r148" x="45.00" y="267.00" width="118.00" height="11.00" fill="#fff" stroke="#555" stroke-width="0.6"/>
+  <rect id="input-cells-r149" x="45.00" y="282.00" width="118.00" height="11.00" fill="#fff" stroke="#555" stroke-width="0.6"/>
+  <text id="input-cells-t150" x="104.00" y="275.50" font-family="Arial" font-size="7" font-weight="normal" text-anchor="middle" fill="#222">x coordinates</text>
+  <text id="input-cells-t151" x="104.00" y="290.50" font-family="Arial" font-size="7" font-weight="normal" text-anchor="middle" fill="#222">y coordinates</text>
+  <text id="input-cells-t152" x="100.00" y="306.00" font-family="Arial" font-size="7" font-weight="normal" text-anchor="middle" fill="#222">Spatial location (optional)</text>
+</g>
+</svg>

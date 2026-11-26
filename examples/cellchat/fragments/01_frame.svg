@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 798 760">
+<g id="frame" data-ai-layer="Frame">
+  <text id="frame-t1" x="28.00" y="57.00" font-family="Arial" font-size="17" font-weight="bold" text-anchor="start" fill="#000">Figures</text>
+  <rect id="frame-r2" x="28.00" y="74.00" width="144.00" height="613.00" fill="none" stroke="#6cc3ec" stroke-width="1.2"/>
+  <rect id="frame-r3" x="193.00" y="74.00" width="197.00" height="613.00" fill="none" stroke="#f6b98c" stroke-width="1.2"/>
+  <rect id="frame-r4" x="400.00" y="74.00" width="322.00" height="613.00" fill="none" stroke="#8fd49b" stroke-width="1.2"/>
+  <text id="frame-t5" x="100.00" y="97.00" font-family="Arial" font-size="18" font-weight="normal" text-anchor="middle" fill="#2b9fdc">Input</text>
+  <text id="frame-t6" x="561.00" y="97.00" font-family="Arial" font-size="19" font-weight="bold" text-anchor="middle" fill="#55b85f">Output</text>
+  <path id="frame-p7" d="M177,363 h6 v-3 l5,5 l-5,5 v-3 h-6 Z" fill="#8c8c8c"/>
+  <path id="frame-p8" d="M392,363 h6 v-3 l5,5 l-5,5 v-3 h-6 Z" fill="#8c8c8c"/>
+</g>
+</svg>

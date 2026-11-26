@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 798 760">
+<g id="input-db" data-ai-layer="Input">
+  <rect id="input-db-r1" x="30.00" y="325.00" width="140.00" height="28.00" fill="#a9dbf3"/>
+  <text id="input-db-t2" x="100.00" y="337.00" font-family="Arial" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#111">Ligand-receptor database</text>
+  <text id="input-db-t3" x="100.00" y="349.08" font-family="Arial" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#111">(Step 3; 32)</text>
+  <rect id="input-db-r4" x="36.00" y="437.00" width="131.00" height="12.00" fill="#f6e7a8"/>
+  <line id="input-db-l5" x1="36.00" y1="437.00" x2="167.00" y2="437.00" stroke="#222" stroke-width="1.1"/>
+  <line id="input-db-l6" x1="36.00" y1="449.00" x2="167.00" y2="449.00" stroke="#222" stroke-width="1.1"/>
+  <path id="input-db-p7" d="M77.00,409.86 C76.00,431.86 73.00,470.17 75.00,505.17 C76.00,524.16 95.00,524.00 95.00,505.00 C95.00,470.00 92.98,440.32 95.98,412.32 A3.0,3.0 0 0 1 90.02,411.68 C87.02,439.68 89.00,470.00 89.00,505.00 C89.00,524.00 82.00,523.84 81.00,504.84 C79.00,469.83 82.00,432.14 83.00,410.14 A3.0,3.0 0 0 1 77.00,409.86 Z" fill="#fff" stroke="#2e8b57" stroke-width="0.9"/>
+  <path id="input-db-p8" d="M118.00,410.14 C119.00,432.14 122.00,469.83 120.00,504.83 C119.00,523.84 112.00,524.00 112.00,505.00 C112.00,470.00 113.98,439.68 110.98,411.68 A3.0,3.0 0 0 1 105.02,412.32 C108.02,440.32 106.00,470.00 106.00,505.00 C106.00,524.00 125.00,524.16 126.00,505.16 C128.00,470.17 125.00,431.86 124.00,409.86 A3.0,3.0 0 0 1 118.00,410.14 Z" fill="#fff" stroke="#8cc63f" stroke-width="0.9"/>
+  <path id="input-db-p9" d="M71,405 Q80,418 89,405" fill="none" stroke="#2e8b57" stroke-width="1.2"/>
+  <path id="input-db-p10" d="M113,405 Q122,418 131,405" fill="none" stroke="#8cc63f" stroke-width="1.2"/>
+  <ellipse id="input-db-e11" cx="80.00" cy="401.00" rx="6.00" ry="7.50" fill="#1f6fb5" transform="rotate(15 80 401)"/>
+  <ellipse id="input-db-e12" cx="121.00" cy="401.00" rx="6.00" ry="7.50" fill="#3aa7e0" transform="rotate(-15 121 401)"/>
+  <text id="input-db-t13" x="100.00" y="388.00" font-family="Arial" font-size="7.5" font-weight="normal" font-style="italic" text-anchor="middle" fill="#1f6fb5">Ligands</text>
+  <text id="input-db-t14" x="49.00" y="379.00" font-family="Arial" font-size="7.5" font-weight="normal" font-style="italic" text-anchor="middle" fill="#f08a24">Agonist</text>
+  <path id="input-db-p15" d="M57,384 C60,392 70,394 72,386 C68,389 63,386 64,381 Z" fill="#f08a24"/>
+  <text id="input-db-t16" x="146.00" y="379.00" font-family="Arial" font-size="7.5" font-weight="normal" font-style="italic" text-anchor="middle" fill="#e32b2b">Antagonist</text>
+  <path id="input-db-p17" d="M134,388 C136,396 146,397 148,388 C144,392 138,391 137,385 Z" fill="#e32b2b"/>
+  <rect id="input-db-r18" x="40.00" y="403.00" width="18.00" height="72.00" fill="none" stroke="#ef4b4b" stroke-width="0.9"/>
+  <text id="input-db-t19" x="47.00" y="439.00" font-family="Arial" font-size="6.5" font-weight="normal" font-style="italic" text-anchor="middle" fill="#ef4b4b" transform="rotate(-90 47.00 439.00)">Co-inhibitory</text>
+  <text id="input-db-t20" x="55.00" y="439.00" font-family="Arial" font-size="6.5" font-weight="normal" font-style="italic" text-anchor="middle" fill="#ef4b4b" transform="rotate(-90 55.00 439.00)">Receptor</text>
+  <rect id="input-db-r21" x="145.00" y="403.00" width="18.00" height="72.00" fill="none" stroke="#f39c4a" stroke-width="0.9"/>
+  <text id="input-db-t22" x="152.00" y="439.00" font-family="Arial" font-size="6.5" font-weight="normal" font-style="italic" text-anchor="middle" fill="#f39c4a" transform="rotate(-90 152.00 439.00)">Co-stimulatory</text>
+  <text id="input-db-t23" x="160.00" y="439.00" font-family="Arial" font-size="6.5" font-weight="normal" font-style="italic" text-anchor="middle" fill="#f39c4a" transform="rotate(-90 160.00 439.00)">Receptor</text>
+  <text id="input-db-t24" x="70.00" y="472.00" font-family="Arial" font-size="7" font-weight="normal" text-anchor="middle" fill="#2e8b57" transform="rotate(-90 70.00 472.00)">Subunit 1</text>
+  <text id="input-db-t25" x="134.00" y="472.00" font-family="Arial" font-size="7" font-weight="normal" text-anchor="middle" fill="#8cc63f" transform="rotate(-90 134.00 472.00)">Subunit 2</text>
+  <text id="input-db-t26" x="100.00" y="540.00" font-family="Arial" font-size="7.5" font-weight="normal" font-style="italic" text-anchor="middle" fill="#3aa655">Receptors</text>
+  <text id="input-db-t27" x="100.00" y="567.00" font-family="Arial" font-size="16" text-anchor="middle" fill="#222"><tspan fill="#f05a6e">Cell</tspan><tspan fill="#b07cc6">Chat</tspan><tspan fill="#3aa7e0">DB</tspan></text>
+  <text id="input-db-t28" x="100.00" y="580.00" font-family="Arial" font-size="7.5" font-weight="normal" text-anchor="middle" fill="#222">(~3,300 L-R pairs)</text>
+  <path id="input-db-p29" d="M56.00,612.00 L49.74,596.19 A17,17 0 0 1 62.26,596.19 Z" fill="#b07cc6" stroke="#fff" stroke-width="0.6"/>
+  <path id="input-db-p30" d="M56.00,612.00 L62.26,596.19 A17,17 0 0 1 72.97,613.07 Z" fill="#2bb5b8" stroke="#fff" stroke-width="0.6"/>
+  <path id="input-db-p31" d="M56.00,612.00 L72.97,613.07 A17,17 0 0 1 49.74,627.81 Z" fill="#7aaa3a" stroke="#fff" stroke-width="0.6"/>
+  <path id="input-db-p32" d="M56.00,612.00 L49.74,627.81 A17,17 0 0 1 49.74,596.19 Z" fill="#ef6f6c" stroke="#fff" stroke-width="0.6"/>
+  <text id="input-db-t33" x="57.00" y="601.00" font-family="Arial" font-size="5.5" font-weight="normal" text-anchor="middle" fill="#222">12%</text>
+  <text id="input-db-t34" x="65.00" y="613.00" font-family="Arial" font-size="5.5" font-weight="normal" text-anchor="middle" fill="#222">20%</text>
+  <text id="input-db-t35" x="56.00" y="624.00" font-family="Arial" font-size="5.5" font-weight="normal" text-anchor="middle" fill="#222">30%</text>
+  <text id="input-db-t36" x="45.00" y="614.00" font-family="Arial" font-size="5.5" font-weight="normal" text-anchor="middle" fill="#222">38%</text>
+  <rect id="input-db-r37" x="80.00" y="594.00" width="6.00" height="6.00" fill="#ef6f6c"/>
+  <text id="input-db-t38" x="89.00" y="600.00" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="start" fill="#222">Secreted Signaling</text>
+  <rect id="input-db-r39" x="80.00" y="604.50" width="6.00" height="6.00" fill="#b07cc6"/>
+  <text id="input-db-t40" x="89.00" y="610.50" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="start" fill="#222">ECM−Receptor</text>
+  <rect id="input-db-r41" x="80.00" y="615.00" width="6.00" height="6.00" fill="#2bb5b8"/>
+  <text id="input-db-t42" x="89.00" y="621.00" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="start" fill="#222">Cell−Cell Contact</text>
+  <rect id="input-db-r43" x="80.00" y="625.50" width="6.00" height="6.00" fill="#7aaa3a"/>
+  <text id="input-db-t44" x="89.00" y="631.50" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="start" fill="#222">Non-protein Signaling</text>
+  <path id="input-db-p45" d="M56.00,670.00 L56.00,653.00 A17,17 0 0 1 65.11,684.35 Z" fill="#22b5b0" stroke="#fff" stroke-width="0.6"/>
+  <path id="input-db-p46" d="M56.00,670.00 L65.11,684.35 A17,17 0 1 1 56.00,653.00 Z" fill="#c38fc9" stroke="#fff" stroke-width="0.6"/>
+  <text id="input-db-t47" x="65.00" y="668.00" font-family="Arial" font-size="5.5" font-weight="normal" text-anchor="middle" fill="#222">41%</text>
+  <text id="input-db-t48" x="47.00" y="676.00" font-family="Arial" font-size="5.5" font-weight="normal" text-anchor="middle" fill="#222">59%</text>
+  <rect id="input-db-r49" x="80.00" y="661.00" width="6.00" height="6.00" fill="#c38fc9"/>
+  <text id="input-db-t50" x="89.00" y="667.00" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="start" fill="#222">Heterodimers</text>
+  <rect id="input-db-r51" x="80.00" y="672.00" width="6.00" height="6.00" fill="#22b5b0"/>
+  <text id="input-db-t52" x="89.00" y="678.00" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="start" fill="#222">Others</text>
+</g>
+</svg>

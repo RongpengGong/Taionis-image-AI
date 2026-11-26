@@ -1,0 +1,7 @@
+interface:
+  display_name: "Taionis image-AI · 太元"
+  short_description: "图片转可编辑 Illustrator 矢量图：智能体识图，在 Illustrator 中逐个对象实时绘制，不自动保存"
+  default_prompt: "使用 $taionis-image-ai，把我的图片在 Illustrator 里重画成可编辑矢量图：先测量原图，按面板实时绘制，导出预览并与原图比对修正；文字保持可编辑，不要自动保存。"
+  brand_color: "#1B54E8"
+policy:
+  allow_implicit_invocation: true

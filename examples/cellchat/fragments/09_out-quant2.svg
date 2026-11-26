@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 798 760">
+<g id="out-quant2" data-ai-layer="Output">
+  <rect id="out-quant2-r1" x="404.00" y="547.00" width="316.00" height="36.00" fill="#ebebeb"/>
+  <text id="out-quant2-t2" x="562.00" y="557.00" font-family="Arial" font-size="8" font-weight="normal" text-anchor="middle" fill="#222">Identification of signaling changes across distinct conditions</text>
+  <text id="out-quant2-t3" x="562.00" y="568.00" font-family="Arial" font-size="8" font-weight="normal" text-anchor="middle" fill="#222">using quantitative contrasts and manifold learning</text>
+  <text id="out-quant2-t4" x="562.00" y="580.00" font-family="Arial" font-size="8" font-weight="normal" text-anchor="middle" fill="#222">(Steps 16-29)</text>
+  <line id="out-quant2-l5" x1="411.00" y1="593.00" x2="411.00" y2="678.00" stroke="#555" stroke-width="0.7"/>
+  <line id="out-quant2-l6" x1="411.00" y1="678.00" x2="440.00" y2="678.00" stroke="#555" stroke-width="0.7"/>
+  <line id="out-quant2-l7" x1="409.00" y1="603.00" x2="411.00" y2="603.00" stroke="#555" stroke-width="0.6"/>
+  <line id="out-quant2-l8" x1="409.00" y1="643.00" x2="411.00" y2="643.00" stroke="#555" stroke-width="0.6"/>
+  <rect id="out-quant2-r9" x="414.00" y="642.00" width="8.00" height="36.00" fill="#f07c7c"/>
+  <rect id="out-quant2-r10" x="426.00" y="597.00" width="8.00" height="81.00" fill="#22b5b0"/>
+  <text id="out-quant2-t11" x="405.00" y="636.00" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="middle" fill="#333" transform="rotate(-90 405.00 636.00)">Number of interactions</text>
+  <rect id="out-quant2-r12" x="462.00" y="601.00" width="7.50" height="5.00" fill="#e5383b"/>
+  <rect id="out-quant2-r13" x="472.50" y="597.00" width="7.50" height="9.00" fill="#3a7dc2"/>
+  <rect id="out-quant2-r14" x="483.00" y="601.00" width="7.50" height="5.00" fill="#4caf50"/>
+  <rect id="out-quant2-r15" x="493.50" y="599.00" width="7.50" height="7.00" fill="#9b59b6"/>
+  <rect id="out-quant2-r16" x="504.00" y="597.00" width="7.50" height="9.00" fill="#f39c12"/>
+  <rect id="out-quant2-r17" x="514.50" y="601.00" width="7.50" height="5.00" fill="#f28cc4"/>
+  <rect id="out-quant2-r18" x="512.50" y="609.00" width="10.50" height="10.00" fill="#f3c3c3"/>
+  <rect id="out-quant2-r19" x="512.50" y="619.00" width="10.50" height="10.00" fill="#e8a3a3"/>
+  <rect id="out-quant2-r20" x="460.00" y="629.00" width="10.50" height="10.00" fill="#f9e0e0"/>
+  <rect id="out-quant2-r21" x="470.50" y="629.00" width="10.50" height="10.00" fill="#f9e0e0"/>
+  <rect id="out-quant2-r22" x="481.00" y="629.00" width="10.50" height="10.00" fill="#f9e0e0"/>
+  <rect id="out-quant2-r23" x="491.50" y="629.00" width="10.50" height="10.00" fill="#f9e0e0"/>
+  <rect id="out-quant2-r24" x="502.00" y="629.00" width="10.50" height="10.00" fill="#f9e0e0"/>
+  <rect id="out-quant2-r25" x="512.50" y="629.00" width="10.50" height="10.00" fill="#f9e0e0"/>
+  <rect id="out-quant2-r26" x="460.00" y="639.00" width="10.50" height="10.00" fill="#2166ac"/>
+  <rect id="out-quant2-r27" x="470.50" y="639.00" width="10.50" height="10.00" fill="#2166ac"/>
+  <rect id="out-quant2-r28" x="481.00" y="639.00" width="10.50" height="10.00" fill="#4393c3"/>
+  <rect id="out-quant2-r29" x="491.50" y="639.00" width="10.50" height="10.00" fill="#92c5de"/>
+  <rect id="out-quant2-r30" x="502.00" y="639.00" width="10.50" height="10.00" fill="#f9e0e0"/>
+  <rect id="out-quant2-r31" x="512.50" y="639.00" width="10.50" height="10.00" fill="#f9e0e0"/>
+  <rect id="out-quant2-r32" x="460.00" y="649.00" width="10.50" height="10.00" fill="#f9e0e0"/>
+  <rect id="out-quant2-r33" x="470.50" y="649.00" width="10.50" height="10.00" fill="#e8a3a3"/>
+  <rect id="out-quant2-r34" x="481.00" y="649.00" width="10.50" height="10.00" fill="#f9e0e0"/>
+  <rect id="out-quant2-r35" x="491.50" y="649.00" width="10.50" height="10.00" fill="#f3c3c3"/>
+  <rect id="out-quant2-r36" x="502.00" y="649.00" width="10.50" height="10.00" fill="#e8a3a3"/>
+  <rect id="out-quant2-r37" x="512.50" y="649.00" width="10.50" height="10.00" fill="#f3c3c3"/>
+  <rect id="out-quant2-r38" x="460.00" y="659.00" width="10.50" height="10.00" fill="#f9e0e0"/>
+  <rect id="out-quant2-r39" x="470.50" y="659.00" width="10.50" height="10.00" fill="#f9e0e0"/>
+  <rect id="out-quant2-r40" x="481.00" y="659.00" width="10.50" height="10.00" fill="#f9e0e0"/>
+  <rect id="out-quant2-r41" x="491.50" y="659.00" width="10.50" height="10.00" fill="#e8a3a3"/>
+  <rect id="out-quant2-r42" x="502.00" y="659.00" width="10.50" height="10.00" fill="#d6604d"/>
+  <rect id="out-quant2-r43" x="512.50" y="659.00" width="10.50" height="10.00" fill="#d6604d"/>
+  <rect id="out-quant2-r44" x="456.00" y="609.00" width="3.00" height="10.00" fill="#e5383b"/>
+  <rect id="out-quant2-r45" x="460.00" y="670.00" width="10.50" height="3.00" fill="#e5383b"/>
+  <rect id="out-quant2-r46" x="456.00" y="619.00" width="3.00" height="10.00" fill="#3a7dc2"/>
+  <rect id="out-quant2-r47" x="470.50" y="670.00" width="10.50" height="3.00" fill="#3a7dc2"/>
+  <rect id="out-quant2-r48" x="456.00" y="629.00" width="3.00" height="10.00" fill="#4caf50"/>
+  <rect id="out-quant2-r49" x="481.00" y="670.00" width="10.50" height="3.00" fill="#4caf50"/>
+  <rect id="out-quant2-r50" x="456.00" y="639.00" width="3.00" height="10.00" fill="#9b59b6"/>
+  <rect id="out-quant2-r51" x="491.50" y="670.00" width="10.50" height="3.00" fill="#9b59b6"/>
+  <rect id="out-quant2-r52" x="456.00" y="649.00" width="3.00" height="10.00" fill="#f39c12"/>
+  <rect id="out-quant2-r53" x="502.00" y="670.00" width="10.50" height="3.00" fill="#f39c12"/>
+  <rect id="out-quant2-r54" x="456.00" y="659.00" width="3.00" height="10.00" fill="#f28cc4"/>
+  <rect id="out-quant2-r55" x="512.50" y="670.00" width="10.50" height="3.00" fill="#f28cc4"/>
+  <rect id="out-quant2-r56" x="526.00" y="610.00" width="6.00" height="7.00" fill="#e5383b"/>
+  <rect id="out-quant2-r57" x="526.00" y="620.00" width="8.00" height="7.00" fill="#3a7dc2"/>
+  <rect id="out-quant2-r58" x="526.00" y="630.00" width="5.00" height="7.00" fill="#4caf50"/>
+  <rect id="out-quant2-r59" x="526.00" y="640.00" width="9.00" height="7.00" fill="#9b59b6"/>
+  <rect id="out-quant2-r60" x="526.00" y="650.00" width="8.00" height="7.00" fill="#f39c12"/>
+  <rect id="out-quant2-r61" x="526.00" y="660.00" width="10.00" height="7.00" fill="#f28cc4"/>
+  <defs><linearGradient id="updown" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b2182b"/><stop offset="0.5" stop-color="#ffffff"/><stop offset="1" stop-color="#2166ac"/></linearGradient></defs>
+  <rect id="out-quant2-r62" x="543.00" y="615.00" width="4.00" height="33.00" fill="url(#updown)" stroke="#999" stroke-width="0.2"/>
+  <text id="out-quant2-t63" x="549.00" y="619.00" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="start" fill="#222">Up</text>
+  <text id="out-quant2-t64" x="549.00" y="633.00" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="start" fill="#222">0</text>
+  <text id="out-quant2-t65" x="549.00" y="648.00" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="start" fill="#222">Down</text>
+  <text id="out-quant2-t66" x="450.00" y="640.00" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="middle" fill="#333" transform="rotate(-90 450.00 640.00)">Sources (Sender)</text>
+  <text id="out-quant2-t67" x="491.00" y="684.00" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="middle" fill="#333">Targets (Receivers)</text>
+  <line id="out-quant2-l68" x1="578.00" y1="590.00" x2="578.00" y2="676.00" stroke="#555" stroke-width="0.7"/>
+  <line id="out-quant2-l69" x1="578.00" y1="676.00" x2="663.00" y2="676.00" stroke="#555" stroke-width="0.7"/>
+  <circle id="out-quant2-c70" cx="617.00" cy="594.00" r="1.60" fill="none" stroke="#4aa8e0" stroke-width="0.6"/>
+  <circle id="out-quant2-c71" cx="621.00" cy="598.00" r="1.60" fill="none" stroke="#4aa8e0" stroke-width="0.6"/>
+  <circle id="out-quant2-c72" cx="619.00" cy="601.00" r="1.60" fill="none" stroke="#4aa8e0" stroke-width="0.6"/>
+  <circle id="out-quant2-c73" cx="623.00" cy="596.00" r="1.60" fill="none" stroke="#4aa8e0" stroke-width="0.6"/>
+  <path id="out-quant2-p74" d="M624,598 L636,594" fill="none" stroke="#4aa8e0" stroke-width="0.5"/>
+  <text id="out-quant2-t75" x="637.00" y="595.00" font-family="Arial" font-size="6" font-weight="normal" text-anchor="start" fill="#4aa8e0">CXCL</text>
+  <text id="out-quant2-t76" x="624.00" y="613.00" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="middle" fill="#4aa8e0">Specific signaling</text>
+  <circle id="out-quant2-c77" cx="651.00" cy="620.00" r="1.70" fill="#a8a23a"/>
+  <circle id="out-quant2-c78" cx="654.00" cy="624.00" r="1.70" fill="#a8a23a"/>
+  <circle id="out-quant2-c79" cx="650.00" cy="627.00" r="1.70" fill="#a8a23a"/>
+  <circle id="out-quant2-c80" cx="656.00" cy="628.00" r="1.70" fill="#a8a23a"/>
+  <circle id="out-quant2-c81" cx="653.00" cy="631.00" r="1.70" fill="#a8a23a"/>
+  <circle id="out-quant2-c82" cx="648.00" cy="618.00" r="1.70" fill="none" stroke="#a8a23a" stroke-width="0.6"/>
+  <text id="out-quant2-t83" x="652.00" y="641.00" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="middle" fill="#a8a23a">Shared</text>
+  <circle id="out-quant2-c84" cx="590.00" cy="641.00" r="1.70" fill="#3fbf8f"/>
+  <circle id="out-quant2-c85" cx="594.00" cy="638.00" r="1.70" fill="#3fbf8f"/>
+  <circle id="out-quant2-c86" cx="596.00" cy="644.00" r="1.70" fill="#3fbf8f"/>
+  <circle id="out-quant2-c87" cx="592.00" cy="646.00" r="1.70" fill="#3fbf8f"/>
+  <circle id="out-quant2-c88" cx="598.00" cy="640.00" r="1.70" fill="#3fbf8f"/>
+  <path id="out-quant2-p89" d="M598,639 L604,633" fill="none" stroke="#3fbf8f" stroke-width="0.5"/>
+  <text id="out-quant2-t90" x="602.00" y="632.00" font-family="Arial" font-size="6" font-weight="normal" text-anchor="start" fill="#3fbf8f">WNT</text>
+  <text id="out-quant2-t91" x="594.00" y="660.00" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="middle" fill="#3fbf8f">Specific</text>
+  <circle id="out-quant2-c92" cx="622.00" cy="668.00" r="1.90" fill="#f07c7c" opacity="0.7"/>
+  <circle id="out-quant2-c93" cx="628.00" cy="664.00" r="1.90" fill="#f07c7c" opacity="0.7"/>
+  <circle id="out-quant2-c94" cx="634.00" cy="668.00" r="1.90" fill="#f07c7c" opacity="0.7"/>
+  <circle id="out-quant2-c95" cx="626.00" cy="671.00" r="1.90" fill="#f07c7c" opacity="0.7"/>
+  <circle id="out-quant2-c96" cx="631.00" cy="672.00" r="1.90" fill="#f07c7c" opacity="0.7"/>
+  <circle id="out-quant2-c97" cx="638.00" cy="666.00" r="1.90" fill="#f07c7c" opacity="0.7"/>
+  <rect id="out-quant2-r98" x="615.00" y="665.00" width="4.00" height="4.00" fill="none" stroke="#f07c7c" stroke-width="0.6"/>
+  <rect id="out-quant2-r99" x="638.00" y="669.00" width="4.00" height="4.00" fill="none" stroke="#f07c7c" stroke-width="0.6"/>
+  <rect id="out-quant2-r100" x="622.00" y="672.00" width="4.00" height="4.00" fill="none" stroke="#f07c7c" stroke-width="0.6"/>
+  <text id="out-quant2-t101" x="637.00" y="659.00" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="middle" fill="#f07c7c">Shared</text>
+  <text id="out-quant2-t102" x="620.00" y="685.00" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="middle" fill="#333">Dim 1</text>
+  <text id="out-quant2-t103" x="574.00" y="633.00" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="middle" fill="#333" transform="rotate(-90 574.00 633.00)">Dim 2</text>
+  <rect id="out-quant2-r104" x="679.00" y="588.00" width="6.00" height="5.00" fill="#f07c7c"/>
+  <text id="out-quant2-t105" x="687.00" y="593.00" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="start" fill="#d9534f">Normal</text>
+  <rect id="out-quant2-r106" x="679.00" y="597.00" width="6.00" height="5.00" fill="#22b5b0"/>
+  <text id="out-quant2-t107" x="687.00" y="602.00" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="start" fill="#17a2a0">Diseased</text>
+  <rect id="out-quant2-r108" x="677.00" y="607.00" width="43.00" height="4.30" fill="#f07c7c"/>
+  <rect id="out-quant2-r109" x="677.00" y="612.10" width="43.00" height="4.30" fill="#f07c7c"/>
+  <rect id="out-quant2-r110" x="677.00" y="617.20" width="40.85" height="4.30" fill="#f07c7c"/>
+  <rect id="out-quant2-r111" x="717.85" y="617.20" width="2.15" height="4.30" fill="#22b5b0"/>
+  <rect id="out-quant2-r112" x="677.00" y="622.30" width="38.70" height="4.30" fill="#f07c7c"/>
+  <rect id="out-quant2-r113" x="715.70" y="622.30" width="4.30" height="4.30" fill="#22b5b0"/>
+  <rect id="out-quant2-r114" x="677.00" y="627.40" width="32.25" height="4.30" fill="#f07c7c"/>
+  <rect id="out-quant2-r115" x="709.25" y="627.40" width="10.75" height="4.30" fill="#22b5b0"/>
+  <rect id="out-quant2-r116" x="677.00" y="632.50" width="26.66" height="4.30" fill="#f07c7c"/>
+  <rect id="out-quant2-r117" x="703.66" y="632.50" width="16.34" height="4.30" fill="#22b5b0"/>
+  <rect id="out-quant2-r118" x="677.00" y="637.60" width="23.65" height="4.30" fill="#f07c7c"/>
+  <rect id="out-quant2-r119" x="700.65" y="637.60" width="19.35" height="4.30" fill="#22b5b0"/>
+  <rect id="out-quant2-r120" x="677.00" y="642.70" width="19.35" height="4.30" fill="#f07c7c"/>
+  <rect id="out-quant2-r121" x="696.35" y="642.70" width="23.65" height="4.30" fill="#22b5b0"/>
+  <rect id="out-quant2-r122" x="677.00" y="647.80" width="12.90" height="4.30" fill="#f07c7c"/>
+  <rect id="out-quant2-r123" x="689.90" y="647.80" width="30.10" height="4.30" fill="#22b5b0"/>
+  <rect id="out-quant2-r124" x="677.00" y="652.90" width="10.75" height="4.30" fill="#f07c7c"/>
+  <rect id="out-quant2-r125" x="687.75" y="652.90" width="32.25" height="4.30" fill="#22b5b0"/>
+  <rect id="out-quant2-r126" x="677.00" y="658.00" width="8.60" height="4.30" fill="#f07c7c"/>
+  <rect id="out-quant2-r127" x="685.60" y="658.00" width="34.40" height="4.30" fill="#22b5b0"/>
+  <rect id="out-quant2-r128" x="677.00" y="663.10" width="4.30" height="4.30" fill="#f07c7c"/>
+  <rect id="out-quant2-r129" x="681.30" y="663.10" width="38.70" height="4.30" fill="#22b5b0"/>
+  <rect id="out-quant2-r130" x="677.00" y="668.20" width="2.15" height="4.30" fill="#f07c7c"/>
+  <rect id="out-quant2-r131" x="679.15" y="668.20" width="40.85" height="4.30" fill="#22b5b0"/>
+  <rect id="out-quant2-r132" x="677.00" y="673.30" width="43.00" height="4.30" fill="#22b5b0"/>
+  <line id="out-quant2-l133" x1="677.00" y1="605.00" x2="677.00" y2="679.00" stroke="#555" stroke-width="0.6"/>
+  <text id="out-quant2-t134" x="672.00" y="640.00" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="middle" fill="#333" transform="rotate(-90 672.00 640.00)">Signaling</text>
+  <text id="out-quant2-t135" x="698.00" y="687.00" font-family="Arial" font-size="6.5" font-weight="normal" text-anchor="middle" fill="#333">Information flow</text>
+</g>
+</svg>
