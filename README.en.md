@@ -179,7 +179,6 @@ Also from Taionis: [PaperMap · local literature knowledge map](https://github.c
 
 ## Acknowledgements
 
-* The approach (the agent's own vision plus local scripts creating native objects) was inspired by [image-ppt](https://github.com/fatdog-pro/image-ppt) (MIT). This project is an independent Illustrator implementation and does not reuse its code.
 * The example image is the CellChat workflow figure (Jin, Plikus & Nie, *Nature Protocols*); copyright remains with its authors and publisher. It is used here only to demonstrate the redraw.
 * Thanks to [Claude](https://claude.ai) (Anthropic) for help during development.
 

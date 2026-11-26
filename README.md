@@ -179,7 +179,6 @@ python3 scripts/compare.py --reference img.png --render out/render.png --out-dir
 
 ## 致谢
 
-* 思路受到 [image-ppt](https://github.com/fatdog-pro/image-ppt)（MIT 许可）启发：由智能体自身识图、本地脚本创建原生对象。本项目是面向 Illustrator 的独立实现，没有复用其代码。
 * 示例原图来自 CellChat 工作流程图（Jin, Plikus & Nie, *Nature Protocols*），版权归原作者和出版方所有，这里仅用于演示重绘效果。
 * 感谢 [Claude](https://claude.ai)（Anthropic）在开发中的协助。
 
