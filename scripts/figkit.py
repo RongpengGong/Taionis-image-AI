@@ -17,7 +17,7 @@ from __future__ import annotations
 import math
 from pathlib import Path
 
-__all__ = ['Fragment', 'Frag', 'header', 'gray_title', 'tube', 'esc', 'PALETTE']
+__all__ = ['Fragment', 'Frag', 'header', 'gray_title', 'tube', 'esc', 'esc_attr', 'PALETTE']
 
 PALETTE = {
     'red': '#e5383b', 'blue': '#3a7dc2', 'green': '#4caf50', 'purple': '#9b59b6', 'orange': '#f39c12',
@@ -26,7 +26,11 @@ PALETTE = {
 
 
 def esc(s: str) -> str:
-    return s.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
+    return str(s).replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
+
+
+def esc_attr(s: str) -> str:
+    return esc(s).replace('"', '&quot;').replace("'", '&apos;')
 
 
 def _n(v: float) -> str:
@@ -52,48 +56,61 @@ class Fragment:
 
     @staticmethod
     def _paint(fill, stroke, sw, op, extra=''):
-        s = f' fill="{fill}"'
+        s = f' fill="{esc_attr(fill)}"'
         if stroke:
-            s += f' stroke="{stroke}" stroke-width="{_n(sw)}"'
+            s += f' stroke="{esc_attr(stroke)}" stroke-width="{_n(sw)}"'
         if op is not None:
             s += f' opacity="{op}"'
         return s + extra
 
     def rect(self, x, y, w, h, fill='none', stroke=None, sw=1, rx=0, op=None, id=None):
         r = f' rx="{_n(rx)}"' if rx else ''
-        self.add(f'<rect id="{id or self.uid("r")}" x="{x:.2f}" y="{y:.2f}" width="{w:.2f}" height="{h:.2f}"{r}'
+        oid = esc_attr(id or self.uid("r"))
+        self.add(f'<rect id="{oid}" x="{x:.2f}" y="{y:.2f}" width="{w:.2f}" height="{h:.2f}"{r}'
                  f'{self._paint(fill, stroke, sw, op)}/>')
 
     def circle(self, cx, cy, r, fill='none', stroke=None, sw=1, op=None, id=None):
-        self.add(f'<circle id="{id or self.uid("c")}" cx="{cx:.2f}" cy="{cy:.2f}" r="{r:.2f}"'
+        oid = esc_attr(id or self.uid("c"))
+        self.add(f'<circle id="{oid}" cx="{cx:.2f}" cy="{cy:.2f}" r="{r:.2f}"'
                  f'{self._paint(fill, stroke, sw, op)}/>')
 
     def ellipse(self, cx, cy, rx, ry, fill='none', stroke=None, sw=1, rot=0, op=None, id=None):
         t = f' transform="rotate({rot} {cx} {cy})"' if rot else ''
-        self.add(f'<ellipse id="{id or self.uid("e")}" cx="{cx:.2f}" cy="{cy:.2f}" rx="{rx:.2f}" ry="{ry:.2f}"'
+        oid = esc_attr(id or self.uid("e"))
+        self.add(f'<ellipse id="{oid}" cx="{cx:.2f}" cy="{cy:.2f}" rx="{rx:.2f}" ry="{ry:.2f}"'
                  f'{self._paint(fill, stroke, sw, op, t)}/>')
 
     def path(self, d, fill='none', stroke=None, sw=1, op=None, cap=None, join=None, dash=None,
              evenodd=False, id=None, extra=''):
         e = extra
         if cap:
-            e += f' stroke-linecap="{cap}"'
+            e += f' stroke-linecap="{esc_attr(cap)}"'
         if join:
-            e += f' stroke-linejoin="{join}"'
+            e += f' stroke-linejoin="{esc_attr(join)}"'
         if dash:
-            e += f' stroke-dasharray="{dash}"'
+            e += f' stroke-dasharray="{esc_attr(dash)}"'
         if evenodd:
             e += ' fill-rule="evenodd"'
-        self.add(f'<path id="{id or self.uid("p")}" d="{d}"{self._paint(fill, stroke, sw, op, e)}/>')
+        oid = esc_attr(id or self.uid("p"))
+        self.add(f'<path id="{oid}" d="{d}"{self._paint(fill, stroke, sw, op, e)}/>')
 
     def polygon(self, pts, fill='#000', stroke=None, sw=1, op=None, id=None):
         p = ' '.join(f'{x:.2f},{y:.2f}' for x, y in pts)
-        self.add(f'<polygon id="{id or self.uid("g")}" points="{p}"{self._paint(fill, stroke, sw, op)}/>')
+        oid = esc_attr(id or self.uid("g"))
+        self.add(f'<polygon id="{oid}" points="{p}"{self._paint(fill, stroke, sw, op)}/>')
 
     def line(self, x1, y1, x2, y2, stroke='#000', sw=1, dash=None, cap=None, id=None):
-        e = (f' stroke-dasharray="{dash}"' if dash else '') + (f' stroke-linecap="{cap}"' if cap else '')
-        self.add(f'<line id="{id or self.uid("l")}" x1="{x1:.2f}" y1="{y1:.2f}" x2="{x2:.2f}" y2="{y2:.2f}" '
-                 f'stroke="{stroke}" stroke-width="{_n(sw)}"{e}/>')
+        e = (f' stroke-dasharray="{esc_attr(dash)}"' if dash else '') + (f' stroke-linecap="{esc_attr(cap)}"' if cap else '')
+        oid = esc_attr(id or self.uid("l"))
+        self.add(f'<line id="{oid}" x1="{x1:.2f}" y1="{y1:.2f}" x2="{x2:.2f}" y2="{y2:.2f}" '
+                 f'stroke="{esc_attr(stroke)}" stroke-width="{_n(sw)}"{e}/>')
+
+    def image(self, x, y, w, h, href, op=None, id=None):
+        """Embed a local raster file (microscopy, SEM, measured heatmap)."""
+        o = f' opacity="{op}"' if op is not None else ''
+        oid = esc_attr(id or self.uid("img"))
+        self.add(f'<image id="{oid}" x="{x:.2f}" y="{y:.2f}" width="{w:.2f}" height="{h:.2f}" '
+                 f'href="{esc_attr(href)}"{o}/>')
 
     # ------------------------------------------------------------ text
     def text(self, x, y, s, size=7, fill='#222', anchor='start', weight='normal', italic=False, rot=0,
@@ -101,19 +118,20 @@ class Fragment:
         """Baseline-anchored point text. rot in SVG degrees (clockwise), around (x, y)."""
         it = ' font-style="italic"' if italic else ''
         t = f' transform="rotate({rot} {x:.2f} {y:.2f})"' if rot else ''
-        self.add(f'<text id="{id or self.uid("t")}" x="{x:.2f}" y="{y:.2f}" font-family="{family or self.font}" '
-                 f'font-size="{_n(size)}" font-weight="{weight}"{it} text-anchor="{anchor}" fill="{fill}"{t}>'
-                 f'{esc(s)}</text>')
+        oid = esc_attr(id or self.uid("t"))
+        self.add(f'<text id="{oid}" x="{x:.2f}" y="{y:.2f}" font-family="{esc_attr(family or self.font)}" '
+                 f'font-size="{_n(size)}" font-weight="{esc_attr(weight)}"{it} text-anchor="{esc_attr(anchor)}" '
+                 f'fill="{esc_attr(fill)}"{t}>{esc(s)}</text>')
 
-    def rich(self, x, y, runs, size=7, anchor='start', fill='#222', family=None, id=None):
+    def rich(self, x, y, runs, size=7, anchor='start', fill='#222', rot=0, family=None, id=None):
         """runs: [(text, {fill, shift: 'sub'|'super'|number, size, italic, bold}), ...] — one text object."""
         parts = []
         for txt, o in runs:
             a = ''
             if 'fill' in o:
-                a += f' fill="{o["fill"]}"'
+                a += f' fill="{esc_attr(o["fill"])}"'
             if 'shift' in o:
-                a += f' baseline-shift="{o["shift"]}"'
+                a += f' baseline-shift="{esc_attr(o["shift"])}"'
             if 'size' in o:
                 a += f' font-size="{_n(o["size"])}"'
             if o.get('italic'):
@@ -121,8 +139,11 @@ class Fragment:
             if o.get('bold'):
                 a += ' font-weight="bold"'
             parts.append(f'<tspan{a}>{esc(txt)}</tspan>')
-        self.add(f'<text id="{id or self.uid("t")}" x="{x:.2f}" y="{y:.2f}" font-family="{family or self.font}" '
-                 f'font-size="{_n(size)}" text-anchor="{anchor}" fill="{fill}">{"".join(parts)}</text>')
+        t = f' transform="rotate({rot} {x:.2f} {y:.2f})"' if rot else ''
+        oid = esc_attr(id or self.uid("t"))
+        self.add(f'<text id="{oid}" x="{x:.2f}" y="{y:.2f}" font-family="{esc_attr(family or self.font)}" '
+                 f'font-size="{_n(size)}" text-anchor="{esc_attr(anchor)}" fill="{esc_attr(fill)}"{t}>'
+                 f'{"".join(parts)}</text>')
 
     # ------------------------------------------------------------ arrows
     def arrow(self, x1, y1, x2, y2, color='#000', sw=1, head=4, curve=None, id=None):
@@ -158,13 +179,18 @@ class Fragment:
                     self.rect(x + c * cw, y + r * ch, cw, ch, fill=col, stroke=stroke, sw=sw)
 
     def bars(self, x0, base_y, values, width, gap, colors, scale=1.0, horizontal=False):
-        """Bars from a baseline. Vertical: grow upward from base_y. Horizontal: grow right from x0, stacked down."""
+        """Bars from a baseline. Supports positive and negative values."""
         for i, v in enumerate(values):
             col = colors[i % len(colors)] if isinstance(colors, (list, tuple)) else colors
+            dv = v * scale
+            if dv == 0:
+                continue
             if horizontal:
-                self.rect(x0, base_y + i * (width + gap), v * scale, width, fill=col)
+                bx, bw = (x0, dv) if dv > 0 else (x0 + dv, -dv)
+                self.rect(bx, base_y + i * (width + gap), bw, width, fill=col)
             else:
-                self.rect(x0 + i * (width + gap), base_y - v * scale, width, v * scale, fill=col)
+                by, bh = (base_y - dv, dv) if dv > 0 else (base_y, -dv)
+                self.rect(x0 + i * (width + gap), by, width, bh, fill=col)
 
     def stacked_hbars(self, x, y, width, bar_h, gap, fractions, colors):
         """100%-stacked horizontal bars; fractions: list of [f1, f2, ...] per row (sum <= 1)."""
@@ -197,32 +223,51 @@ class Fragment:
 
     def wedge(self, cx, cy, r, a0, a1, fill, stroke='#fff', sw=0.6):
         """Pie slice between angles a0..a1 (radians, clockwise from +x, SVG y-down)."""
+        span = a1 - a0
+        if abs(span) >= 2 * math.pi - 1e-4:
+            self.circle(cx, cy, r, fill=fill, stroke=stroke, sw=sw)
+            return
+        if abs(span) <= 1e-6:
+            return
         p0 = (cx + r * math.cos(a0), cy + r * math.sin(a0))
         p1 = (cx + r * math.cos(a1), cy + r * math.sin(a1))
-        large = 1 if a1 - a0 > math.pi else 0
-        self.path(f'M{cx:.2f},{cy:.2f} L{p0[0]:.2f},{p0[1]:.2f} A{r},{r} 0 {large} 1 {p1[0]:.2f},{p1[1]:.2f} Z',
+        sweep = 1 if span >= 0 else 0
+        large = 1 if abs(span) > math.pi else 0
+        self.path(f'M{cx:.2f},{cy:.2f} L{p0[0]:.2f},{p0[1]:.2f} A{r},{r} 0 {large} {sweep} {p1[0]:.2f},{p1[1]:.2f} Z',
                   fill=fill, stroke=stroke, sw=sw)
 
     def pie(self, cx, cy, r, parts, start_deg=-90, stroke='#fff', sw=0.6):
         """parts: [(fraction, colour)], drawn clockwise from start_deg."""
         a = math.radians(start_deg)
         for frac, col in parts:
+            if frac <= 0:
+                continue
+            if frac >= 0.9999:
+                self.circle(cx, cy, r, fill=col, stroke=stroke, sw=sw)
+                return
             self.wedge(cx, cy, r, a, a + frac * 2 * math.pi, col, stroke, sw)
             a += frac * 2 * math.pi
 
     def arc(self, cx, cy, r, d0, d1, stroke, sw=2):
-        """Circular arc stroke from d0 to d1 degrees (clockwise, SVG y-down)."""
+        """Circular arc stroke from d0 to d1 degrees (clockwise if d1 > d0, SVG y-down)."""
+        span = d1 - d0
+        if abs(span) >= 360 - 1e-4:
+            self.circle(cx, cy, r, fill='none', stroke=stroke, sw=sw)
+            return
         p0 = (cx + r * math.cos(math.radians(d0)), cy + r * math.sin(math.radians(d0)))
         p1 = (cx + r * math.cos(math.radians(d1)), cy + r * math.sin(math.radians(d1)))
-        large = 1 if d1 - d0 > 180 else 0
-        self.path(f'M{p0[0]:.2f},{p0[1]:.2f} A{r},{r} 0 {large} 1 {p1[0]:.2f},{p1[1]:.2f}', stroke=stroke, sw=sw)
+        sweep = 1 if span >= 0 else 0
+        large = 1 if abs(span) > 180 else 0
+        self.path(f'M{p0[0]:.2f},{p0[1]:.2f} A{r},{r} 0 {large} {sweep} {p1[0]:.2f},{p1[1]:.2f}', stroke=stroke, sw=sw)
 
     def chord_ribbon(self, cx, cy, R, a0, a1, b0, b1, fill, op=0.75):
         """Chord-diagram ribbon joining arc a0..a1 to arc b0..b1 (degrees) through the centre."""
         pt = lambda d: (cx + R * math.cos(math.radians(d)), cy + R * math.sin(math.radians(d)))
         p0, p1, q0, q1 = pt(a0), pt(a1), pt(b0), pt(b1)
-        self.path(f'M{p0[0]:.2f},{p0[1]:.2f} A{R},{R} 0 0 1 {p1[0]:.2f},{p1[1]:.2f} '
-                  f'Q{cx},{cy} {q0[0]:.2f},{q0[1]:.2f} A{R},{R} 0 0 1 {q1[0]:.2f},{q1[1]:.2f} '
+        la = 1 if (a1 - a0) % 360 > 180 else 0
+        lb = 1 if (b1 - b0) % 360 > 180 else 0
+        self.path(f'M{p0[0]:.2f},{p0[1]:.2f} A{R},{R} 0 {la} 1 {p1[0]:.2f},{p1[1]:.2f} '
+                  f'Q{cx},{cy} {q0[0]:.2f},{q0[1]:.2f} A{R},{R} 0 {lb} 1 {q1[0]:.2f},{q1[1]:.2f} '
                   f'Q{cx},{cy} {p0[0]:.2f},{p0[1]:.2f} Z', fill=fill, op=op)
 
     def flow_band(self, x0, y0a, y0b, x1, y1a, y1b, fill, op=0.45):
@@ -245,16 +290,16 @@ class Fragment:
     def gradient(self, gid, stops, vertical=False):
         """Define a linear gradient usable as fill='url(#gid)'. stops: [(offset 0-1, colour)]."""
         xy = 'x1="0" y1="0" x2="0" y2="1"' if vertical else 'x1="0" y1="0" x2="1" y2="0"'
-        s = ''.join(f'<stop offset="{o}" stop-color="{c}"/>' for o, c in stops)
-        self.defs.append(f'<linearGradient id="{gid}" {xy}>{s}</linearGradient>')
+        s = ''.join(f'<stop offset="{o}" stop-color="{esc_attr(c)}"/>' for o, c in stops)
+        self.defs.append(f'<linearGradient id="{esc_attr(gid)}" {xy}>{s}</linearGradient>')
 
     # ------------------------------------------------------------ output
     def svg(self) -> str:
-        layer = f' data-ai-layer="{self.layer}"' if self.layer else ''
+        layer = f' data-ai-layer="{esc_attr(self.layer)}"' if self.layer else ''
         defs = f'<defs>{"".join(self.defs)}</defs>\n' if self.defs else ''
         body = '\n  '.join(self.items)
         return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {self.W} {self.H}">\n{defs}'
-                f'<g id="{self.name}"{layer}>\n  {body}\n</g>\n</svg>\n')
+                f'<g id="{esc_attr(self.name)}"{layer}>\n  {body}\n</g>\n</svg>\n')
 
     def write(self, index: int, out_dir) -> Path:
         out = Path(out_dir)
@@ -304,7 +349,7 @@ def tube(f: Fragment, segments, r, stroke, sw=0.9, fill='#fff'):
     right = [(s[3], s[2], s[1], s[0]) for s in right]
     fmt = lambda p: f'{p[0]:.2f},{p[1]:.2f}'
     d = f'M{fmt(left[0][0])} ' + ' '.join(f'C{fmt(s[1])} {fmt(s[2])} {fmt(s[3])}' for s in left)
-    d += f' A{r},{r} 0 0 1 {fmt(right[0][0])} '
+    d += f' A{r},{r} 0 0 0 {fmt(right[0][0])} '
     d += ' '.join(f'C{fmt(s[1])} {fmt(s[2])} {fmt(s[3])}' for s in right)
-    d += f' A{r},{r} 0 0 1 {fmt(left[0][0])} Z'
+    d += f' A{r},{r} 0 0 0 {fmt(left[0][0])} Z'
     f.path(d, fill=fill, stroke=stroke, sw=sw)

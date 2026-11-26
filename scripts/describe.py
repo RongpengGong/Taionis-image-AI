@@ -33,10 +33,11 @@ from scipy import ndimage
 HERE = Path(__file__).resolve().parent
 OCR_SRC = HERE / 'ocr.swift'
 OCR_BIN = HERE / '.bin' / 'ocr'
+CACHE_OCR_BIN = Path.home() / '.cache' / 'taionis' / 'ocr'
 
 
 def hexc(rgb) -> str:
-    return '#%02x%02x%02x' % tuple(int(round(v)) for v in rgb[:3])
+    return '#%02x%02x%02x' % tuple(max(0, min(255, int(round(float(v))))) for v in rgb[:3])
 
 
 def load(path: Path) -> Image.Image:
@@ -50,17 +51,36 @@ def load(path: Path) -> Image.Image:
 
 
 # ------------------------------------------------------------------ OCR
+def _is_fresh(bin_path: Path) -> bool:
+    try:
+        return bin_path.is_file() and bin_path.stat().st_mtime >= OCR_SRC.stat().st_mtime
+    except OSError:
+        return False
+
+
 def ocr_command():
-    if OCR_BIN.is_file() and OCR_BIN.stat().st_mtime >= OCR_SRC.stat().st_mtime:
-        return [str(OCR_BIN)], None
+    if not OCR_SRC.is_file():
+        return None, f'OCR source not found: {OCR_SRC}'
     if sys.platform != 'darwin':
         return None, 'OCR uses macOS Vision and is only available on macOS'
+    if _is_fresh(OCR_BIN):
+        return [str(OCR_BIN)], None
+    if _is_fresh(CACHE_OCR_BIN):
+        return [str(CACHE_OCR_BIN)], None
     if shutil.which('swiftc'):
-        OCR_BIN.parent.mkdir(exist_ok=True)
-        r = subprocess.run(['swiftc', '-O', str(OCR_SRC), '-o', str(OCR_BIN)], capture_output=True, text=True)
-        if r.returncode == 0:
-            return [str(OCR_BIN)], None
-        return None, 'Compiling the OCR helper failed: ' + r.stderr.strip()[:300]
+        last_err = ''
+        for target in (OCR_BIN, CACHE_OCR_BIN):
+            try:
+                target.parent.mkdir(parents=True, exist_ok=True)
+                r = subprocess.run(['swiftc', '-O', str(OCR_SRC), '-o', str(target)], capture_output=True, text=True)
+                if r.returncode == 0 and target.is_file():
+                    return [str(target)], None
+                last_err = r.stderr.strip()[:300]
+            except OSError as e:
+                last_err = str(e)[:300]
+        if shutil.which('swift'):
+            return ['swift', str(OCR_SRC)], None
+        return None, 'Compiling the OCR helper failed: ' + last_err
     if shutil.which('swift'):
         return ['swift', str(OCR_SRC)], None
     return None, 'No Swift toolchain: run `xcode-select --install` to enable local OCR'
@@ -76,21 +96,26 @@ def run_ocr(img: Image.Image, work: Path):
     src = work / '.ocr_input.png'
     big.save(src)
     found = []
-    for rot in (0, 90, 270):
-        r = subprocess.run(cmd + [str(src), str(rot)], capture_output=True, text=True, timeout=300)
-        if r.returncode:
-            return found, 'OCR failed: ' + r.stderr.strip()[:300]
-        for o in json.loads(r.stdout or '[]'):
-            bx, by, bw, bh = (v / up for v in o['box'])
-            if rot == 0:
-                box, orient = [bx, by, bw, bh], 'horizontal'
-            elif rot == 90:   # image turned counter-clockwise: text read bottom-to-top in the original
-                box, orient = [W - by - bh, bx, bh, bw], 'rotate(-90)'
-            else:             # turned clockwise: text read top-to-bottom in the original
-                box, orient = [by, H - bx - bw, bh, bw], 'rotate(90)'
-            found.append({'text': o['text'].strip(), 'confidence': round(o['confidence'], 2),
-                          'box': [round(v, 1) for v in box], 'orientation': orient, 'pass': rot})
-    src.unlink(missing_ok=True)
+    try:
+        for rot in (0, 90, 270):
+            try:
+                r = subprocess.run(cmd + [str(src), str(rot)], capture_output=True, text=True, timeout=300)
+            except subprocess.TimeoutExpired:
+                return dedupe(found), f'OCR timed out on rotation {rot}'
+            if r.returncode:
+                return dedupe(found), 'OCR failed: ' + r.stderr.strip()[:300]
+            for o in json.loads(r.stdout or '[]'):
+                bx, by, bw, bh = (v / up for v in o['box'])
+                if rot == 0:
+                    box, orient = [bx, by, bw, bh], 'horizontal'
+                elif rot == 90:   # CG rotated 90 deg CCW: top-to-bottom original text becomes horizontal
+                    box, orient = [W - by - bh, bx, bh, bw], 'rotate(90)'
+                else:             # CG rotated 270 deg (90 deg CW): bottom-to-top original text becomes horizontal
+                    box, orient = [by, H - bx - bw, bh, bw], 'rotate(-90)'
+                found.append({'text': o['text'].strip(), 'confidence': round(o['confidence'], 2),
+                              'box': [round(v, 1) for v in box], 'orientation': orient, 'pass': rot})
+    finally:
+        src.unlink(missing_ok=True)
     return dedupe(found), None
 
 
@@ -124,16 +149,18 @@ def annotate_text(img_arr: np.ndarray, texts):
     H, W = img_arr.shape[:2]
     for t in texts:
         x, y, w, h = t['box']
-        x0, y0 = max(0, int(x)), max(0, int(y))
+        x0, y0 = max(0, int(np.floor(x))), max(0, int(np.floor(y)))
         x1, y1 = min(W, int(np.ceil(x + w))), min(H, int(np.ceil(y + h)))
-        patch = img_arr[y0:y1, x0:x1].reshape(-1, 3).astype(np.float32)
+        patch = img_arr[y0:y1, x0:x1].reshape(-1, 3).astype(np.float32) if (y1 > y0 and x1 > x0) else np.empty((0, 3), dtype=np.float32)
         if len(patch) == 0:
-            continue
-        bg = np.median(patch, axis=0)
-        d = np.sqrt(((patch - bg) ** 2).sum(axis=1))
-        ink = patch[(d >= np.percentile(d, 90)) & (d > 40)]  # core glyph pixels, not anti-aliased edges
-        t['color'] = hexc(np.median(ink, axis=0)) if len(ink) else '#000000'
-        t['background'] = hexc(bg)
+            t['color'] = '#000000'
+            t['background'] = '#ffffff'
+        else:
+            bg = np.median(patch, axis=0)
+            d = np.sqrt(((patch - bg) ** 2).sum(axis=1))
+            ink = patch[(d >= np.percentile(d, 90)) & (d > 40)]  # core glyph pixels, not anti-aliased edges
+            t['color'] = hexc(np.median(ink, axis=0)) if len(ink) else '#000000'
+            t['background'] = hexc(bg)
         line_h = h if t['orientation'] == 'horizontal' else w
         t['font_size_est'] = round(line_h / 0.95, 1)  # Vision boxes hug the glyphs
         if t['orientation'] == 'horizontal':
@@ -149,19 +176,25 @@ def annotate_text(img_arr: np.ndarray, texts):
 # ------------------------------------------------------------------ shapes
 def segment(img: Image.Image, k: int, text_boxes, max_items: int):
     W, H = img.size
+    k = max(1, min(256, int(k)))
     q = img.quantize(colors=k, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
     idx = np.asarray(q)
-    pal = np.array(q.getpalette()[:k * 3], dtype=np.float32).reshape(-1, 3)
-    counts = np.bincount(idx.ravel(), minlength=k)
+    raw_pal = q.getpalette() or [0, 0, 0]
+    n_colors = max(1, min(k, len(raw_pal) // 3))
+    pal = np.array(raw_pal[:n_colors * 3], dtype=np.float32).reshape(-1, 3)
+    counts = np.bincount(idx.ravel(), minlength=n_colors)
     bg = int(counts.argmax())
-    palette = [{'color': hexc(pal[i]), 'share': round(counts[i] / idx.size, 4)}
+    palette = [{'color': hexc(pal[i]), 'share': round(int(counts[i]) / idx.size, 4)}
                for i in np.argsort(-counts) if counts[i] / idx.size > 0.002]
     glyph = np.zeros((H, W), bool)
     for t in text_boxes:
         x, y, w, h = t['box']
-        glyph[max(0, int(y - 1)):int(y + h + 1), max(0, int(x - 1)):int(x + w + 1)] = True
+        gy0, gy1 = max(0, int(np.floor(y - 1))), min(H, int(np.ceil(y + h + 1)))
+        gx0, gx1 = max(0, int(np.floor(x - 1))), min(W, int(np.ceil(x + w + 1)))
+        if gy1 > gy0 and gx1 > gx0:
+            glyph[gy0:gy1, gx0:gx1] = True
     shapes = []
-    for c in range(k):
+    for c in range(n_colors):
         if c == bg or counts[c] == 0:
             continue
         lightness = pal[c].mean()
@@ -175,11 +208,11 @@ def segment(img: Image.Image, k: int, text_boxes, max_items: int):
             if sl is None:
                 continue
             ys, xs = sl
-            h, w = ys.stop - ys.start, xs.stop - xs.start
+            h, w = int(ys.stop - ys.start), int(xs.stop - xs.start)
             area = int((lab[sl] == sl_i).sum())
             if area < 8:
                 continue
-            fill = area / (w * h)
+            fill = area / max(1, w * h)
             if h <= 3 and w >= 12:
                 kind = 'hline'
             elif w <= 3 and h >= 12:
@@ -206,21 +239,37 @@ def dense_regions(shapes, W, H):
     occ = np.zeros((H, W), bool)
     for s in small:
         x, y, w, h = s['box']
-        occ[max(0, y - 1):y + h + 1, max(0, x - 1):x + w + 1] = True
-    lab, n = ndimage.label(occ)
+        oy0, oy1 = max(0, y - 1), min(H, y + h + 1)
+        ox0, ox1 = max(0, x - 1), min(W, x + w + 1)
+        if oy1 > oy0 and ox1 > ox0:
+            occ[oy0:oy1, ox0:ox1] = True
+    lab, _ = ndimage.label(occ)
     out = []
     for i, sl in enumerate(ndimage.find_objects(lab), 1):
-        ys, xs = sl
-        members = [s for s in small if lab[s['box'][1] + s['box'][3] // 2, s['box'][0] + s['box'][2] // 2] == i]
+        if sl is None:
+            continue
+        members = [
+            s for s in small
+            if lab[min(H - 1, max(0, s['box'][1] + s['box'][3] // 2)),
+                   min(W - 1, max(0, s['box'][0] + s['box'][2] // 2))] == i
+        ]
         if len(members) < 6:
             continue
-        cw = int(np.median([min(m['box'][2], 40) for m in members if m['box'][2] <= np.percentile([q['box'][2] for q in members], 40) + 1]))
-        ch = int(np.median([min(m['box'][3], 40) for m in members if m['box'][3] <= np.percentile([q['box'][3] for q in members], 40) + 1]))
-        bw, bh = xs.stop - xs.start - 2, ys.stop - ys.start - 2
-        out.append({'box': [xs.start + 1, ys.start + 1, bw, bh], 'cells': len(members),
-                    'cell_size_est': [cw, ch], 'grid_est': [max(1, round(bh / max(ch, 1))), max(1, round(bw / max(cw, 1)))],
-                    'probe': f'probe.py IMAGE --box {xs.start + 1} {ys.start + 1} {bw} {bh} '
-                             f'--grid {max(1, round(bh / max(ch, 1)))} {max(1, round(bw / max(cw, 1)))}'})
+        ws = [m['box'][2] for m in members]
+        hs = [m['box'][3] for m in members]
+        pw, ph = np.percentile(ws, 40) + 1, np.percentile(hs, 40) + 1
+        cw = int(np.median([min(v, 40) for v in ws if v <= pw] or ws))
+        ch = int(np.median([min(v, 40) for v in hs if v <= ph] or hs))
+        bx0 = min(m['box'][0] for m in members)
+        by0 = min(m['box'][1] for m in members)
+        bx1 = max(m['box'][0] + m['box'][2] for m in members)
+        by1 = max(m['box'][1] + m['box'][3] for m in members)
+        bw, bh = max(1, bx1 - bx0), max(1, by1 - by0)
+        gr, gc = max(1, round(bh / max(ch, 1))), max(1, round(bw / max(cw, 1)))
+        out.append({'box': [int(bx0), int(by0), int(bw), int(bh)], 'cells': len(members),
+                    'cell_size_est': [cw, ch], 'grid_est': [gr, gc],
+                    'probe': f'probe.py IMAGE --box {int(bx0)} {int(by0)} {int(bw)} {int(bh)} '
+                             f'--grid {gr} {gc}'})
     out.sort(key=lambda r: -r['box'][2] * r['box'][3])
     return out
 
@@ -266,6 +315,8 @@ def main():
     ap.add_argument('--no-ocr', action='store_true')
     ap.add_argument('--max-items', type=int, default=120)
     a = ap.parse_args()
+    a.colors = max(1, min(256, a.colors))
+    a.max_items = max(1, a.max_items)
     out = a.out_dir.resolve()
     out.mkdir(parents=True, exist_ok=True)
     img = load(a.image)

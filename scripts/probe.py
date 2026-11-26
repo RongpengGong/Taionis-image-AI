@@ -25,14 +25,19 @@ from PIL import Image
 
 
 def hexc(rgb) -> str:
-    return '#%02x%02x%02x' % tuple(int(round(v)) for v in rgb[:3])
+    return '#%02x%02x%02x' % tuple(max(0, min(255, int(round(float(v))))) for v in rgb[:3])
 
 
 def parse_hex(h: str):
-    h = h.lstrip('#')
-    if len(h) == 3:
-        h = ''.join(c * 2 for c in h)
-    return np.array([int(h[i:i + 2], 16) for i in (0, 2, 4)], dtype=np.float32)
+    s = h.strip().lstrip('#')
+    if len(s) == 3:
+        s = ''.join(c * 2 for c in s)
+    if len(s) != 6:
+        raise ValueError(f'Invalid hex colour: {h}')
+    try:
+        return np.array([int(s[i:i + 2], 16) for i in (0, 2, 4)], dtype=np.float32)
+    except ValueError as e:
+        raise ValueError(f'Invalid hex colour: {h}') from e
 
 
 def load(path: Path) -> np.ndarray:
@@ -46,20 +51,19 @@ def load(path: Path) -> np.ndarray:
 
 
 def dominant(px: np.ndarray, k: int):
+    k = max(1, min(256, int(k)))
     im = Image.fromarray(px.astype(np.uint8))
     q = im.quantize(colors=k, method=Image.Quantize.MEDIANCUT)
-    pal = q.getpalette()[:k * 3]
-    counts = sorted(q.getcolors(), reverse=True)
+    pal = q.getpalette() or [0, 0, 0]
+    counts = sorted(q.getcolors(maxcolors=max(256, k)) or [], reverse=True)
     total = sum(c for c, _ in counts)
+    if not total:
+        return []
     return [{'color': hexc(pal[i * 3:i * 3 + 3]), 'share': round(c / total, 3)} for c, i in counts]
 
 
 def lines(px: np.ndarray, x0: int, y0: int, min_frac=0.5):
     g = px.mean(axis=2)
-    gy = np.abs(np.diff(g, axis=0)) > 40
-    gx = np.abs(np.diff(g, axis=1)) > 40
-    rows = gy.mean(axis=1)
-    cols = gx.mean(axis=0)
 
     def peaks(v, off):
         out, i = [], 0
@@ -74,7 +78,9 @@ def lines(px: np.ndarray, x0: int, y0: int, min_frac=0.5):
                 i += 1
         return out
 
-    return {'horizontal_y': peaks(rows, y0), 'vertical_x': peaks(cols, x0)}
+    hy = peaks((np.abs(np.diff(g, axis=0)) > 40).mean(axis=1), y0) if px.shape[0] >= 2 else []
+    vx = peaks((np.abs(np.diff(g, axis=1)) > 40).mean(axis=0), x0) if px.shape[1] >= 2 else []
+    return {'horizontal_y': hy, 'vertical_x': vx}
 
 
 def blobs(px: np.ndarray, x0: int, y0: int, color, tol: float, min_area=4):
@@ -83,6 +89,7 @@ def blobs(px: np.ndarray, x0: int, y0: int, color, tol: float, min_area=4):
     seen = np.zeros_like(mask)
     found = []
     for sy, sx in zip(*np.nonzero(mask)):
+        sy, sx = int(sy), int(sx)
         if seen[sy, sx]:
             continue
         stack = [(sy, sx)]
@@ -98,13 +105,15 @@ def blobs(px: np.ndarray, x0: int, y0: int, color, tol: float, min_area=4):
         if len(pts) >= min_area:
             ys = [p[0] for p in pts]
             xs = [p[1] for p in pts]
-            found.append({'bbox': [x0 + min(xs), y0 + min(ys), max(xs) - min(xs) + 1, max(ys) - min(ys) + 1],
-                          'center': [round(x0 + sum(xs) / len(xs), 1), round(y0 + sum(ys) / len(ys), 1)],
-                          'area': len(pts)})
-        if len(found) > 200:
-            break
+            min_x, max_x = min(xs), max(xs)
+            min_y, max_y = min(ys), max(ys)
+            found.append({
+                'bbox': [int(x0 + min_x), int(y0 + min_y), int(max_x - min_x + 1), int(max_y - min_y + 1)],
+                'center': [round(x0 + sum(xs) / len(xs), 1), round(y0 + sum(ys) / len(ys), 1)],
+                'area': int(len(pts)),
+            })
     found.sort(key=lambda b: -b['area'])
-    return found
+    return found[:200]
 
 
 def main():
@@ -121,44 +130,56 @@ def main():
     ap.add_argument('--zoom', type=int, default=3)
     a = ap.parse_args()
 
-    img = load(a.image)
-    H, W = img.shape[:2]
-    res = {'ok': True, 'image_px': [W, H]}
-    if a.at:
-        x, y = int(a.at[0]), int(a.at[1])
-        patch = img[max(0, y - 1):y + 2, max(0, x - 1):x + 2].reshape(-1, 3)
-        res['at'] = {'xy': [x, y], 'color': hexc(np.median(patch, axis=0))}
-    if a.box:
-        x, y, w, h = (int(round(v)) for v in a.box)
-        x0, y0, x1, y1 = max(0, x), max(0, y), min(W, x + w), min(H, y + h)
-        px = img[y0:y1, x0:x1]
-        res['box'] = [x0, y0, x1 - x0, y1 - y0]
-        if a.colors:
-            res['dominant'] = dominant(px, a.colors)
-        if a.grid:
-            R, C = a.grid
-            ch, cw = (y1 - y0) / R, (x1 - x0) / C
-            cells = []
-            for i in range(R):
-                row = []
-                for j in range(C):
-                    cy0, cy1 = int(i * ch + ch * 0.25), int((i + 1) * ch - ch * 0.25)
-                    cx0, cx1 = int(j * cw + cw * 0.25), int((j + 1) * cw - cw * 0.25)
-                    cell = px[cy0:max(cy1, cy0 + 1), cx0:max(cx1, cx0 + 1)].reshape(-1, 3)
-                    row.append(hexc(np.median(cell, axis=0)))
-                cells.append(row)
-            res['grid'] = {'rows': R, 'cols': C, 'cell_px': [round(cw, 2), round(ch, 2)], 'colors': cells}
-        if a.lines:
-            res['lines'] = lines(px, x0, y0)
-        if a.find:
-            res['blobs'] = blobs(px, x0, y0, parse_hex(a.find), a.tol)
-        if a.crop:
-            a.crop.parent.mkdir(parents=True, exist_ok=True)
-            Image.fromarray(px.astype(np.uint8)).resize(((x1 - x0) * a.zoom, (y1 - y0) * a.zoom),
-                                                        Image.LANCZOS).save(a.crop)
-            res['crop'] = str(a.crop)
-    print(json.dumps(res, ensure_ascii=False, indent=2))
-    return 0
+    try:
+        img = load(a.image)
+        H, W = img.shape[:2]
+        res = {'ok': True, 'image_px': [W, H]}
+        if a.at:
+            x = max(0, min(W - 1, int(round(a.at[0]))))
+            y = max(0, min(H - 1, int(round(a.at[1]))))
+            patch = img[max(0, y - 1):min(H, y + 2), max(0, x - 1):min(W, x + 2)].reshape(-1, 3)
+            res['at'] = {'xy': [x, y], 'color': hexc(np.median(patch, axis=0))}
+        if a.box:
+            x, y, w, h = (int(round(v)) for v in a.box)
+            x0, y0, x1, y1 = max(0, x), max(0, y), min(W, x + w), min(H, y + h)
+            if x1 <= x0 or y1 <= y0:
+                raise ValueError(f'Box {[x, y, w, h]} does not overlap image {W}x{H}')
+            px = img[y0:y1, x0:x1]
+            bh, bw = px.shape[:2]
+            res['box'] = [x0, y0, bw, bh]
+            if a.colors:
+                res['dominant'] = dominant(px, a.colors)
+            if a.grid:
+                R, C = a.grid
+                if R <= 0 or C <= 0:
+                    raise ValueError('--grid ROWS COLS must be positive integers')
+                ch, cw = bh / R, bw / C
+                cells = []
+                for i in range(R):
+                    row = []
+                    cy0 = min(bh - 1, max(0, int(i * ch + ch * 0.25)))
+                    cy1 = min(bh, max(cy0 + 1, int((i + 1) * ch - ch * 0.25)))
+                    for j in range(C):
+                        cx0 = min(bw - 1, max(0, int(j * cw + cw * 0.25)))
+                        cx1 = min(bw, max(cx0 + 1, int((j + 1) * cw - cw * 0.25)))
+                        cell = px[cy0:cy1, cx0:cx1].reshape(-1, 3)
+                        row.append(hexc(np.median(cell, axis=0)))
+                    cells.append(row)
+                res['grid'] = {'rows': R, 'cols': C, 'cell_px': [round(cw, 2), round(ch, 2)], 'colors': cells}
+            if a.lines:
+                res['lines'] = lines(px, x0, y0)
+            if a.find:
+                res['blobs'] = blobs(px, x0, y0, parse_hex(a.find), a.tol)
+            if a.crop:
+                zoom = max(1, int(a.zoom))
+                a.crop.parent.mkdir(parents=True, exist_ok=True)
+                Image.fromarray(px.astype(np.uint8)).resize((bw * zoom, bh * zoom), Image.LANCZOS).save(a.crop)
+                res['crop'] = str(a.crop)
+        print(json.dumps(res, ensure_ascii=False, indent=2))
+        return 0
+    except Exception as e:
+        print(json.dumps({'ok': False, 'error': str(e)}, ensure_ascii=False, indent=2))
+        return 1
 
 
 if __name__ == '__main__':
