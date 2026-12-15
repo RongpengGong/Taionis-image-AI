@@ -1,6 +1,6 @@
 ---
 name: taionis-image-ai
-description: Taionis (太元) image-AI. Redraw an image (scientific diagram, workflow figure, schematic, flowchart, mechanism figure, chart) as fully editable native vectors in Adobe Illustrator on macOS, drawn live object by object. Works with any agent that can run local commands (Claude Code, Codex, DeepSeek Harness, …), including models that cannot view images. Local scripts describe and measure the image, create native Illustrator paths, compound paths, gradients and live text, and score the result against the reference. Use for 图片转可编辑矢量、图片重绘到Illustrator/AI、科研示意图矢量化、figure to editable vector, or when the user asks to rebuild a figure in Illustrator.
+description: Taionis (太元) image-AI. Redraw an image (scientific diagram, workflow figure, schematic, flowchart, mechanism figure, chart) as fully editable native vectors in Adobe Illustrator on macOS, drawn live object by object. Works with any agent that can run local commands (Claude Code, Codex, DeepSeek Harness, …), including models that cannot view images. Local scripts describe and measure the image, create native Illustrator paths, compound paths, gradients and live text, and score the result against the reference. Use for 图片转可编辑矢量、图片重绘到Illustrator/AI、科研示意图矢量化、figure to editable vector, multi-cursor drawing, 多个鼠标一起画图、多光标绘制、Illustrator 绘图录屏, or when the user asks to rebuild a figure in Illustrator.
 ---
 
 # Taionis image-AI · 太元 图片转 Illustrator
@@ -53,6 +53,14 @@ You compose the figure; local scripts do everything else. `describe.py` and `pro
 For a finished master SVG, the one-shot alternative is `ai_session.py draw --output-root <out> --svg master.svg`.
 
 Read `SKILL_DIR/references/svg-contract.md` before authoring fragments.
+
+## Multi-cursor drawing and recording
+
+- When the user requests multiple mice, named pointers, or simultaneous drawing in Illustrator, add `--cursors N` to `draw`, `append-svg` or `update`. Use their count (1–24), otherwise 12. Each SVG uses at most one pointer per drawable object. These are simulated pointers within one document. Keep ordinary drawing unchanged for routine redraws.
+- Read `SKILL_DIR/references/cursors.md` for timing, capture and recovery. For a live demo with no reference image, run `python3 SKILL_DIR/examples/cursors/demo.py --output-root <out> --cursors 12`. This opens a new document, draws the sample cell over 54 seconds, then edits just two paths. It leaves the document open and unsaved.
+- For a custom drawing, prepare SVG fragments with stable IDs first. Use one complete fragment per simultaneous scene. `--duration` (1–600 seconds) applies per SVG. Budget tool time for the requested duration plus setup and completion. Use a single shared session for later changes.
+- Record only on request. For an Illustrator screen recording, use `--record-window <new.mp4>` and keep the target tab visible with the desired panels docked. It records the actual application window, including any visible tab names, without audio. Only use `--video <new.mp4>` for an artboard-only movie. Frame export can take much longer than playback. Never silently substitute one output for the other.
+- During playback use `status --session <dir>` or `stop --session <dir>`. Wait for the drawing command to return before exporting or editing. If an append was interrupted, use `update` on the same active session with the identical SVG to restore paint order. Check the resulting paths, live labels, layers and recording.
 
 ## Rules
 

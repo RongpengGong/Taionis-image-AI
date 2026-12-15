@@ -27,6 +27,11 @@
 </p>
 
 <p align="center">
+  <img src="docs/assets/cursors.gif" alt="Twelve pointers draw a cell in Illustrator. Two of them recolour the nucleus." width="100%" />
+  <br/><sub>Accelerated excerpt from the Illustrator window. Twelve simulated pointers draw 600 paths and 16 text frames. Two return for a local colour change. <a href="references/cursors.md">Run the full demo</a></sub>
+</p>
+
+<p align="center">
   <img src="docs/assets/cellchat-compare.png" alt="Left: original image; right: editable vector redraw in Illustrator" width="100%" />
   <br/><sub>Left: the original image. Right: the agent's live redraw in Illustrator, exported: 1,073 native objects, with editable text, curves and colours. The original is the CellChat workflow figure (Jin et al., <i>Nature Protocols</i>), shown for demonstration only.</sub>
 </p>
@@ -55,7 +60,8 @@ Taionis image-AI lets an AI agent understand the figure first and then draw it *
 | 🤝 **Any agent** | Works with Claude Code, Codex and DeepSeek Harness; one command installs it for all of them |
 | 👁 **Vision** | Models that can see read the image directly. **Text-only models** work too: `describe` runs offline OCR with macOS Vision plus colour segmentation and writes a structured, coordinate-level image report |
 | 📏 **Measure** | `probe` reads exact colours, heatmap cell colours, frame and axis lines, and dot/bar positions from the image |
-| ✏️ **Live drawing** | Each panel is submitted as it is authored and appears in Illustrator immediately; no animation, no hidden pre-built document |
+| ✏️ **Live drawing** | Illustrator creates the native objects as each panel is submitted |
+| 🖱 **Multi-cursor drawing** | Assign regions to 1–24 named virtual pointers, watch them trace paths and type live labels, and optionally record the Illustrator window |
 | 🧬 **Native objects** | Exact cubic Béziers, real strokes, compound paths with true holes, linear/radial gradients, dashes, opacity, embedded images |
 | 🔤 **Editable text** | Baseline-anchored point text with sub/superscripts (K₁, [AG]²), rotation and multi-colour runs; CJK text uses PingFang SC automatically |
 | 🗂 **Layers** | One layer per panel and named groups, so the file is easy to edit |
@@ -130,6 +136,18 @@ The agent opens a blank document, draws panel by panel, exports a preview, compa
 
 > **What if the model cannot see images?** The skill first runs `describe.py`: offline OCR with macOS Vision (including vertical axis titles) plus colour segmentation for blocks, dots, lines and heatmap regions, written to a coordinate-level `report.md`. A text-only model draws from that report and `probe` measurements, and tells you its redraw is based on measurements rather than on seeing the image. Results are usually weaker than with a vision model; use one for complex illustrations.
 
+### 5. Multi-cursor drawing and recording
+
+Ask your agent to “use Taionis to redraw this figure in Illustrator with 12 cursors and editable labels.” Ordinary drawing keeps the pointers off. Enable them with `--cursors` for 12, or choose 1–24. The local script simulates one pointer per region, capped by the number of objects in the submitted fragment.
+
+From the project directory, run the one-minute example to draw the cell and change its nucleus from purple to blue. The temporary pointer layer disappears when the drawing ends. The document remains open for editing and manual saving.
+
+```bash
+python3 examples/cursors/demo.py --output-root out --cursors 12
+```
+
+To include the toolbar, artboard and docked panels, add `--record-window out/illustrator.mp4 --video-size 3840`. Keep the target document visible. Window capture needs macOS 13+, Swift and Screen Recording permission. For an artboard-only movie, use the separate `--video` option of `ai_session.py draw`. See the [examples, recording options and recovery instructions](references/cursors.md).
+
 ### Commands
 
 ```bash
@@ -179,6 +197,7 @@ Also from Taionis: [PaperMap · local literature knowledge map](https://github.c
 
 ## Acknowledgements
 
+* The multi-cursor effect was inspired by [cell_su7](https://github.com/yrui-cmd/cell_su7). Taionis implements its own region scheduling, previews and recording on top of its existing SVG and Illustrator session model.
 * The example image is the CellChat workflow figure (Jin, Plikus & Nie, *Nature Protocols*); copyright remains with its authors and publisher. It is used here only to demonstrate the redraw.
 * Thanks to [Claude](https://claude.ai) (Anthropic) for help during development.
 

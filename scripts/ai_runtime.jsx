@@ -54,15 +54,72 @@
     if (layer.locked) throw new Error('LAYER_LOCKED: ' + lname);
     return layer;
   }
-  function containerFor(doc, atom) {
-    var parent = layerFor(doc, atom.layer);
-    var gs = atom.groups || [];
-    for (var i = 0; i < gs.length; i++) {
-      var g = childByName(parent.groupItems, gs[i]);
-      if (!g) { g = parent.groupItems.add(); g.name = gs[i]; }
-      parent = g;
+  // Every new child is registered in SVG paint order, including a group's
+  // first appearance. A pen may finish a foreground object before its background.
+  function destinations(doc, atoms, existing, skipped, created) {
+    var layers = {}, result = [];
+    function scope(parent) { return {parent:parent, children:{}, stack:[]}; }
+    for (var i = 0; i < atoms.length; i++) {
+      var atom = atoms[i], old = existing['#' + atom.id];
+      if (old && !C.recover) { result.push({parent:old.parent, old:old}); continue; }
+      var key = '#' + (atom.layer || C.rootLayer);
+      var dest = layers[key];
+      if (!dest) dest = layers[key] = scope(layerFor(doc, atom.layer));
+      var groups = atom.groups || [];
+      for (var j = 0; j < groups.length; j++) {
+        var name = groups[j], gkey = '#' + name;
+        if (!dest.children[gkey]) {
+          var g = childByName(dest.parent.groupItems, name);
+          if (!g) {
+            g = dest.parent.groupItems.add();
+            g.name = name;
+            created.push(g);
+            dest.stack.push({item:g});
+          } else if (C.recover) {
+            // Recover the original slots around already completed groups.
+            dest.stack.push({item:g});
+          }
+          dest.children[gkey] = scope(g);
+        }
+        dest = dest.children[gkey];
+      }
+      if (!old && childByName(dest.parent.pageItems, atom.id)) {
+        skipped.push(atom.id);
+        result.push(null);
+        continue;
+      }
+      var slot = {parent:dest.parent, stack:dest.stack, index:dest.stack.length};
+      if (old) { slot.old = old; slot.item = old; slot.parent = old.parent; }
+      dest.stack.push(slot);
+      result.push(slot);
     }
-    return parent;
+    return result;
+  }
+
+  function putObject(doc, atom, slot) {
+    var item;
+    if (atom.kind === 'path') item = drawPath(doc, slot.parent, atom);
+    else if (atom.kind === 'text') item = drawText(doc, slot.parent, atom);
+    else if (atom.kind === 'image') item = drawImage(doc, slot.parent, atom);
+    else throw new Error('Unknown atom kind ' + atom.kind);
+    try {
+      item.name = atom.id;
+      if (atom.opacity !== undefined && atom.opacity < 100) item.opacity = atom.opacity;
+      if (slot.old) {
+        item.move(slot.old, ElementPlacement.PLACEBEFORE);
+        slot.old.remove();
+      } else {
+        for (var i = slot.index + 1; i < slot.stack.length; i++) {
+          if (!slot.stack[i].item) continue;
+          item.move(slot.stack[i].item, ElementPlacement.PLACEAFTER);
+          break;
+        }
+      }
+      slot.item = item;
+    } catch (problem) {
+      try { item.remove(); } catch (ignore) {}
+      throw problem;
+    }
   }
 
   // ------------------------------------------------------------------ paint
@@ -151,6 +208,8 @@
     '苹方': 'PingFang SC', '思源黑体': 'Source Han Sans SC', '思源宋体': 'Source Han Serif SC',
     '黑体': 'Heiti SC', '宋体': 'Songti SC', '楷体': 'Kaiti SC', '微软雅黑': 'Microsoft YaHei' };
   var PS_GUESS = {
+    // Illustrator may return the localised family name (苹方-简) on macOS.
+    'PingFang SC': ['PingFangSC-Regular', 'PingFangSC-Semibold', 'PingFangSC-Regular', 'PingFangSC-Semibold'],
     'Arial': ['ArialMT', 'Arial-BoldMT', 'Arial-ItalicMT', 'Arial-BoldItalicMT'],
     'Times New Roman': ['TimesNewRomanPSMT', 'TimesNewRomanPS-BoldMT', 'TimesNewRomanPS-ItalicMT', 'TimesNewRomanPS-BoldItalicMT'],
     'Helvetica': ['Helvetica', 'Helvetica-Bold', 'Helvetica-Oblique', 'Helvetica-BoldOblique'],
@@ -205,25 +264,38 @@
     var target = P(atom.anchor);
     if (atom.rotation) tf.rotate(atom.rotation);
     var a = tf.anchor;
-    tf.translate(target[0] - a[0], target[1] - a[1]);
+    if (target[0] !== a[0] || target[1] !== a[1])
+      tf.translate(target[0] - a[0], target[1] - a[1]);
     return tf;
   }
 
   function drawImage(doc, container, atom) {
-    var pi = container.placedItems.add();
-    pi.file = new File(atom.file);
-    var b = atom.box; // x, y, w, h (top-left, y down)
-    pi.width = b[2]; pi.height = b[3];
-    pi.position = P([b[0], b[1]]);
-    try { pi.embed(); } catch (e) {}
-    return pi;
+    // embed() replaces the PlacedItem. Isolate the result so naming and
+    // stacking apply to the real embedded object instead of a stale reference.
+    var holder = container.groupItems.add();
+    try {
+      var pi = holder.placedItems.add(), b = atom.box;
+      pi.file = new File(atom.file);
+      pi.width = b[2]; pi.height = b[3];
+      pi.position = P([b[0], b[1]]);
+      pi.embed();
+      if (!holder.pageItems.length) throw new Error('Empty image: ' + atom.id);
+      if (holder.pageItems.length > 1) return holder;
+      var embedded = holder.pageItems[0];
+      embedded.move(holder, ElementPlacement.PLACEBEFORE);
+      holder.remove();
+      return embedded;
+    } catch (e) {
+      try { holder.remove(); } catch (ignore) {}
+      throw e;
+    }
   }
 
   function indexByName(doc, wanted) {
     var map = {};
     for (var i = 0; i < doc.pageItems.length; i++) {
       var it = doc.pageItems[i];
-      if (it.name && wanted[it.name] && !map[it.name]) map[it.name] = it;
+      if (it.name && wanted['#' + it.name] && !map['#' + it.name]) map['#' + it.name] = it;
     }
     return map;
   }
@@ -254,39 +326,47 @@
       var existing = {};
       if (C.mode === 'update') {
         var wanted = {};
-        for (var w = 0; w < C.atoms.length; w++) wanted[C.atoms[w].id] = true;
+        for (var w = 0; w < C.atoms.length; w++) wanted['#' + C.atoms[w].id] = true;
         existing = indexByName(doc, wanted);
       }
-      for (var i = 0; i < C.atoms.length; i++) {
-        var atom = C.atoms[i];
-        var old = existing[atom.id];
-        var container = old ? old.parent : containerFor(doc, atom);
-        if (!old && childByName(container.pageItems, atom.id)) { skipped.push(atom.id); continue; }
-        var item;
-        if (atom.kind === 'path') item = drawPath(doc, container, atom);
-        else if (atom.kind === 'text') item = drawText(doc, container, atom);
-        else if (atom.kind === 'image') item = drawImage(doc, container, atom);
-        else throw new Error('Unknown atom kind ' + atom.kind);
-        item.name = atom.id;
-        if (atom.opacity !== undefined && atom.opacity < 100) item.opacity = atom.opacity;
-        if (old) {
-          // keep the original stacking position, then drop the old object
-          item.move(old, ElementPlacement.PLACEBEFORE);
-          old.remove();
-          replaced.push(atom.id);
-        }
+      var created = [];
+      var slots = destinations(doc, C.atoms, existing, skipped, created);
+      var commit = function (index) {
+        var slot = slots[index], atom = C.atoms[index];
+        if (!slot) return;
+        putObject(doc, atom, slot);
+        if (slot.old) replaced.push(atom.id);
         drawn.push(atom.id);
-        if (C.redrawEvery && (drawn.length % C.redrawEvery === 0)) { app.redraw(); if (C.delayMs) $.sleep(C.delayMs); }
+      };
+      var playback = null, interrupted = null;
+      if (C.cursorPlan) {
+        try {
+          playback = playCursors(doc, C.cursorPlan, C.atoms, {point:P, rgb:rgb, text:drawText, commit:commit, update:C.mode === 'update'});
+        } catch (failure) {
+          // Remove only empty groups from this attempt, deepest first.
+          for (var k = created.length - 1; k >= 0; k--) {
+            try { if (!created[k].pageItems.length) created[k].remove(); } catch (ignore) {}
+          }
+          // A stopped timeline can have non-consecutive IDs. Report exact progress.
+          interrupted = failure.message + ' (runtime line ' + failure.line + ')';
+        }
+      } else {
+        for (var i = 0; i < C.atoms.length; i++) {
+          commit(i);
+          if (C.redrawEvery && (drawn.length % C.redrawEvery === 0)) { app.redraw(); if (C.delayMs) $.sleep(C.delayMs); }
+        }
       }
       app.redraw();
       result = { drawn: drawn.length, replaced: replaced, skipped: skipped, missingFonts: missing, counts: counts(doc) };
+      if (playback) result.playback = playback;
+      if (interrupted) { result.interrupted = interrupted; result.drawnIds = drawn; }
     } else if (C.op === 'remove') {
       var doc = findDoc(C.document);
       var want = {};
-      for (var r0 = 0; r0 < C.ids.length; r0++) want[C.ids[r0]] = true;
+      for (var r0 = 0; r0 < C.ids.length; r0++) want['#' + C.ids[r0]] = true;
       var found = indexByName(doc, want), removed = [], notFound = [];
       for (var r1 = 0; r1 < C.ids.length; r1++) {
-        var victim = found[C.ids[r1]];
+        var victim = found['#' + C.ids[r1]];
         if (victim) { victim.remove(); removed.push(C.ids[r1]); } else notFound.push(C.ids[r1]);
       }
       app.redraw();

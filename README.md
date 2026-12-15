@@ -27,6 +27,11 @@
 </p>
 
 <p align="center">
+  <img src="docs/assets/cursors.gif" alt="12 个彩色光标从两侧进入 Illustrator，分区绘制细胞，再由两个光标局部改色" width="100%" />
+  <br/><sub>Illustrator 窗口实录节选，加速预览。12 个虚拟光标画出 600 条路径和 16 个文本框，随后只改细胞核的两条路径。<a href="references/cursors.md">运行约一分钟的原速演示</a></sub>
+</p>
+
+<p align="center">
   <img src="docs/assets/cellchat-compare.png" alt="左：原图；右：在 Illustrator 中重绘的可编辑矢量图" width="100%" />
   <br/><sub>左边是原图，右边是智能体在 Illustrator 里实时重绘后导出的结果：1,073 个原生对象，文字、曲线、配色都可以直接编辑。原图为 CellChat 工作流程图（Jin et al., <i>Nature Protocols</i>），仅作效果演示。</sub>
 </p>
@@ -55,7 +60,8 @@
 | 🤝 **多智能体** | Claude Code、Codex、DeepSeek Harness 都能用，一条命令同时装好 |
 | 👁 **识图** | 能看图的模型直接读图；**看不了图的纯文本模型**也能用：`describe` 用 macOS 自带的 Vision 在本机做 OCR，再加上颜色分割，生成一份带坐标的结构化图片报告 |
 | 📏 **测量** | `probe` 从原图直接量出配色、热图每格颜色、边框和坐标轴位置、圆点和柱子的坐标，不靠目测 |
-| ✏️ **实时绘制** | 每画完一个面板就提交一次，Illustrator 里的对象数量实时增长；不是动画，也不是先画好再显示 |
+| ✏️ **实时绘制** | 每个面板提交后，Illustrator 中会逐步创建原生对象 |
+| 🖱 **多光标绘图** | 可选 1–24 个带名字的虚拟光标分区描线、写字和局部改图，支持录制 Illustrator 窗口 |
 | 🧬 **原生对象** | 精确的三次贝塞尔曲线、真实描边、复合路径孔洞、线性/径向渐变、虚线、透明度、嵌入位图 |
 | 🔤 **可编辑文字** | 点文字按基线定位，支持上下标（K₁、[AG]²）、旋转、多色文字；中文自动使用苹方 |
 | 🗂 **图层结构** | 每个面板一个图层，每个元素组都有名字，打开就能按面板修改 |
@@ -130,6 +136,18 @@ $taionis-image-ai 把 ~/Desktop/fig1.png 在 Illustrator 里重画成可编辑�
 
 > **模型看不了图怎么办？** 技能会先运行 `describe.py`：在本机用 macOS Vision 识别所有文字（含竖排的坐标轴标题），用颜色分割找出色块、圆点、线条和热图区域，写成一份带坐标的 `report.md`。纯文本模型照着这份报告和 `probe` 的测量结果作图，并会如实告诉你它是"根据测量"而不是"看着图"画的。效果通常不如能看图的模型，复杂插画建议用能看图的模型。
 
+### 5. 多光标绘图与录屏
+
+在 Codex 或 Claude Code 里可以直接说「用太元开 12 个光标，在 Illustrator 里一起画这张图，文字保持可编辑」。普通绘图默认关闭光标。打开后默认 12 个，也可以指定 1–24 个。每个光标负责一片区域，实际数量最多等于本次提交的对象数。它们由本机脚本模拟，共用一个文档。
+
+在仓库目录下运行约一分钟的演示，先绘制细胞，再把细胞核从紫色改成蓝色。绘图结束后临时光标图层自动移除，文档留在 Illustrator 中供你编辑和保存。
+
+```bash
+python3 examples/cursors/demo.py --output-root out --cursors 12
+```
+
+想把工具栏、画板和停靠的图层面板一同录下来，可以在上面命令末尾加上 `--record-window out/illustrator.mp4 --video-size 3840`。录制前请把目标窗口放在前台。窗口录制需要 macOS 13+、Swift 和系统录屏权限。若只要画板内容，`ai_session.py draw` 另有 `--video` 选项。[参数、局部更新和中途停止](references/cursors.md)
+
 ### 命令行一览
 
 ```bash
@@ -179,6 +197,7 @@ python3 scripts/compare.py --reference img.png --render out/render.png --out-dir
 
 ## 致谢
 
+* 多光标的视觉灵感来自 [cell_su7](https://github.com/yrui-cmd/cell_su7)。太元在自己的 SVG 对象和 Illustrator 会话上实现了分区调度、临时光标和窗口录制。
 * 示例原图来自 CellChat 工作流程图（Jin, Plikus & Nie, *Nature Protocols*），版权归原作者和出版方所有，这里仅用于演示重绘效果。
 * 感谢 [Claude](https://claude.ai)（Anthropic）在开发中的协助。
 

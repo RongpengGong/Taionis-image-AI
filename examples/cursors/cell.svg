@@ -1,0 +1,746 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1100" viewBox="0 0 1200 1100">
+  <title>Animal cell · Taionis image-AI</title>
+  <defs>
+    <linearGradient id="membrane" x1="0.12" y1="0.02" x2="0.78" y2="0.95">
+      <stop offset="0.00" stop-color="#7CEBE3" />
+      <stop offset="0.50" stop-color="#249CAA" />
+      <stop offset="1.00" stop-color="#165785" />
+    </linearGradient>
+    <linearGradient id="cytoplasm" x1="0.12" y1="0.02" x2="0.78" y2="0.95">
+      <stop offset="0.00" stop-color="#F2FFFC" />
+      <stop offset="0.50" stop-color="#DEFAF7" />
+      <stop offset="1.00" stop-color="#AAE0EC" />
+    </linearGradient>
+    <linearGradient id="lavender" x1="0.12" y1="0.02" x2="0.78" y2="0.95">
+      <stop offset="0.00" stop-color="#D0C6FF" />
+      <stop offset="0.50" stop-color="#9E86EF" />
+      <stop offset="1.00" stop-color="#7655CE" />
+    </linearGradient>
+    <linearGradient id="nuclear-envelope" x1="0.12" y1="0.02" x2="0.78" y2="0.95">
+      <stop offset="0.00" stop-color="#9D8AF8" />
+      <stop offset="0.50" stop-color="#704DC3" />
+      <stop offset="1.00" stop-color="#49378C" />
+    </linearGradient>
+    <linearGradient id="nucleolus" x1="0.12" y1="0.02" x2="0.78" y2="0.95">
+      <stop offset="0.00" stop-color="#FDADC6" />
+      <stop offset="0.50" stop-color="#DC5992" />
+      <stop offset="1.00" stop-color="#952964" />
+    </linearGradient>
+    <linearGradient id="golgi" x1="0.12" y1="0.02" x2="0.78" y2="0.95">
+      <stop offset="0.00" stop-color="#FFB6A1" />
+      <stop offset="0.50" stop-color="#FA807E" />
+      <stop offset="1.00" stop-color="#E55271" />
+    </linearGradient>
+    <linearGradient id="mito" x1="0.12" y1="0.02" x2="0.78" y2="0.95">
+      <stop offset="0.00" stop-color="#FFD270" />
+      <stop offset="0.50" stop-color="#FF9951" />
+      <stop offset="1.00" stop-color="#F66E42" />
+    </linearGradient>
+    <linearGradient id="matrix" x1="0.12" y1="0.02" x2="0.78" y2="0.95">
+      <stop offset="0.00" stop-color="#FFEDBA" />
+      <stop offset="0.50" stop-color="#FFD997" />
+      <stop offset="1.00" stop-color="#FFAB66" />
+    </linearGradient>
+    <linearGradient id="bubble" x1="0.12" y1="0.02" x2="0.78" y2="0.95">
+      <stop offset="0.00" stop-color="#B1F7EE" />
+      <stop offset="0.50" stop-color="#45D0C2" />
+      <stop offset="1.00" stop-color="#0B9EA5" />
+    </linearGradient>
+    <linearGradient id="plum" x1="0.12" y1="0.02" x2="0.78" y2="0.95">
+      <stop offset="0.00" stop-color="#F6CBEB" />
+      <stop offset="0.50" stop-color="#DF7FCB" />
+      <stop offset="1.00" stop-color="#A84799" />
+    </linearGradient>
+    <linearGradient id="amber" x1="0.12" y1="0.02" x2="0.78" y2="0.95">
+      <stop offset="0.00" stop-color="#FFEDA1" />
+      <stop offset="0.50" stop-color="#FFB341" />
+      <stop offset="1.00" stop-color="#EE753F" />
+    </linearGradient>
+    <linearGradient id="coral" x1="0.12" y1="0.02" x2="0.78" y2="0.95">
+      <stop offset="0.00" stop-color="#FFD7BE" />
+      <stop offset="0.50" stop-color="#FC8A85" />
+      <stop offset="1.00" stop-color="#DE476B" />
+    </linearGradient>
+    <linearGradient id="indigo" x1="0.12" y1="0.02" x2="0.78" y2="0.95">
+      <stop offset="0.00" stop-color="#B1D7FF" />
+      <stop offset="0.50" stop-color="#568ED7" />
+      <stop offset="1.00" stop-color="#3055AA" />
+    </linearGradient>
+  </defs>
+  <g data-ai-layer="Taionis">
+    <g id="Membrane">
+      <path id="cell-membrane" d="M611,127 C656.5,126.33 699.33,138 741,151 C782.67,164 826.17,179.33 861,205 C895.83,230.67 927.5,265.83 950,305 C972.5,344.17 986.17,394.83 996,440 C1005.83,485.17 1014,529.83 1009,576 C1004,622.17 983.33,674.83 966,717 C948.67,759.17 936.17,796.33 905,829 C873.83,861.67 820.67,893.17 779,913 C737.33,932.83 699.67,943.17 655,948 C610.33,952.83 556.5,950 511,942 C465.5,934 422.33,921.5 382,900 C341.67,878.5 297.67,847.33 269,813 C240.33,778.67 224.33,735.67 210,694 C195.67,652.33 184.67,605.83 183,563 C181.33,520.17 190.5,478 200,437 C209.5,396 217.33,355.33 240,317 C262.67,278.67 298,234 336,207 C374,180 422.17,168.33 468,155 C513.83,141.67 565.5,127.67 611,127 Z" fill="url(#membrane)" stroke="#195777" stroke-width="4.2" />
+      <path id="cytoplasm" d="M610.53,145.02 C654.07,144.38 695.06,155.54 734.94,167.99 C774.81,180.43 816.44,195.1 849.78,219.66 C883.11,244.23 913.42,277.88 934.95,315.36 C956.48,352.85 969.56,401.33 978.97,444.56 C988.38,487.78 996.2,530.53 991.41,574.71 C986.63,618.89 966.85,669.29 950.26,709.65 C933.67,750 921.71,785.57 891.88,816.83 C862.06,848.09 811.18,878.24 771.3,897.22 C731.43,916.2 695.38,926.09 652.63,930.71 C609.89,935.34 558.37,932.63 514.83,924.97 C471.28,917.32 429.97,905.35 391.37,884.78 C352.78,864.2 310.67,834.38 283.23,801.52 C255.8,768.66 240.49,727.51 226.77,687.64 C213.05,647.76 202.53,603.26 200.93,562.27 C199.34,521.28 208.11,480.92 217.2,441.69 C226.29,402.45 233.79,363.53 255.48,326.85 C277.17,290.16 310.99,247.42 347.35,221.58 C383.72,195.74 429.81,184.57 473.68,171.81 C517.54,159.05 566.98,145.66 610.53,145.02 Z" fill="url(#cytoplasm)" stroke="#EDFFFF" stroke-width="4" />
+      <path id="cell-p1" d="M610.77,135.8 C655.31,135.15 697.25,146.57 738.04,159.3 C778.83,172.02 821.42,187.03 855.52,212.16 C889.62,237.29 920.62,271.72 942.65,310.06 C964.68,348.41 978.06,398.01 987.68,442.23 C997.31,486.44 1005.31,530.17 1000.41,575.37 C995.52,620.57 975.28,672.13 958.31,713.41 C941.34,754.69 929.11,791.08 898.6,823.06 C868.08,855.04 816.03,885.88 775.24,905.29 C734.45,924.71 697.57,934.83 653.85,939.56 C610.12,944.29 557.41,941.52 512.87,933.68 C468.32,925.85 426.06,913.61 386.58,892.57 C347.09,871.52 304.02,841.01 275.95,807.39 C247.89,773.78 232.22,731.68 218.19,690.89 C204.16,650.1 193.39,604.58 191.76,562.64 C190.13,520.71 199.1,479.43 208.4,439.29 C217.7,399.15 225.37,359.34 247.56,321.81 C269.75,284.28 304.34,240.55 341.54,214.12 C378.75,187.69 425.9,176.26 470.77,163.21 C515.64,150.16 566.22,136.45 610.77,135.8 Z" fill="none" stroke="#BAFFEE" stroke-width="6" opacity="0.87" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.5 10.2" />
+      <path id="cell-p2" d="M610.44,148.37 C653.62,147.74 694.27,158.81 733.81,171.15 C773.35,183.48 814.63,198.03 847.69,222.39 C880.75,246.75 910.8,280.12 932.15,317.29 C953.5,354.46 966.47,402.54 975.8,445.41 C985.14,488.27 992.89,530.66 988.14,574.47 C983.4,618.28 963.78,668.26 947.33,708.28 C930.88,748.3 919.02,783.57 889.44,814.57 C859.87,845.57 809.41,875.46 769.87,894.28 C730.33,913.1 694.58,922.91 652.2,927.5 C609.81,932.08 558.72,929.4 515.54,921.8 C472.36,914.21 431.39,902.35 393.12,881.95 C354.84,861.54 313.09,831.97 285.88,799.38 C258.68,766.8 243.49,725.99 229.89,686.45 C216.29,646.91 205.85,602.78 204.27,562.13 C202.69,521.48 211.38,481.47 220.4,442.56 C229.42,403.65 236.85,365.06 258.36,328.68 C279.87,292.3 313.4,249.91 349.46,224.29 C385.53,198.67 431.24,187.59 474.73,174.94 C518.23,162.29 567.26,149 610.44,148.37 Z" fill="none" stroke="#368CA8" stroke-width="1.8" opacity="0.65" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p3" d="M610.89,131.19 C655.93,130.53 698.34,142.08 739.59,154.95 C780.84,167.82 823.9,183 858.39,208.41 C892.88,233.82 924.23,268.63 946.5,307.41 C968.77,346.18 982.3,396.34 992.04,441.06 C1001.77,485.78 1009.86,530 1004.91,575.7 C999.96,621.41 979.5,673.54 962.34,715.29 C945.18,757.03 932.81,793.83 901.95,826.17 C871.1,858.51 818.46,889.69 777.21,909.33 C735.96,928.96 698.67,939.2 654.45,943.98 C610.23,948.76 556.93,945.96 511.89,938.04 C466.84,930.12 424.11,917.75 384.18,896.46 C344.25,875.18 300.69,844.32 272.31,810.33 C243.93,776.34 228.09,733.77 213.9,692.52 C199.71,651.27 188.82,605.24 187.17,562.83 C185.52,520.43 194.59,478.68 204,438.09 C213.41,397.5 221.16,357.24 243.6,319.29 C266.04,281.34 301.02,237.12 338.64,210.39 C376.26,183.66 423.94,172.11 469.32,158.91 C514.69,145.71 565.85,131.85 610.89,131.19 Z" fill="none" stroke="#FFF" stroke-width="1.2" opacity="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p4" d="M518.81,927.62 C498.47,920.99 434.93,908.22 396.77,887.88 C358.62,867.55 316.99,838.06 289.87,805.58 C262.76,773.1 247.62,732.42 234.06,693.01 C220.5,653.59 210.09,609.6 208.52,569.08 C206.94,528.56 215.61,488.67 224.6,449.89 C233.59,411.1 241,372.63 262.44,336.37 C283.88,300.1 317.31,257.85 353.26,232.31 C389.2,206.76 434.77,195.73 478.13,183.11 C521.49,170.5 570.36,157.26 613.41,156.63 C656.45,156 715.89,175.55 736.39,179.33" fill="none" stroke="#FFFFFF" stroke-width="5.3" opacity="0.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p5" d="M924.5,316.87 C931.63,337.8 958.13,400.42 967.28,442.42 C976.42,484.43 984.02,525.97 979.37,568.9 C974.72,611.83 955.5,660.81 939.38,700.03 C923.26,739.25 911.64,773.81 882.65,804.19 C853.67,834.57 804.22,863.87 765.47,882.31 C726.72,900.75 691.69,910.37 650.15,914.86 C608.61,919.36 558.55,916.72 516.23,909.28 C473.92,901.84 416.25,876.73 396.26,870.22" fill="none" stroke="#82C8D9" stroke-width="7" opacity="0.5" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="Cytosol">
+      <path id="cell-p6" d="M251 425 C280 324 331 285 434 253 S670 205 730 247" fill="none" stroke="#FFF" stroke-width="3.3" opacity="0.75" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p7" d="M311 735 C385 854 579 919 735 856 S885 739 926 684" fill="none" stroke="#FFF" stroke-width="3.3" opacity="0.75" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p8" d="M242 502 C255 573 235 627 296 684" fill="none" stroke="#FFF" stroke-width="3.3" opacity="0.75" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p9" d="M689 196 C763 231 883 216 940 402" fill="none" stroke="#FFF" stroke-width="3.3" opacity="0.75" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p10" d="M366 825 C448 889 575 910 653 895" fill="none" stroke="#FFF" stroke-width="3.3" opacity="0.75" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p11" d="M238,507 C241.67,501 232.67,489 260,471 C287.33,453 352.17,400.33 402,399 C451.83,397.67 493.5,417.5 559,463 C624.5,508.5 736.67,635.83 795,672 C853.33,708.17 890,678.67 909,680" fill="none" stroke="#83C9DC" stroke-width="2" opacity="0.52" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p12" d="M248,510 C252.33,504 245,492 274,474 C303,456 368.83,403.33 422,402 C475.17,400.67 527.83,420.5 593,466 C658.17,511.5 759.67,638.83 813,675 C866.33,711.17 896.33,681.67 913,683" fill="none" stroke="#83C9DC" stroke-width="2" opacity="0.52" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p13" d="M258,502 C263,496 257.33,484 288,466 C318.67,448 385.5,395.33 442,394 C498.5,392.67 562.17,412.5 627,458 C691.83,503.5 782.67,630.83 831,667 C879.33,703.17 902.67,673.67 917,675" fill="none" stroke="#83C9DC" stroke-width="2" opacity="0.52" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p14" d="M268,500 C273.67,494 269.67,482 302,464 C334.33,446 402.17,393.33 462,392 C521.83,390.67 596.5,410.5 661,456 C725.5,501.5 805.67,628.83 849,665 C892.33,701.17 909,671.67 921,673" fill="none" stroke="#83C9DC" stroke-width="2" opacity="0.52" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p15" d="M278,527 C284.33,521 282,509 316,491 C350,473 418.83,420.33 482,419 C545.17,417.67 630.83,437.5 695,483 C759.17,528.5 828.67,655.83 867,692 C905.33,728.17 915.33,698.67 925,700" fill="none" stroke="#83C9DC" stroke-width="2" opacity="0.52" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p16" d="M288,497 C295,491 294.33,479 330,461 C365.67,443 435.5,390.33 502,389 C568.5,387.67 665.17,407.5 729,453 C792.83,498.5 851.67,625.83 885,662 C918.33,698.17 921.67,668.67 929,670" fill="none" stroke="#83C9DC" stroke-width="2" opacity="0.52" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p17" d="M392,814 C402.17,806.17 397.83,801.17 453,767 C508.17,732.83 667.17,656.33 723,609 C778.83,561.67 773.17,533 788,483 C802.83,433 808,338 812,309" fill="none" stroke="#73C5BC" stroke-width="2.4" opacity="0.4" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p18" d="M401,814 C411.17,806.17 406.33,801.17 462,767 C517.67,732.83 677.67,656.33 735,609 C792.33,561.67 789.83,533 806,483 C822.17,433 827.67,338 832,309" fill="none" stroke="#73C5BC" stroke-width="2.4" opacity="0.4" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p19" d="M410,814 C420.17,806.17 414.83,801.17 471,767 C527.17,732.83 688.17,656.33 747,609 C805.83,561.67 806.5,533 824,483 C841.5,433 847.33,338 852,309" fill="none" stroke="#73C5BC" stroke-width="2.4" opacity="0.4" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p20" d="M419,814 C429.17,806.17 423.33,801.17 480,767 C536.67,732.83 698.67,656.33 759,609 C819.33,561.67 823.17,533 842,483 C860.83,433 867,338 872,309" fill="none" stroke="#73C5BC" stroke-width="2.4" opacity="0.4" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+  </g>
+  <g data-ai-layer="02  ·  Mitochondria">
+    <g id="Mitochondrion-1" transform="translate(377 296) rotate(-32) scale(1.02)">
+      <path id="cell-p21" d="M-104.05,-0.07 C-106.24,-10.68 -100.35,-24.31 -91.93,-31.38 C-83.51,-38.45 -66.34,-41.48 -53.55,-42.49 C-40.76,-43.5 -28.47,-39.96 -15.17,-37.44 C-1.87,-34.91 12.61,-29.7 26.24,-27.34 C39.88,-24.98 54.52,-25.99 66.64,-23.3 C78.76,-20.61 91.72,-17.75 98.96,-11.18 C106.2,-4.61 109.73,7.17 110.07,16.09 C110.41,25.01 108.05,35.95 100.98,42.35 C93.91,48.75 81.29,52.45 67.65,54.47 C54.02,56.49 32.13,56.83 19.17,54.47 C6.21,52.11 -0.36,44.2 -10.12,40.33 C-19.88,36.46 -27.96,32.59 -39.41,31.24 C-50.86,29.89 -68.03,37.47 -78.8,32.25 C-89.57,27.03 -101.86,10.54 -104.05,-0.07 Z" fill="#316E86" opacity="0.17" />
+      <path id="mitochondrion-1" d="M-105,-7 C-107.17,-17.5 -101.33,-31 -93,-38 C-84.67,-45 -67.67,-48 -55,-49 C-42.33,-50 -30.17,-46.5 -17,-44 C-3.83,-41.5 10.5,-36.33 24,-34 C37.5,-31.67 52,-32.67 64,-30 C76,-27.33 88.83,-24.5 96,-18 C103.17,-11.5 106.67,0.17 107,9 C107.33,17.83 105,28.67 98,35 C91,41.33 78.5,45 65,47 C51.5,49 29.83,49.33 17,47 C4.17,44.67 -2.33,36.83 -12,33 C-21.67,29.17 -29.67,25.33 -41,24 C-52.33,22.67 -69.33,30.17 -80,25 C-90.67,19.83 -102.83,3.5 -105,-7 Z" fill="url(#mito)" stroke="#BD5937" stroke-width="3.3" />
+      <path id="cell-p22" d="M-94.5,-7.3 C-96.45,-16.75 -91.2,-28.9 -83.7,-35.2 C-76.2,-41.5 -60.9,-44.2 -49.5,-45.1 C-38.1,-46 -27.15,-42.85 -15.3,-40.6 C-3.45,-38.35 9.45,-33.7 21.6,-31.6 C33.75,-29.5 46.8,-30.4 57.6,-28 C68.4,-25.6 79.95,-23.05 86.4,-17.2 C92.85,-11.35 96,-0.85 96.3,7.1 C96.6,15.05 94.5,24.8 88.2,30.5 C81.9,36.2 70.65,39.5 58.5,41.3 C46.35,43.1 26.85,43.4 15.3,41.3 C3.75,39.2 -2.1,32.15 -10.8,28.7 C-19.5,25.25 -26.7,21.8 -36.9,20.6 C-47.1,19.4 -62.4,26.15 -72,21.5 C-81.6,16.85 -92.55,2.15 -94.5,-7.3 Z" fill="url(#matrix)" stroke="#FFEFAC" stroke-width="3" />
+      <path id="cell-p23" d="M-84 -23 C-76 -29 -64 -36 -65 -21 C-66 -9 -78 3 -65 7 C-53 10 -53 -15 -44 -26 C-36 -35 -26 -30 -29 -17 C-36 4 -39 13 -29 14 C-18 17 -18 -19 -4 -21 C11 -22 -12 23 3 26 C17 31 16 -12 29 -12 C42 -12 23 32 38 32 C51 31 47 -7 60 -7 C74 -5 54 28 70 27 C80 26 74 9 89 6" fill="none" stroke="#E96838" stroke-width="8.4" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p24" d="M-84 -23 C-76 -29 -64 -36 -65 -21 C-66 -9 -78 3 -65 7 C-53 10 -53 -15 -44 -26 C-36 -35 -26 -30 -29 -17 C-36 4 -39 13 -29 14 C-18 17 -18 -19 -4 -21 C11 -22 -12 23 3 26 C17 31 16 -12 29 -12 C42 -12 23 32 38 32 C51 31 47 -7 60 -7 C74 -5 54 28 70 27 C80 26 74 9 89 6" fill="none" stroke="#FFA859" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p25" d="M-97 -10 C-95 -38 -63 -47 -36 -39" fill="none" stroke="#FFFFE3" stroke-width="4.4" opacity="0.92" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p26" d="M52 40 C75 39 96 33 97 13" fill="none" stroke="#D25537" stroke-width="3" opacity="0.63" stroke-linecap="round" stroke-linejoin="round" />
+      <circle id="cell-c27" cx="-90.00" cy="-5.00" r="2.40" fill="#D25639" />
+      <circle id="cell-c28" cx="83.00" cy="19.00" r="3.80" fill="#FFFBE0" />
+    </g>
+    <g id="Mitochondrion-2" transform="translate(765 733) rotate(-27) scale(1.0)">
+      <path id="cell-p29" d="M-104.05,-0.07 C-106.24,-10.68 -100.35,-24.31 -91.93,-31.38 C-83.51,-38.45 -66.34,-41.48 -53.55,-42.49 C-40.76,-43.5 -28.47,-39.96 -15.17,-37.44 C-1.87,-34.91 12.61,-29.7 26.24,-27.34 C39.88,-24.98 54.52,-25.99 66.64,-23.3 C78.76,-20.61 91.72,-17.75 98.96,-11.18 C106.2,-4.61 109.73,7.17 110.07,16.09 C110.41,25.01 108.05,35.95 100.98,42.35 C93.91,48.75 81.29,52.45 67.65,54.47 C54.02,56.49 32.13,56.83 19.17,54.47 C6.21,52.11 -0.36,44.2 -10.12,40.33 C-19.88,36.46 -27.96,32.59 -39.41,31.24 C-50.86,29.89 -68.03,37.47 -78.8,32.25 C-89.57,27.03 -101.86,10.54 -104.05,-0.07 Z" fill="#316E86" opacity="0.17" />
+      <path id="mitochondrion-2" d="M-105,-7 C-107.17,-17.5 -101.33,-31 -93,-38 C-84.67,-45 -67.67,-48 -55,-49 C-42.33,-50 -30.17,-46.5 -17,-44 C-3.83,-41.5 10.5,-36.33 24,-34 C37.5,-31.67 52,-32.67 64,-30 C76,-27.33 88.83,-24.5 96,-18 C103.17,-11.5 106.67,0.17 107,9 C107.33,17.83 105,28.67 98,35 C91,41.33 78.5,45 65,47 C51.5,49 29.83,49.33 17,47 C4.17,44.67 -2.33,36.83 -12,33 C-21.67,29.17 -29.67,25.33 -41,24 C-52.33,22.67 -69.33,30.17 -80,25 C-90.67,19.83 -102.83,3.5 -105,-7 Z" fill="url(#mito)" stroke="#BD5937" stroke-width="3.3" />
+      <path id="cell-p30" d="M-94.5,-7.3 C-96.45,-16.75 -91.2,-28.9 -83.7,-35.2 C-76.2,-41.5 -60.9,-44.2 -49.5,-45.1 C-38.1,-46 -27.15,-42.85 -15.3,-40.6 C-3.45,-38.35 9.45,-33.7 21.6,-31.6 C33.75,-29.5 46.8,-30.4 57.6,-28 C68.4,-25.6 79.95,-23.05 86.4,-17.2 C92.85,-11.35 96,-0.85 96.3,7.1 C96.6,15.05 94.5,24.8 88.2,30.5 C81.9,36.2 70.65,39.5 58.5,41.3 C46.35,43.1 26.85,43.4 15.3,41.3 C3.75,39.2 -2.1,32.15 -10.8,28.7 C-19.5,25.25 -26.7,21.8 -36.9,20.6 C-47.1,19.4 -62.4,26.15 -72,21.5 C-81.6,16.85 -92.55,2.15 -94.5,-7.3 Z" fill="url(#matrix)" stroke="#FFEFAC" stroke-width="3" />
+      <path id="cell-p31" d="M-84 -23 C-76 -29 -64 -36 -65 -21 C-66 -9 -78 3 -65 7 C-53 10 -53 -15 -44 -26 C-36 -35 -26 -30 -29 -17 C-36 4 -39 13 -29 14 C-18 17 -18 -19 -4 -21 C11 -22 -12 23 3 26 C17 31 16 -12 29 -12 C42 -12 23 32 38 32 C51 31 47 -7 60 -7 C74 -5 54 28 70 27 C80 26 74 9 89 6" fill="none" stroke="#E96838" stroke-width="8.4" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p32" d="M-84 -23 C-76 -29 -64 -36 -65 -21 C-66 -9 -78 3 -65 7 C-53 10 -53 -15 -44 -26 C-36 -35 -26 -30 -29 -17 C-36 4 -39 13 -29 14 C-18 17 -18 -19 -4 -21 C11 -22 -12 23 3 26 C17 31 16 -12 29 -12 C42 -12 23 32 38 32 C51 31 47 -7 60 -7 C74 -5 54 28 70 27 C80 26 74 9 89 6" fill="none" stroke="#FFA859" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p33" d="M-97 -10 C-95 -38 -63 -47 -36 -39" fill="none" stroke="#FFFFE3" stroke-width="4.4" opacity="0.92" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p34" d="M52 40 C75 39 96 33 97 13" fill="none" stroke="#D25537" stroke-width="3" opacity="0.63" stroke-linecap="round" stroke-linejoin="round" />
+      <circle id="cell-c35" cx="-90.00" cy="-5.00" r="2.40" fill="#D25639" />
+      <circle id="cell-c36" cx="83.00" cy="19.00" r="3.80" fill="#FFFBE0" />
+    </g>
+    <g id="Mitochondrion-3" transform="translate(331 781) rotate(37) scale(0.735)">
+      <path id="cell-p37" d="M-104.05,-0.07 C-106.24,-10.68 -100.35,-24.31 -91.93,-31.38 C-83.51,-38.45 -66.34,-41.48 -53.55,-42.49 C-40.76,-43.5 -28.47,-39.96 -15.17,-37.44 C-1.87,-34.91 12.61,-29.7 26.24,-27.34 C39.88,-24.98 54.52,-25.99 66.64,-23.3 C78.76,-20.61 91.72,-17.75 98.96,-11.18 C106.2,-4.61 109.73,7.17 110.07,16.09 C110.41,25.01 108.05,35.95 100.98,42.35 C93.91,48.75 81.29,52.45 67.65,54.47 C54.02,56.49 32.13,56.83 19.17,54.47 C6.21,52.11 -0.36,44.2 -10.12,40.33 C-19.88,36.46 -27.96,32.59 -39.41,31.24 C-50.86,29.89 -68.03,37.47 -78.8,32.25 C-89.57,27.03 -101.86,10.54 -104.05,-0.07 Z" fill="#316E86" opacity="0.17" />
+      <path id="mitochondrion-3" d="M-105,-7 C-107.17,-17.5 -101.33,-31 -93,-38 C-84.67,-45 -67.67,-48 -55,-49 C-42.33,-50 -30.17,-46.5 -17,-44 C-3.83,-41.5 10.5,-36.33 24,-34 C37.5,-31.67 52,-32.67 64,-30 C76,-27.33 88.83,-24.5 96,-18 C103.17,-11.5 106.67,0.17 107,9 C107.33,17.83 105,28.67 98,35 C91,41.33 78.5,45 65,47 C51.5,49 29.83,49.33 17,47 C4.17,44.67 -2.33,36.83 -12,33 C-21.67,29.17 -29.67,25.33 -41,24 C-52.33,22.67 -69.33,30.17 -80,25 C-90.67,19.83 -102.83,3.5 -105,-7 Z" fill="url(#mito)" stroke="#BD5937" stroke-width="3.3" />
+      <path id="cell-p38" d="M-94.5,-7.3 C-96.45,-16.75 -91.2,-28.9 -83.7,-35.2 C-76.2,-41.5 -60.9,-44.2 -49.5,-45.1 C-38.1,-46 -27.15,-42.85 -15.3,-40.6 C-3.45,-38.35 9.45,-33.7 21.6,-31.6 C33.75,-29.5 46.8,-30.4 57.6,-28 C68.4,-25.6 79.95,-23.05 86.4,-17.2 C92.85,-11.35 96,-0.85 96.3,7.1 C96.6,15.05 94.5,24.8 88.2,30.5 C81.9,36.2 70.65,39.5 58.5,41.3 C46.35,43.1 26.85,43.4 15.3,41.3 C3.75,39.2 -2.1,32.15 -10.8,28.7 C-19.5,25.25 -26.7,21.8 -36.9,20.6 C-47.1,19.4 -62.4,26.15 -72,21.5 C-81.6,16.85 -92.55,2.15 -94.5,-7.3 Z" fill="url(#matrix)" stroke="#FFEFAC" stroke-width="3" />
+      <path id="cell-p39" d="M-84 -23 C-76 -29 -64 -36 -65 -21 C-66 -9 -78 3 -65 7 C-53 10 -53 -15 -44 -26 C-36 -35 -26 -30 -29 -17 C-36 4 -39 13 -29 14 C-18 17 -18 -19 -4 -21 C11 -22 -12 23 3 26 C17 31 16 -12 29 -12 C42 -12 23 32 38 32 C51 31 47 -7 60 -7 C74 -5 54 28 70 27 C80 26 74 9 89 6" fill="none" stroke="#E96838" stroke-width="8.4" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p40" d="M-84 -23 C-76 -29 -64 -36 -65 -21 C-66 -9 -78 3 -65 7 C-53 10 -53 -15 -44 -26 C-36 -35 -26 -30 -29 -17 C-36 4 -39 13 -29 14 C-18 17 -18 -19 -4 -21 C11 -22 -12 23 3 26 C17 31 16 -12 29 -12 C42 -12 23 32 38 32 C51 31 47 -7 60 -7 C74 -5 54 28 70 27 C80 26 74 9 89 6" fill="none" stroke="#FFA859" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p41" d="M-97 -10 C-95 -38 -63 -47 -36 -39" fill="none" stroke="#FFFFE3" stroke-width="4.4" opacity="0.92" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p42" d="M52 40 C75 39 96 33 97 13" fill="none" stroke="#D25537" stroke-width="3" opacity="0.63" stroke-linecap="round" stroke-linejoin="round" />
+      <circle id="cell-c43" cx="-90.00" cy="-5.00" r="2.40" fill="#D25639" />
+      <circle id="cell-c44" cx="83.00" cy="19.00" r="3.80" fill="#FFFBE0" />
+    </g>
+  </g>
+  <g data-ai-layer="03  ·  Golgi apparatus">
+    <g id="Golgi" transform="translate(814 339) rotate(31) scale(0.88)">
+      <path id="cell-p45" d="M-93.84,-56 C-101.12,-55.5 -106.72,-61.17 -107.28,-65 C-107.84,-68.83 -103.36,-76.33 -97.2,-79 C-91.04,-81.67 -81.38,-78.67 -70.32,-81 C-59.26,-83.33 -43.44,-90.33 -30.84,-93 C-18.24,-95.67 -5.78,-97.5 5.28,-97 C16.34,-96.5 26.42,-92.17 35.52,-90 C44.62,-87.83 51.9,-85.5 59.88,-84 C67.86,-82.5 78.22,-83.67 83.4,-81 C88.58,-78.33 91.38,-71.67 90.96,-68 C90.54,-64.33 85.22,-59.33 80.88,-59 C76.54,-58.67 72.9,-63.5 64.92,-66 C56.94,-68.5 43.22,-72 33,-74 C22.78,-76 13.96,-77.67 3.6,-78 C-6.76,-78.33 -17.96,-77.67 -29.16,-76 C-40.36,-74.33 -52.82,-71.33 -63.6,-68 C-74.38,-64.67 -86.56,-56.5 -93.84,-56 Z" fill="url(#golgi)" stroke="#C24761" stroke-width="2.6" />
+      <path id="cell-p46" d="M-92.16,-74 C-86.42,-74.83 -68.64,-76.67 -57.72,-79 C-46.8,-81.33 -36.86,-86.17 -26.64,-88 C-16.42,-89.83 -9.42,-91.5 3.6,-90 C16.62,-88.5 39.02,-81.5 51.48,-79 C63.94,-76.5 73.88,-75.67 78.36,-75" fill="none" stroke="#FFD8BE" stroke-width="3.2" opacity="0.85" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p47" d="M-93.96,-27 C-102.28,-26.5 -108.68,-32.17 -109.32,-36 C-109.96,-39.83 -104.84,-47.33 -97.8,-50 C-90.76,-52.67 -79.72,-49.67 -67.08,-52 C-54.44,-54.33 -36.36,-61.33 -21.96,-64 C-7.56,-66.67 6.68,-68.5 19.32,-68 C31.96,-67.5 43.48,-63.17 53.88,-61 C64.28,-58.83 72.6,-56.5 81.72,-55 C90.84,-53.5 102.68,-54.67 108.6,-52 C114.52,-49.33 117.72,-42.67 117.24,-39 C116.76,-35.33 110.68,-30.33 105.72,-30 C100.76,-29.67 96.6,-34.5 87.48,-37 C78.36,-39.5 62.68,-43 51,-45 C39.32,-47 29.24,-48.67 17.4,-49 C5.56,-49.33 -7.24,-48.67 -20.04,-47 C-32.84,-45.33 -47.08,-42.33 -59.4,-39 C-71.72,-35.67 -85.64,-27.5 -93.96,-27 Z" fill="url(#golgi)" stroke="#C24761" stroke-width="2.6" />
+      <path id="cell-p48" d="M-92.04,-45 C-85.48,-45.83 -65.16,-47.67 -52.68,-50 C-40.2,-52.33 -28.84,-57.17 -17.16,-59 C-5.48,-60.83 2.52,-62.5 17.4,-61 C32.28,-59.5 57.88,-52.5 72.12,-50 C86.36,-47.5 97.72,-46.67 102.84,-46" fill="none" stroke="#FFD8BE" stroke-width="3.2" opacity="0.85" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p49" d="M-105,2 C-113.67,2.5 -120.33,-3.17 -121,-7 C-121.67,-10.83 -116.33,-18.33 -109,-21 C-101.67,-23.67 -90.17,-20.67 -77,-23 C-63.83,-25.33 -45,-32.33 -30,-35 C-15,-37.67 -0.17,-39.5 13,-39 C26.17,-38.5 38.17,-34.17 49,-32 C59.83,-29.83 68.5,-27.5 78,-26 C87.5,-24.5 99.83,-25.67 106,-23 C112.17,-20.33 115.5,-13.67 115,-10 C114.5,-6.33 108.17,-1.33 103,-1 C97.83,-0.67 93.5,-5.5 84,-8 C74.5,-10.5 58.17,-14 46,-16 C33.83,-18 23.33,-19.67 11,-20 C-1.33,-20.33 -14.67,-19.67 -28,-18 C-41.33,-16.33 -56.17,-13.33 -69,-10 C-81.83,-6.67 -96.33,1.5 -105,2 Z" fill="url(#golgi)" stroke="#C24761" stroke-width="2.6" />
+      <path id="cell-p50" d="M-103,-16 C-96.17,-16.83 -75,-18.67 -62,-21 C-49,-23.33 -37.17,-28.17 -25,-30 C-12.83,-31.83 -4.5,-33.5 11,-32 C26.5,-30.5 53.17,-23.5 68,-21 C82.83,-18.5 94.67,-17.67 100,-17" fill="none" stroke="#FFD8BE" stroke-width="3.2" opacity="0.85" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p51" d="M-87.96,31 C-96.28,31.5 -102.68,25.83 -103.32,22 C-103.96,18.17 -98.84,10.67 -91.8,8 C-84.76,5.33 -73.72,8.33 -61.08,6 C-48.44,3.67 -30.36,-3.33 -15.96,-6 C-1.56,-8.67 12.68,-10.5 25.32,-10 C37.96,-9.5 49.48,-5.17 59.88,-3 C70.28,-0.83 78.6,1.5 87.72,3 C96.84,4.5 108.68,3.33 114.6,6 C120.52,8.67 123.72,15.33 123.24,19 C122.76,22.67 116.68,27.67 111.72,28 C106.76,28.33 102.6,23.5 93.48,21 C84.36,18.5 68.68,15 57,13 C45.32,11 35.24,9.33 23.4,9 C11.56,8.67 -1.24,9.33 -14.04,11 C-26.84,12.67 -41.08,15.67 -53.4,19 C-65.72,22.33 -79.64,30.5 -87.96,31 Z" fill="url(#golgi)" stroke="#C24761" stroke-width="2.6" />
+      <path id="cell-p52" d="M-86.04,13 C-79.48,12.17 -59.16,10.33 -46.68,8 C-34.2,5.67 -22.84,0.83 -11.16,-1 C0.52,-2.83 8.52,-4.5 23.4,-3 C38.28,-1.5 63.88,5.5 78.12,8 C92.36,10.5 103.72,11.33 108.84,12" fill="none" stroke="#FFD8BE" stroke-width="3.2" opacity="0.85" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p53" d="M-87.85,60 C-95.22,60.5 -100.88,54.83 -101.45,51 C-102.02,47.17 -97.48,39.67 -91.25,37 C-85.02,34.33 -75.24,37.33 -64.05,35 C-52.86,32.67 -36.85,25.67 -24.1,23 C-11.35,20.33 1.26,18.5 12.45,19 C23.64,19.5 33.84,23.83 43.05,26 C52.26,28.17 59.62,30.5 67.7,32 C75.78,33.5 86.26,32.33 91.5,35 C96.74,37.67 99.57,44.33 99.15,48 C98.72,51.67 93.34,56.67 88.95,57 C84.56,57.33 80.88,52.5 72.8,50 C64.72,47.5 50.84,44 40.5,42 C30.16,40 21.23,38.33 10.75,38 C0.27,37.67 -11.07,38.33 -22.4,40 C-33.73,41.67 -46.34,44.67 -57.25,48 C-68.16,51.33 -80.48,59.5 -87.85,60 Z" fill="url(#golgi)" stroke="#C24761" stroke-width="2.6" />
+      <path id="cell-p54" d="M-86.15,42 C-80.34,41.17 -62.35,39.33 -51.3,37 C-40.25,34.67 -30.19,29.83 -19.85,28 C-9.51,26.17 -2.42,24.5 10.75,26 C23.92,27.5 46.59,34.5 59.2,37 C71.81,39.5 81.87,40.33 86.4,41" fill="none" stroke="#FFD8BE" stroke-width="3.2" opacity="0.85" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p55" d="M-78.66,89 C-84.38,89.5 -88.78,83.83 -89.22,80 C-89.66,76.17 -86.14,68.67 -81.3,66 C-76.46,63.33 -68.87,66.33 -60.18,64 C-51.49,61.67 -39.06,54.67 -29.16,52 C-19.26,49.33 -9.47,47.5 -0.78,48 C7.91,48.5 15.83,52.83 22.98,55 C30.13,57.17 35.85,59.5 42.12,61 C48.39,62.5 56.53,61.33 60.6,64 C64.67,66.67 66.87,73.33 66.54,77 C66.21,80.67 62.03,85.67 58.62,86 C55.21,86.33 52.35,81.5 46.08,79 C39.81,76.5 29.03,73 21,71 C12.97,69 6.04,67.33 -2.1,67 C-10.24,66.67 -19.04,67.33 -27.84,69 C-36.64,70.67 -46.43,73.67 -54.9,77 C-63.37,80.33 -72.94,88.5 -78.66,89 Z" fill="url(#golgi)" stroke="#C24761" stroke-width="2.6" />
+      <path id="cell-p56" d="M-77.34,71 C-72.83,70.17 -58.86,68.33 -50.28,66 C-41.7,63.67 -33.89,58.83 -25.86,57 C-17.83,55.17 -12.33,53.5 -2.1,55 C8.13,56.5 25.73,63.5 35.52,66 C45.31,68.5 53.12,69.33 56.64,70" fill="none" stroke="#FFD8BE" stroke-width="3.2" opacity="0.85" stroke-linecap="round" stroke-linejoin="round" />
+      <circle id="cell-c57" cx="-119.00" cy="-45.00" r="10.00" fill="url(#coral)" stroke="#D75167" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e58" cx="-121.80" cy="-48.90" rx="3.20" ry="1.90" fill="white" opacity="0.72" transform="rotate(-27 -121.8 -48.9)" />
+      <circle id="cell-c59" cx="-95.00" cy="83.00" r="12.00" fill="url(#coral)" stroke="#D75167" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e60" cx="-98.36" cy="78.32" rx="3.84" ry="2.28" fill="white" opacity="0.72" transform="rotate(-27 -98.36 78.32)" />
+      <circle id="cell-c61" cx="109.00" cy="54.00" r="10.00" fill="url(#coral)" stroke="#D75167" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e62" cx="106.20" cy="50.10" rx="3.20" ry="1.90" fill="white" opacity="0.72" transform="rotate(-27 106.2 50.1)" />
+      <circle id="cell-c63" cx="108.00" cy="-78.00" r="9.00" fill="url(#coral)" stroke="#D75167" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e64" cx="105.48" cy="-81.51" rx="2.88" ry="1.71" fill="white" opacity="0.72" transform="rotate(-27 105.48 -81.51)" />
+      <circle id="cell-c65" cx="21.00" cy="-113.00" r="14.00" fill="url(#coral)" stroke="#D75167" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e66" cx="17.08" cy="-118.46" rx="4.48" ry="2.66" fill="white" opacity="0.72" transform="rotate(-27 17.08 -118.46)" />
+      <circle id="cell-c67" cx="-73.00" cy="-96.00" r="8.00" fill="url(#coral)" stroke="#D75167" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e68" cx="-75.24" cy="-99.12" rx="2.56" ry="1.52" fill="white" opacity="0.72" transform="rotate(-27 -75.24 -99.12)" />
+      <circle id="cell-c69" cx="63.00" cy="112.00" r="9.00" fill="url(#coral)" stroke="#D75167" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e70" cx="60.48" cy="108.49" rx="2.88" ry="1.71" fill="white" opacity="0.72" transform="rotate(-27 60.48 108.49)" />
+      <circle id="cell-c71" cx="-127.00" cy="25.00" r="7.00" fill="url(#coral)" stroke="#D75167" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e72" cx="-128.96" cy="22.27" rx="2.24" ry="1.33" fill="white" opacity="0.72" transform="rotate(-27 -128.96 22.27)" />
+    </g>
+    <g id="Golgi-vesicles">
+      <circle id="cell-c73" cx="746.00" cy="217.00" r="9.00" fill="url(#coral)" stroke="#D75167" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e74" cx="743.48" cy="213.49" rx="2.88" ry="1.71" fill="white" opacity="0.72" transform="rotate(-27 743.48 213.49)" />
+      <circle id="cell-c75" cx="767.00" cy="250.00" r="6.00" fill="url(#coral)" stroke="#D75167" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e76" cx="765.32" cy="247.66" rx="1.92" ry="1.14" fill="white" opacity="0.72" transform="rotate(-27 765.32 247.66)" />
+      <circle id="cell-c77" cx="762.00" cy="408.00" r="12.00" fill="url(#coral)" stroke="#D75167" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e78" cx="758.64" cy="403.32" rx="3.84" ry="2.28" fill="white" opacity="0.72" transform="rotate(-27 758.64 403.32)" />
+      <circle id="cell-c79" cx="810.00" cy="469.00" r="18.00" fill="url(#coral)" stroke="#D75167" stroke-width="1.26" opacity="1" />
+      <ellipse id="cell-e80" cx="804.96" cy="461.98" rx="5.76" ry="3.42" fill="white" opacity="0.72" transform="rotate(-27 804.96 461.98)" />
+      <path id="cell-p81" d="M823.96,471.71 A14.22,14.22 0 0 1 799.27,478.33" fill="none" stroke="#D75167" stroke-width="1.6" />
+      <circle id="cell-c82" cx="852.00" cy="448.00" r="8.00" fill="url(#coral)" stroke="#D75167" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e83" cx="849.76" cy="444.88" rx="2.56" ry="1.52" fill="white" opacity="0.72" transform="rotate(-27 849.76 444.88)" />
+      <circle id="cell-c84" cx="941.00" cy="383.00" r="12.00" fill="url(#coral)" stroke="#D75167" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e85" cx="937.64" cy="378.32" rx="3.84" ry="2.28" fill="white" opacity="0.72" transform="rotate(-27 937.64 378.32)" />
+      <circle id="cell-c86" cx="955.00" cy="419.00" r="8.00" fill="url(#coral)" stroke="#D75167" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e87" cx="952.76" cy="415.88" rx="2.56" ry="1.52" fill="white" opacity="0.72" transform="rotate(-27 952.76 415.88)" />
+    </g>
+  </g>
+  <g data-ai-layer="04  ·  Endoplasmic reticulum">
+    <g id="Smooth-ER">
+      <path id="cell-p88" d="M525 270 C489 220 551 185 578 209 C613 241 642 198 677 222 S705 294 667 290 C618 284 651 253 605 259 C565 267 598 316 631 318" fill="none" stroke="#167DA1" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p89" d="M492 297 C509 329 552 323 554 293 S519 254 556 238 C588 225 593 256 619 242 S659 231 668 251" fill="none" stroke="#167DA1" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p90" d="M698 236 C716 212 691 182 660 189 S623 213 607 183" fill="none" stroke="#167DA1" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p91" d="M486 246 Q486 288 520 293" fill="none" stroke="#167DA1" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p92" d="M669 290 C687 302 679 329 650 337" fill="none" stroke="#167DA1" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p93" d="M525 270 C489 220 551 185 578 209 C613 241 642 198 677 222 S705 294 667 290 C618 284 651 253 605 259 C565 267 598 316 631 318" fill="none" stroke="#57C7D3" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p94" d="M492 297 C509 329 552 323 554 293 S519 254 556 238 C588 225 593 256 619 242 S659 231 668 251" fill="none" stroke="#57C7D3" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p95" d="M698 236 C716 212 691 182 660 189 S623 213 607 183" fill="none" stroke="#57C7D3" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p96" d="M486 246 Q486 288 520 293" fill="none" stroke="#57C7D3" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p97" d="M669 290 C687 302 679 329 650 337" fill="none" stroke="#57C7D3" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p98" d="M525 270 C489 220 551 185 578 209 C613 241 642 198 677 222 S705 294 667 290 C618 284 651 253 605 259 C565 267 598 316 631 318" fill="none" stroke="#B6F9ED" stroke-width="3.1" opacity="0.7" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p99" d="M492 297 C509 329 552 323 554 293 S519 254 556 238 C588 225 593 256 619 242 S659 231 668 251" fill="none" stroke="#B6F9ED" stroke-width="3.1" opacity="0.7" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p100" d="M698 236 C716 212 691 182 660 189 S623 213 607 183" fill="none" stroke="#B6F9ED" stroke-width="3.1" opacity="0.7" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p101" d="M486 246 Q486 288 520 293" fill="none" stroke="#B6F9ED" stroke-width="3.1" opacity="0.7" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p102" d="M669 290 C687 302 679 329 650 337" fill="none" stroke="#B6F9ED" stroke-width="3.1" opacity="0.7" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="Rough-ER">
+      <path id="cell-p103" d="M442,361 C434.5,368.17 407.33,387.5 397,404 C386.67,420.5 381.67,441.33 380,460 C378.33,478.67 383.17,497.83 387,516 C390.83,534.17 393.33,551 403,569 C412.67,587 425.67,608.33 445,624 C464.33,639.67 495.5,655.67 519,663 C542.5,670.33 565.83,669 586,668 C606.17,667 622.17,663.17 640,657 C657.83,650.83 677.83,642.33 693,631 C708.17,619.67 724.67,596 731,589" fill="none" stroke="#1A678D" stroke-width="21" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p104" d="M442,361 C434.5,368.17 407.33,387.5 397,404 C386.67,420.5 381.67,441.33 380,460 C378.33,478.67 383.17,497.83 387,516 C390.83,534.17 393.33,551 403,569 C412.67,587 425.67,608.33 445,624 C464.33,639.67 495.5,655.67 519,663 C542.5,670.33 565.83,669 586,668 C606.17,667 622.17,663.17 640,657 C657.83,650.83 677.83,642.33 693,631 C708.17,619.67 724.67,596 731,589" fill="none" stroke="#43A9C6" stroke-width="16.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p105" d="M444.6,358 C437.1,365.17 409.93,384.5 399.6,401 C389.27,417.5 384.27,438.33 382.6,457 C380.93,475.67 385.77,494.83 389.6,513 C393.43,531.17 395.93,548 405.6,566 C415.27,584 428.27,605.33 447.6,621 C466.93,636.67 498.1,652.67 521.6,660 C545.1,667.33 568.43,666 588.6,665 C608.77,664 624.77,660.17 642.6,654 C660.43,647.83 680.43,639.33 695.6,628 C710.77,616.67 727.27,593 733.6,586" fill="none" stroke="#A1F0EB" stroke-width="5.9" opacity="0.94" stroke-linecap="round" stroke-linejoin="round" />
+      <circle id="cell-c106" cx="425.75" cy="364.08" r="4.32" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c107" cx="415.87" cy="398.41" r="4.19" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c108" cx="403.14" cy="414.75" r="4.04" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c109" cx="376.71" cy="439.86" r="3.74" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c110" cx="372.49" cy="472.46" r="3.32" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c111" cx="375.87" cy="499.50" r="3.28" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c112" cx="380.50" cy="525.62" r="3.14" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c113" cx="406.28" cy="548.72" r="4.26" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c114" cx="414.75" cy="569.56" r="3.61" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c115" cx="429.28" cy="588.58" r="3.72" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c116" cx="443.48" cy="607.18" r="3.70" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c117" cx="458.18" cy="620.77" r="3.13" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c118" cx="480.86" cy="632.72" r="3.50" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c119" cx="499.89" cy="663.10" r="4.35" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c120" cx="526.57" cy="672.59" r="3.64" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c121" cx="551.82" cy="656.42" r="3.18" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c122" cx="572.21" cy="676.00" r="3.80" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c123" cx="591.98" cy="657.60" r="4.35" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c124" cx="618.23" cy="652.25" r="3.54" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c125" cx="655.17" cy="659.58" r="3.74" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c126" cx="678.55" cy="648.11" r="3.32" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c127" cx="707.95" cy="627.89" r="3.61" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c128" cx="725.00" cy="609.05" r="3.85" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <path id="cell-p129" d="M384,364 C381,370.83 372,388.5 366,405 C360,421.5 348.83,441.83 348,463 C347.17,484.17 354.67,508 361,532 C367.33,556 370.5,584.83 386,607 C401.5,629.17 432,651.17 454,665 C476,678.83 493.67,684.67 518,690 C542.33,695.33 576.5,698.5 600,697 C623.5,695.5 636.67,691.33 659,681 C681.33,670.67 721.5,642.67 734,635" fill="none" stroke="#1A678D" stroke-width="21" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p130" d="M384,364 C381,370.83 372,388.5 366,405 C360,421.5 348.83,441.83 348,463 C347.17,484.17 354.67,508 361,532 C367.33,556 370.5,584.83 386,607 C401.5,629.17 432,651.17 454,665 C476,678.83 493.67,684.67 518,690 C542.33,695.33 576.5,698.5 600,697 C623.5,695.5 636.67,691.33 659,681 C681.33,670.67 721.5,642.67 734,635" fill="none" stroke="#4EBECD" stroke-width="16.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p131" d="M386.6,361 C383.6,367.83 374.6,385.5 368.6,402 C362.6,418.5 351.43,438.83 350.6,460 C349.77,481.17 357.27,505 363.6,529 C369.93,553 373.1,581.83 388.6,604 C404.1,626.17 434.6,648.17 456.6,662 C478.6,675.83 496.27,681.67 520.6,687 C544.93,692.33 579.1,695.5 602.6,694 C626.1,692.5 639.27,688.33 661.6,678 C683.93,667.67 724.1,639.67 736.6,632" fill="none" stroke="#A1F0EB" stroke-width="5.9" opacity="0.94" stroke-linecap="round" stroke-linejoin="round" />
+      <circle id="cell-c132" cx="389.33" cy="374.24" r="3.74" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c133" cx="363.45" cy="388.42" r="4.03" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c134" cx="370.91" cy="419.54" r="3.59" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c135" cx="362.27" cy="447.39" r="3.33" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c136" cx="358.40" cy="469.59" r="3.57" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c137" cx="345.15" cy="496.50" r="3.51" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c138" cx="366.88" cy="514.61" r="4.20" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c139" cx="355.92" cy="545.21" r="3.15" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c140" cx="380.41" cy="561.78" r="4.11" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c141" cx="372.86" cy="596.03" r="4.13" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c142" cx="398.64" cy="605.95" r="3.26" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c143" cx="415.42" cy="620.26" r="3.75" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c144" cx="432.71" cy="635.01" r="3.15" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c145" cx="435.79" cy="661.30" r="3.19" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c146" cx="458.49" cy="676.42" r="4.29" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c147" cx="488.09" cy="668.65" r="4.02" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c148" cx="509.12" cy="676.87" r="3.56" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c149" cx="526.46" cy="681.69" r="4.17" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c150" cx="553.29" cy="702.05" r="3.79" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c151" cx="584.73" cy="686.66" r="4.03" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c152" cx="614.71" cy="702.34" r="4.06" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c153" cx="642.25" cy="694.87" r="3.63" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c154" cx="668.77" cy="685.57" r="3.51" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c155" cx="679.97" cy="657.58" r="3.35" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c156" cx="706.25" cy="662.58" r="3.32" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c157" cx="727.78" cy="649.37" r="3.22" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <path id="cell-p158" d="M310,381 C314.5,386.83 335.5,400.67 337,416 C338.5,431.33 320,450.67 319,473 C318,495.33 319.33,520.33 331,550 C342.67,579.67 365.5,626.17 389,651 C412.5,675.83 446.33,687 472,699 C497.67,711 516.67,719.83 543,723 C569.33,726.17 602.33,724.5 630,718 C657.67,711.5 695.83,689.67 709,684" fill="none" stroke="#1A678D" stroke-width="21" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p159" d="M310,381 C314.5,386.83 335.5,400.67 337,416 C338.5,431.33 320,450.67 319,473 C318,495.33 319.33,520.33 331,550 C342.67,579.67 365.5,626.17 389,651 C412.5,675.83 446.33,687 472,699 C497.67,711 516.67,719.83 543,723 C569.33,726.17 602.33,724.5 630,718 C657.67,711.5 695.83,689.67 709,684" fill="none" stroke="#43A9C6" stroke-width="16.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p160" d="M312.6,378 C317.1,383.83 338.1,397.67 339.6,413 C341.1,428.33 322.6,447.67 321.6,470 C320.6,492.33 321.93,517.33 333.6,547 C345.27,576.67 368.1,623.17 391.6,648 C415.1,672.83 448.93,684 474.6,696 C500.27,708 519.27,716.83 545.6,720 C571.93,723.17 604.93,721.5 632.6,715 C660.27,708.5 698.43,686.67 711.6,681" fill="none" stroke="#A1F0EB" stroke-width="5.9" opacity="0.94" stroke-linecap="round" stroke-linejoin="round" />
+      <circle id="cell-c161" cx="308.49" cy="393.77" r="3.97" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c162" cx="320.90" cy="409.87" r="3.57" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c163" cx="342.61" cy="428.13" r="3.67" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c164" cx="315.49" cy="454.24" r="3.63" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c165" cx="311.54" cy="483.57" r="4.05" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c166" cx="333.11" cy="505.12" r="3.58" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c167" cx="319.23" cy="532.94" r="3.78" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c168" cx="342.72" cy="552.34" r="3.23" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c169" cx="338.51" cy="581.16" r="3.36" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c170" cx="365.91" cy="592.71" r="4.32" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c171" cx="361.35" cy="620.92" r="4.04" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c172" cx="374.02" cy="642.98" r="4.15" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c173" cx="390.87" cy="662.48" r="3.44" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c174" cx="422.54" cy="660.00" r="3.99" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c175" cx="440.75" cy="670.53" r="4.20" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c176" cx="462.53" cy="683.12" r="3.80" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c177" cx="484.01" cy="693.56" r="3.63" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c178" cx="501.05" cy="718.32" r="4.21" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c179" cx="528.42" cy="708.57" r="3.22" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c180" cx="556.55" cy="731.24" r="3.43" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c181" cx="580.71" cy="711.82" r="3.64" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c182" cx="609.17" cy="710.18" r="3.29" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c183" cx="643.72" cy="721.89" r="3.95" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c184" cx="663.08" cy="693.97" r="3.19" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c185" cx="690.94" cy="681.97" r="3.29" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <path id="cell-p186" d="M281,413 C283.83,421.5 293.83,439.83 298,464 C302.17,488.17 299.33,530.33 306,558 C312.67,585.67 321.17,608.17 338,630 C354.83,651.83 385.17,673.67 407,689 C428.83,704.33 447.5,712.17 469,722 C490.5,731.83 511.17,743.67 536,748 C560.83,752.33 596.5,750.5 618,748 C639.5,745.5 657.17,735.5 665,733" fill="none" stroke="#1A678D" stroke-width="21" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p187" d="M281,413 C283.83,421.5 293.83,439.83 298,464 C302.17,488.17 299.33,530.33 306,558 C312.67,585.67 321.17,608.17 338,630 C354.83,651.83 385.17,673.67 407,689 C428.83,704.33 447.5,712.17 469,722 C490.5,731.83 511.17,743.67 536,748 C560.83,752.33 596.5,750.5 618,748 C639.5,745.5 657.17,735.5 665,733" fill="none" stroke="#4EBECD" stroke-width="16.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p188" d="M283.6,410 C286.43,418.5 296.43,436.83 300.6,461 C304.77,485.17 301.93,527.33 308.6,555 C315.27,582.67 323.77,605.17 340.6,627 C357.43,648.83 387.77,670.67 409.6,686 C431.43,701.33 450.1,709.17 471.6,719 C493.1,728.83 513.77,740.67 538.6,745 C563.43,749.33 599.1,747.5 620.6,745 C642.1,742.5 659.77,732.5 667.6,730" fill="none" stroke="#A1F0EB" stroke-width="5.9" opacity="0.94" stroke-linecap="round" stroke-linejoin="round" />
+      <circle id="cell-c189" cx="292.12" cy="417.91" r="3.68" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c190" cx="284.13" cy="450.85" r="3.78" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c191" cx="289.89" cy="474.87" r="3.72" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c192" cx="309.77" cy="496.12" r="3.80" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c193" cx="293.91" cy="522.06" r="4.12" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c194" cx="295.90" cy="545.47" r="4.05" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c195" cx="301.39" cy="569.79" r="4.09" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c196" cx="311.90" cy="593.44" r="4.04" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c197" cx="323.16" cy="618.77" r="4.23" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c198" cx="337.56" cy="641.47" r="3.93" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c199" cx="367.06" cy="643.01" r="4.03" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c200" cx="385.44" cy="658.72" r="4.13" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c201" cx="403.27" cy="673.97" r="3.30" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c202" cx="418.55" cy="684.95" r="3.93" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c203" cx="431.09" cy="712.02" r="3.11" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c204" cx="461.03" cy="707.56" r="3.94" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c205" cx="478.99" cy="716.22" r="3.91" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c206" cx="502.80" cy="725.46" r="3.31" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c207" cx="518.13" cy="750.72" r="3.94" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c208" cx="544.57" cy="757.00" r="3.18" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c209" cx="570.89" cy="739.00" r="3.42" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c210" cx="598.33" cy="739.00" r="3.91" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c211" cx="624.68" cy="736.42" r="3.68" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c212" cx="648.02" cy="728.97" r="3.81" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <path id="cell-p213" d="M271,487 C272.33,500.83 272.5,544.5 279,570 C285.5,595.5 292.67,617.83 310,640 C327.33,662.17 358.5,684.83 383,703 C407.5,721.17 435,737.83 457,749 C479,760.17 493.17,765.33 515,770 C536.83,774.67 575.83,775.83 588,777" fill="none" stroke="#1A678D" stroke-width="21" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p214" d="M271,487 C272.33,500.83 272.5,544.5 279,570 C285.5,595.5 292.67,617.83 310,640 C327.33,662.17 358.5,684.83 383,703 C407.5,721.17 435,737.83 457,749 C479,760.17 493.17,765.33 515,770 C536.83,774.67 575.83,775.83 588,777" fill="none" stroke="#43A9C6" stroke-width="16.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p215" d="M273.6,484 C274.93,497.83 275.1,541.5 281.6,567 C288.1,592.5 295.27,614.83 312.6,637 C329.93,659.17 361.1,681.83 385.6,700 C410.1,718.17 437.6,734.83 459.6,746 C481.6,757.17 495.77,762.33 517.6,767 C539.43,771.67 578.43,772.83 590.6,774" fill="none" stroke="#A1F0EB" stroke-width="5.9" opacity="0.94" stroke-linecap="round" stroke-linejoin="round" />
+      <circle id="cell-c216" cx="263.25" cy="500.36" r="3.47" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c217" cx="283.33" cy="521.14" r="3.92" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c218" cx="286.18" cy="550.71" r="4.20" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c219" cx="290.88" cy="574.60" r="3.83" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c220" cx="285.56" cy="607.04" r="4.16" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c221" cx="294.78" cy="627.86" r="4.12" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c222" cx="320.80" cy="637.43" r="4.01" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c223" cx="327.57" cy="667.05" r="3.71" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c224" cx="346.43" cy="683.33" r="4.24" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c225" cx="364.55" cy="698.96" r="3.56" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c226" cx="397.78" cy="701.59" r="3.97" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c227" cx="409.56" cy="730.11" r="3.84" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c228" cx="445.04" cy="730.97" r="3.20" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c229" cx="463.43" cy="760.90" r="4.19" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c230" cx="492.35" cy="771.37" r="4.04" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c231" cx="522.21" cy="761.65" r="4.18" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c232" cx="544.89" cy="781.91" r="3.13" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+      <circle id="cell-c233" cx="572.41" cy="766.46" r="3.54" fill="#1D4D79" stroke="#DBFFFF" stroke-width="0.9" />
+    </g>
+  </g>
+  <g data-ai-layer="05  ·  Nucleus">
+    <g id="Nucleus" transform="translate(573 493) rotate(-18) scale(1)">
+      <path id="cell-p234" d="M173.48,11.02 C177.39,37.71 169.06,55.05 160.22,75.28 C151.38,95.51 138.63,117.27 120.44,132.4 C102.25,147.53 74.88,159.6 51.08,166.06 C27.28,172.52 3.14,173.71 -22.36,171.16 C-47.86,168.61 -79.82,162.15 -101.92,150.76 C-124.02,139.37 -142.04,121.52 -154.96,102.82 C-167.88,84.12 -177.06,62.53 -179.44,38.56 C-181.82,14.59 -178.93,-16.69 -169.24,-41 C-159.55,-65.31 -139.66,-90.64 -121.3,-107.3 C-102.94,-123.96 -80.16,-133.48 -59.08,-140.96 C-38,-148.44 -16.24,-152.69 5.18,-152.18 C26.6,-151.67 47.51,-149.12 69.44,-137.9 C91.37,-126.68 119.42,-109.68 136.76,-84.86 C154.1,-60.04 169.57,-15.67 173.48,11.02 Z" fill="#375B97" opacity="0.24" />
+      <path id="nuclear-membrane" d="M174,1 C177.83,27.17 169.67,44.17 161,64 C152.33,83.83 139.83,105.17 122,120 C104.17,134.83 77.33,146.67 54,153 C30.67,159.33 7,160.5 -18,158 C-43,155.5 -74.33,149.17 -96,138 C-117.67,126.83 -135.33,109.33 -148,91 C-160.67,72.67 -169.67,51.5 -172,28 C-174.33,4.5 -171.5,-26.17 -162,-50 C-152.5,-73.83 -133,-98.67 -115,-115 C-97,-131.33 -74.67,-140.67 -54,-148 C-33.33,-155.33 -12,-159.5 9,-159 C30,-158.5 50.5,-156 72,-145 C93.5,-134 121,-117.33 138,-93 C155,-68.67 170.17,-25.17 174,1 Z" fill="url(#nuclear-envelope)" stroke="#443E8C" stroke-width="4.7" />
+      <path id="nucleus-body" d="M157.47,0.91 C160.94,24.59 153.55,39.97 145.71,57.92 C137.86,75.87 126.55,95.18 110.41,108.6 C94.27,122.02 69.99,132.73 48.87,138.47 C27.75,144.2 6.34,145.25 -16.29,142.99 C-38.91,140.73 -67.27,135 -86.88,124.89 C-106.49,114.78 -122.48,98.95 -133.94,82.36 C-145.4,65.76 -153.55,46.61 -155.66,25.34 C-157.77,4.07 -155.21,-23.68 -146.61,-45.25 C-138.01,-66.82 -120.37,-89.29 -104.08,-104.08 C-87.78,-118.86 -67.57,-127.3 -48.87,-133.94 C-30.17,-140.58 -10.86,-144.35 8.14,-143.9 C27.15,-143.44 45.7,-141.18 65.16,-131.22 C84.62,-121.27 109.5,-106.19 124.89,-84.17 C140.28,-62.14 154,-22.78 157.47,0.91 Z" fill="url(#lavender)" stroke="#E6DDFF" stroke-width="4.2" />
+      <path id="cell-p235" d="M-148.78,24.22 C-147.34,12.97 -148.35,-22.63 -140.13,-43.25 C-131.91,-63.87 -115.04,-85.35 -99.47,-99.47 C-83.91,-113.6 -64.59,-121.68 -46.71,-128.02 C-28.83,-134.36 -10.38,-137.97 7.79,-137.53 C25.95,-137.1 43.68,-134.94 62.28,-125.42 C80.88,-115.91 104.67,-101.49 119.37,-80.44 C134.07,-59.4 147.19,-21.77 150.51,0.86 C153.83,23.5 141.14,46.28 139.26,55.36" fill="none" stroke="#E3D8FF" stroke-width="4.3" opacity="0.75" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p236" d="M137.82,54.78 C132.25,62.77 119.7,90.02 104.43,102.72 C89.17,115.42 66.2,125.55 46.22,130.97 C26.25,136.39 5.99,137.39 -15.41,135.25 C-36.81,133.11 -63.63,127.69 -82.18,118.13 C-100.72,108.57 -115.85,93.59 -126.69,77.9 C-137.53,62.2 -143.81,32.96 -147.23,23.97" fill="none" stroke="#6744B6" stroke-width="4.7" opacity="0.67" stroke-linecap="round" stroke-linejoin="round" />
+      <circle id="cell-c237" cx="166.34" cy="0.96" r="7.10" fill="#FFF" stroke="#4A3F91" stroke-width="2.2" />
+      <circle id="cell-c238" cx="166.34" cy="0.96" r="3.40" fill="#654AAA" />
+      <circle id="cell-c239" cx="153.92" cy="61.18" r="7.10" fill="#FFF" stroke="#4A3F91" stroke-width="2.2" />
+      <circle id="cell-c240" cx="153.92" cy="61.18" r="3.40" fill="#654AAA" />
+      <circle id="cell-c241" cx="116.63" cy="114.72" r="7.10" fill="#FFF" stroke="#4A3F91" stroke-width="2.2" />
+      <circle id="cell-c242" cx="116.63" cy="114.72" r="3.40" fill="#654AAA" />
+      <circle id="cell-c243" cx="51.62" cy="146.27" r="7.10" fill="#FFF" stroke="#4A3F91" stroke-width="2.2" />
+      <circle id="cell-c244" cx="51.62" cy="146.27" r="3.40" fill="#654AAA" />
+      <circle id="cell-c245" cx="-17.21" cy="151.05" r="7.10" fill="#FFF" stroke="#4A3F91" stroke-width="2.2" />
+      <circle id="cell-c246" cx="-17.21" cy="151.05" r="3.40" fill="#654AAA" />
+      <circle id="cell-c247" cx="-91.78" cy="131.93" r="7.10" fill="#FFF" stroke="#4A3F91" stroke-width="2.2" />
+      <circle id="cell-c248" cx="-91.78" cy="131.93" r="3.40" fill="#654AAA" />
+      <circle id="cell-c249" cx="-141.49" cy="87.00" r="7.10" fill="#FFF" stroke="#4A3F91" stroke-width="2.2" />
+      <circle id="cell-c250" cx="-141.49" cy="87.00" r="3.40" fill="#654AAA" />
+      <circle id="cell-c251" cx="-164.43" cy="26.77" r="7.10" fill="#FFF" stroke="#4A3F91" stroke-width="2.2" />
+      <circle id="cell-c252" cx="-164.43" cy="26.77" r="3.40" fill="#654AAA" />
+      <circle id="cell-c253" cx="-154.87" cy="-47.80" r="7.10" fill="#FFF" stroke="#4A3F91" stroke-width="2.2" />
+      <circle id="cell-c254" cx="-154.87" cy="-47.80" r="3.40" fill="#654AAA" />
+      <circle id="cell-c255" cx="-109.94" cy="-109.94" r="7.10" fill="#FFF" stroke="#4A3F91" stroke-width="2.2" />
+      <circle id="cell-c256" cx="-109.94" cy="-109.94" r="3.40" fill="#654AAA" />
+      <circle id="cell-c257" cx="-51.62" cy="-141.49" r="7.10" fill="#FFF" stroke="#4A3F91" stroke-width="2.2" />
+      <circle id="cell-c258" cx="-51.62" cy="-141.49" r="3.40" fill="#654AAA" />
+      <circle id="cell-c259" cx="8.60" cy="-152.00" r="7.10" fill="#FFF" stroke="#4A3F91" stroke-width="2.2" />
+      <circle id="cell-c260" cx="8.60" cy="-152.00" r="3.40" fill="#654AAA" />
+      <circle id="cell-c261" cx="68.83" cy="-138.62" r="7.10" fill="#FFF" stroke="#4A3F91" stroke-width="2.2" />
+      <circle id="cell-c262" cx="68.83" cy="-138.62" r="3.40" fill="#654AAA" />
+      <circle id="cell-c263" cx="131.93" cy="-88.91" r="7.10" fill="#FFF" stroke="#4A3F91" stroke-width="2.2" />
+      <circle id="cell-c264" cx="131.93" cy="-88.91" r="3.40" fill="#654AAA" />
+      <g id="Chromatin">
+        <path id="cell-p265" d="M-96,-67 C-90.33,-70.33 -66,-89.33 -62,-87 C-58,-84.67 -75.5,-58.33 -72,-53 C-68.5,-47.67 -48,-51.5 -41,-55 C-34,-58.5 -33.83,-75.67 -30,-74 C-26.17,-72.33 -14.83,-52.5 -18,-45 C-21.17,-37.5 -40.5,-34.83 -49,-29 C-57.5,-23.17 -59.17,-10.17 -69,-10 C-78.83,-9.83 -104.33,-31.33 -108,-28 C-111.67,-24.67 -89.17,1.5 -91,10 C-92.83,18.5 -114.33,20.83 -119,23" fill="none" stroke="#7151BA" stroke-width="8" opacity="0.87" stroke-linecap="round" stroke-linejoin="round" />
+        <path id="cell-p266" d="M-94,-69 C-88.33,-72.33 -64,-91.33 -60,-89 C-56,-86.67 -73.5,-60.33 -70,-55 C-66.5,-49.67 -46,-53.5 -39,-57 C-32,-60.5 -31.83,-77.67 -28,-76 C-24.17,-74.33 -12.83,-54.5 -16,-47 C-19.17,-39.5 -38.5,-36.83 -47,-31 C-55.5,-25.17 -57.17,-12.17 -67,-12 C-76.83,-11.83 -102.33,-33.33 -106,-30 C-109.67,-26.67 -87.17,-0.5 -89,8 C-90.83,16.5 -112.33,18.83 -117,21" fill="none" stroke="#C4B6FE" stroke-width="2.4" opacity="0.95" stroke-linecap="round" stroke-linejoin="round" />
+        <path id="cell-p267" d="M24,-109 C27.83,-108.5 44.83,-109.67 47,-106 C49.17,-102.33 31,-89.83 37,-87 C43,-84.17 70.33,-94.83 83,-89 C95.67,-83.17 113.67,-56.5 113,-52 C112.33,-47.5 85.17,-65.67 79,-62 C72.83,-58.33 79.5,-36.5 76,-30 C72.5,-23.5 61,-24.17 58,-23" fill="none" stroke="#7151BA" stroke-width="8" opacity="0.87" stroke-linecap="round" stroke-linejoin="round" />
+        <path id="cell-p268" d="M26,-111 C29.83,-110.5 46.83,-111.67 49,-108 C51.17,-104.33 33,-91.83 39,-89 C45,-86.17 72.33,-96.83 85,-91 C97.67,-85.17 115.67,-58.5 115,-54 C114.33,-49.5 87.17,-67.67 81,-64 C74.83,-60.33 81.5,-38.5 78,-32 C74.5,-25.5 63,-26.17 60,-25" fill="none" stroke="#C4B6FE" stroke-width="2.4" opacity="0.95" stroke-linecap="round" stroke-linejoin="round" />
+        <path id="cell-p269" d="M-112,67 C-106.33,63.17 -88.67,44.33 -78,44 C-67.33,43.67 -50.33,58 -48,65 C-45.67,72 -66.5,80.17 -64,86 C-61.5,91.83 -41.67,102.33 -33,100 C-24.33,97.67 -19.17,72.83 -12,72 C-4.83,71.17 6.83,86.83 10,95 C13.17,103.17 7.5,116.67 7,121" fill="none" stroke="#7151BA" stroke-width="8" opacity="0.87" stroke-linecap="round" stroke-linejoin="round" />
+        <path id="cell-p270" d="M-110,65 C-104.33,61.17 -86.67,42.33 -76,42 C-65.33,41.67 -48.33,56 -46,63 C-43.67,70 -64.5,78.17 -62,84 C-59.5,89.83 -39.67,100.33 -31,98 C-22.33,95.67 -17.17,70.83 -10,70 C-2.83,69.17 8.83,84.83 12,93 C15.17,101.17 9.5,114.67 9,119" fill="none" stroke="#C4B6FE" stroke-width="2.4" opacity="0.95" stroke-linecap="round" stroke-linejoin="round" />
+        <path id="cell-p271" d="M51,104 C54,98 62.33,70.5 69,68 C75.67,65.5 86.5,90.67 91,89 C95.5,87.33 91.67,65.33 96,58 C100.33,50.67 116.83,51.17 117,45 C117.17,38.83 95.5,29.33 97,21 C98.5,12.67 121.17,-0.67 126,-5" fill="none" stroke="#7151BA" stroke-width="8" opacity="0.87" stroke-linecap="round" stroke-linejoin="round" />
+        <path id="cell-p272" d="M53,102 C56,96 64.33,68.5 71,66 C77.67,63.5 88.5,88.67 93,87 C97.5,85.33 93.67,63.33 98,56 C102.33,48.67 118.83,49.17 119,43 C119.17,36.83 97.5,27.33 99,19 C100.5,10.67 123.17,-2.67 128,-7" fill="none" stroke="#C4B6FE" stroke-width="2.4" opacity="0.95" stroke-linecap="round" stroke-linejoin="round" />
+        <path id="cell-p273" d="M-30,-115 C-25.83,-111.5 -8.67,-101.17 -5,-94 C-1.33,-86.83 -11.17,-77 -8,-72 C-4.83,-67 7.17,-62.17 14,-64 C20.83,-65.83 29.83,-79.83 33,-83" fill="none" stroke="#7151BA" stroke-width="8" opacity="0.87" stroke-linecap="round" stroke-linejoin="round" />
+        <path id="cell-p274" d="M-28,-117 C-23.83,-113.5 -6.67,-103.17 -3,-96 C0.67,-88.83 -9.17,-79 -6,-74 C-2.83,-69 9.17,-64.17 16,-66 C22.83,-67.83 31.83,-81.83 35,-85" fill="none" stroke="#C4B6FE" stroke-width="2.4" opacity="0.95" stroke-linecap="round" stroke-linejoin="round" />
+        <circle id="cell-c275" cx="81.20" cy="34.80" r="4.50" fill="#F2DFFF" opacity="0.68" />
+        <circle id="cell-c276" cx="-4.16" cy="93.33" r="4.15" fill="#7356B6" opacity="0.68" />
+        <circle id="cell-c277" cx="84.87" cy="69.79" r="2.41" fill="#F2DFFF" opacity="0.68" />
+        <circle id="cell-c278" cx="-97.05" cy="28.80" r="2.94" fill="#F2DFFF" opacity="0.68" />
+        <circle id="cell-c279" cx="-109.84" cy="-46.07" r="3.59" fill="#F2DFFF" opacity="0.68" />
+        <circle id="cell-c280" cx="84.74" cy="-8.11" r="1.89" fill="#7356B6" opacity="0.68" />
+        <circle id="cell-c281" cx="79.21" cy="68.23" r="3.46" fill="#F2DFFF" opacity="0.68" />
+        <circle id="cell-c282" cx="38.27" cy="95.86" r="3.06" fill="#F2DFFF" opacity="0.68" />
+        <circle id="cell-c283" cx="-33.27" cy="-91.40" r="2.97" fill="#7356B6" opacity="0.68" />
+        <circle id="cell-c284" cx="-18.04" cy="-79.10" r="2.32" fill="#7356B6" opacity="0.68" />
+        <circle id="cell-c285" cx="-21.90" cy="89.27" r="2.93" fill="#D7CCFF" opacity="0.68" />
+        <circle id="cell-c286" cx="-112.83" cy="50.98" r="1.86" fill="#F2DFFF" opacity="0.68" />
+        <circle id="cell-c287" cx="76.51" cy="81.05" r="2.24" fill="#7356B6" opacity="0.68" />
+        <circle id="cell-c288" cx="-101.70" cy="-56.66" r="2.87" fill="#7356B6" opacity="0.68" />
+        <circle id="cell-c289" cx="-97.09" cy="29.29" r="3.33" fill="#D7CCFF" opacity="0.68" />
+        <circle id="cell-c290" cx="99.41" cy="-43.09" r="3.95" fill="#7356B6" opacity="0.68" />
+        <circle id="cell-c291" cx="-70.49" cy="60.96" r="2.60" fill="#7356B6" opacity="0.68" />
+        <circle id="cell-c292" cx="88.87" cy="-6.60" r="3.63" fill="#F2DFFF" opacity="0.68" />
+        <circle id="cell-c293" cx="70.06" cy="46.78" r="3.68" fill="#D7CCFF" opacity="0.68" />
+        <circle id="cell-c294" cx="111.88" cy="-33.11" r="2.66" fill="#D7CCFF" opacity="0.68" />
+        <circle id="cell-c295" cx="-55.69" cy="-75.91" r="4.22" fill="#D7CCFF" opacity="0.68" />
+        <circle id="cell-c296" cx="-12.69" cy="-96.19" r="3.88" fill="#D7CCFF" opacity="0.68" />
+        <circle id="cell-c297" cx="1.32" cy="-93.79" r="4.49" fill="#7356B6" opacity="0.68" />
+        <circle id="cell-c298" cx="28.06" cy="-85.65" r="3.91" fill="#7356B6" opacity="0.68" />
+        <circle id="cell-c299" cx="-46.14" cy="-98.14" r="2.05" fill="#F2DFFF" opacity="0.68" />
+        <circle id="cell-c300" cx="82.73" cy="-24.36" r="4.20" fill="#D7CCFF" opacity="0.68" />
+        <circle id="cell-c301" cx="106.17" cy="22.59" r="3.64" fill="#7356B6" opacity="0.68" />
+        <circle id="cell-c302" cx="87.63" cy="-21.44" r="2.92" fill="#D7CCFF" opacity="0.68" />
+        <circle id="cell-c303" cx="30.84" cy="-94.04" r="4.46" fill="#F2DFFF" opacity="0.68" />
+        <circle id="cell-c304" cx="102.21" cy="-17.20" r="4.40" fill="#7356B6" opacity="0.68" />
+        <circle id="cell-c305" cx="-46.92" cy="73.66" r="2.32" fill="#7356B6" opacity="0.68" />
+        <circle id="cell-c306" cx="102.08" cy="10.22" r="2.36" fill="#D7CCFF" opacity="0.68" />
+        <circle id="cell-c307" cx="110.15" cy="37.19" r="2.81" fill="#D7CCFF" opacity="0.68" />
+        <circle id="cell-c308" cx="37.51" cy="-79.55" r="1.97" fill="#D7CCFF" opacity="0.68" />
+        <circle id="cell-c309" cx="-52.45" cy="-74.74" r="3.37" fill="#F2DFFF" opacity="0.68" />
+        <circle id="cell-c310" cx="-82.42" cy="-25.88" r="3.39" fill="#7356B6" opacity="0.68" />
+      </g>
+      <g id="Nucleolus">
+        <ellipse id="cell-e311" cx="17.00" cy="9.00" rx="65.00" ry="56.00" fill="#6440AA" opacity="0.65" />
+        <ellipse id="nucleolus-core" cx="15.00" cy="0.00" rx="66.00" ry="57.00" fill="url(#nucleolus)" stroke="#913878" stroke-width="3" />
+        <path id="cell-p312" d="M-38 -19 C-27 -44 6 -58 36 -46" fill="none" stroke="#FFD7E1" stroke-width="5.6" opacity="0.89" stroke-linecap="round" stroke-linejoin="round" />
+        <path id="cell-p313" d="M0 43 C24 52 63 29 68 8" fill="none" stroke="#A43371" stroke-width="5" opacity="0.7" stroke-linecap="round" stroke-linejoin="round" />
+        <circle id="cell-c314" cx="8.29" cy="18.67" r="1.46" fill="#B53477" opacity="0.8" />
+        <circle id="cell-c315" cx="31.03" cy="6.02" r="2.41" fill="#B53477" opacity="0.8" />
+        <circle id="cell-c316" cx="-18.48" cy="13.60" r="3.69" fill="#FFA7B8" opacity="0.8" />
+        <circle id="cell-c317" cx="6.90" cy="-19.65" r="3.25" fill="#B53477" opacity="0.8" />
+        <circle id="cell-c318" cx="-18.48" cy="22.51" r="3.97" fill="#FFACC7" opacity="0.8" />
+        <circle id="cell-c319" cx="28.27" cy="10.17" r="4.08" fill="#FFA7B8" opacity="0.8" />
+        <circle id="cell-c320" cx="32.62" cy="-14.69" r="2.10" fill="#FFA7B8" opacity="0.8" />
+        <circle id="cell-c321" cx="35.64" cy="-16.60" r="3.81" fill="#FFACC7" opacity="0.8" />
+        <circle id="cell-c322" cx="36.26" cy="11.37" r="3.33" fill="#FFACC7" opacity="0.8" />
+        <circle id="cell-c323" cx="-16.72" cy="3.91" r="1.86" fill="#FFACC7" opacity="0.8" />
+        <circle id="cell-c324" cx="2.33" cy="-3.24" r="2.97" fill="#FFA7B8" opacity="0.8" />
+        <circle id="cell-c325" cx="17.66" cy="-1.27" r="1.45" fill="#B53477" opacity="0.8" />
+        <circle id="cell-c326" cx="50.06" cy="-8.18" r="2.77" fill="#FFACC7" opacity="0.8" />
+        <circle id="cell-c327" cx="33.87" cy="-27.27" r="2.66" fill="#B53477" opacity="0.8" />
+        <circle id="cell-c328" cx="11.14" cy="-15.29" r="4.03" fill="#B53477" opacity="0.8" />
+        <circle id="cell-c329" cx="35.11" cy="-14.68" r="2.03" fill="#B53477" opacity="0.8" />
+        <circle id="cell-c330" cx="43.62" cy="-28.29" r="2.04" fill="#B53477" opacity="0.8" />
+        <circle id="cell-c331" cx="14.50" cy="-5.38" r="3.43" fill="#FFACC7" opacity="0.8" />
+        <circle id="cell-c332" cx="20.94" cy="0.59" r="2.63" fill="#FFA7B8" opacity="0.8" />
+        <circle id="cell-c333" cx="-10.37" cy="13.93" r="2.06" fill="#B53477" opacity="0.8" />
+        <circle id="cell-c334" cx="18.69" cy="2.35" r="2.54" fill="#FFA7B8" opacity="0.8" />
+        <circle id="cell-c335" cx="18.22" cy="-1.07" r="3.74" fill="#FFA7B8" opacity="0.8" />
+        <circle id="cell-c336" cx="3.20" cy="-6.09" r="3.26" fill="#FFACC7" opacity="0.8" />
+        <circle id="cell-c337" cx="45.11" cy="5.65" r="2.74" fill="#B53477" opacity="0.8" />
+        <circle id="cell-c338" cx="-3.32" cy="-3.69" r="2.82" fill="#FFACC7" opacity="0.8" />
+        <circle id="cell-c339" cx="51.05" cy="-9.65" r="1.93" fill="#FFACC7" opacity="0.8" />
+      </g>
+    </g>
+  </g>
+  <g data-ai-layer="06  ·  Vesicles">
+    <g id="Lysosome">
+      <circle id="cell-c340" cx="888.00" cy="527.00" r="54.00" fill="url(#plum)" stroke="#9E4B96" stroke-width="3.78" opacity="1" />
+      <ellipse id="cell-e341" cx="872.88" cy="505.94" rx="17.28" ry="10.26" fill="white" opacity="0.72" transform="rotate(-27 872.88 505.94)" />
+      <path id="cell-p342" d="M929.88,535.14 A42.660000000000004,42.660000000000004 0 0 1 855.80,554.99" fill="none" stroke="#9E4B96" stroke-width="4.32" />
+      <circle id="cell-c343" cx="906.94" cy="530.00" r="3.22" fill="#B04787" />
+      <circle id="cell-c344" cx="911.50" cy="550.50" r="4.23" fill="#873E91" />
+      <circle id="cell-c345" cx="892.01" cy="552.29" r="5.37" fill="#873E91" />
+      <circle id="cell-c346" cx="874.32" cy="553.85" r="3.00" fill="#B04787" />
+      <circle id="cell-c347" cx="855.77" cy="543.42" r="4.61" fill="#B04787" />
+      <circle id="cell-c348" cx="869.44" cy="524.06" r="3.86" fill="#F6B1CF" />
+      <circle id="cell-c349" cx="868.71" cy="507.71" r="5.80" fill="#873E91" />
+      <circle id="cell-c350" cx="883.03" cy="495.61" r="5.50" fill="#873E91" />
+      <circle id="cell-c351" cx="900.56" cy="502.35" r="4.72" fill="#B04787" />
+      <circle id="cell-c352" cx="908.05" cy="516.79" r="5.17" fill="#B04787" />
+      <circle id="cell-c353" cx="420.00" cy="830.00" r="23.00" fill="url(#plum)" stroke="#9E4B96" stroke-width="1.61" opacity="1" />
+      <ellipse id="cell-e354" cx="413.56" cy="821.03" rx="7.36" ry="4.37" fill="white" opacity="0.72" transform="rotate(-27 413.56 821.03)" />
+      <path id="cell-p355" d="M437.84,833.47 A18.17,18.17 0 0 1 406.29,841.92" fill="none" stroke="#9E4B96" stroke-width="1.84" />
+      <circle id="cell-c356" cx="435.11" cy="832.39" r="2.32" fill="#873E91" />
+      <circle id="cell-c357" cx="428.53" cy="838.53" r="1.88" fill="#B04787" />
+      <circle id="cell-c358" cx="422.30" cy="844.53" r="1.47" fill="#873E91" />
+      <circle id="cell-c359" cx="417.38" cy="835.15" r="2.00" fill="#873E91" />
+      <circle id="cell-c360" cx="410.41" cy="834.89" r="1.93" fill="#F6B1CF" />
+      <circle id="cell-c361" cx="406.95" cy="827.93" r="2.41" fill="#F6B1CF" />
+      <circle id="cell-c362" cx="412.14" cy="822.14" r="1.78" fill="#873E91" />
+      <circle id="cell-c363" cx="418.56" cy="820.88" r="1.98" fill="#873E91" />
+      <circle id="cell-c364" cx="426.90" cy="816.45" r="2.04" fill="#B04787" />
+      <circle id="cell-c365" cx="430.56" cy="824.62" r="2.66" fill="#F6B1CF" />
+      <circle id="cell-c366" cx="630.00" cy="813.00" r="25.00" fill="url(#plum)" stroke="#9E4B96" stroke-width="1.75" opacity="1" />
+      <ellipse id="cell-e367" cx="623.00" cy="803.25" rx="8.00" ry="4.75" fill="white" opacity="0.72" transform="rotate(-27 623.0 803.25)" />
+      <path id="cell-p368" d="M649.39,816.77 A19.75,19.75 0 0 1 615.09,825.96" fill="none" stroke="#9E4B96" stroke-width="2" />
+      <circle id="cell-c369" cx="645.45" cy="815.45" r="2.30" fill="#873E91" />
+      <circle id="cell-c370" cx="638.70" cy="821.70" r="2.13" fill="#B04787" />
+      <circle id="cell-c371" cx="632.51" cy="828.85" r="3.00" fill="#873E91" />
+      <circle id="cell-c372" cx="622.66" cy="827.41" r="1.62" fill="#F6B1CF" />
+      <circle id="cell-c373" cx="623.81" cy="816.15" r="2.07" fill="#B04787" />
+      <circle id="cell-c374" cx="622.48" cy="811.81" r="1.78" fill="#873E91" />
+      <circle id="cell-c375" cx="622.74" cy="805.74" r="2.54" fill="#B04787" />
+      <circle id="cell-c376" cx="627.74" cy="798.72" r="2.41" fill="#873E91" />
+      <circle id="cell-c377" cx="634.82" cy="803.54" r="2.30" fill="#B04787" />
+      <circle id="cell-c378" cx="638.88" cy="808.47" r="2.69" fill="#B04787" />
+    </g>
+    <g id="Transport-vesicles">
+      <circle id="cell-c379" cx="887.00" cy="751.00" r="29.00" fill="url(#bubble)" stroke="#128895" stroke-width="2.03" opacity="1" />
+      <ellipse id="cell-e380" cx="878.88" cy="739.69" rx="9.28" ry="5.51" fill="white" opacity="0.72" transform="rotate(-27 878.88 739.69)" />
+      <path id="cell-p381" d="M909.49,755.37 A22.91,22.91 0 0 1 869.71,766.03" fill="none" stroke="#128895" stroke-width="2.32" />
+      <circle id="cell-c382" cx="921.00" cy="704.00" r="19.00" fill="url(#bubble)" stroke="#128895" stroke-width="1.33" opacity="1" />
+      <ellipse id="cell-e383" cx="915.68" cy="696.59" rx="6.08" ry="3.61" fill="white" opacity="0.72" transform="rotate(-27 915.68 696.59)" />
+      <path id="cell-p384" d="M935.73,706.86 A15.010000000000002,15.010000000000002 0 0 1 909.67,713.85" fill="none" stroke="#128895" stroke-width="1.6" />
+      <circle id="cell-c385" cx="868.00" cy="819.00" r="12.00" fill="url(#bubble)" stroke="#128895" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e386" cx="864.64" cy="814.32" rx="3.84" ry="2.28" fill="white" opacity="0.72" transform="rotate(-27 864.64 814.32)" />
+      <circle id="cell-c387" cx="760.00" cy="850.00" r="17.00" fill="url(#bubble)" stroke="#128895" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e388" cx="755.24" cy="843.37" rx="5.44" ry="3.23" fill="white" opacity="0.72" transform="rotate(-27 755.24 843.37)" />
+      <path id="cell-p389" d="M773.18,852.56 A13.43,13.43 0 0 1 749.86,858.81" fill="none" stroke="#128895" stroke-width="1.6" />
+      <circle id="cell-c390" cx="937.00" cy="618.00" r="23.00" fill="url(#bubble)" stroke="#128895" stroke-width="1.61" opacity="1" />
+      <ellipse id="cell-e391" cx="930.56" cy="609.03" rx="7.36" ry="4.37" fill="white" opacity="0.72" transform="rotate(-27 930.56 609.03)" />
+      <path id="cell-p392" d="M954.84,621.47 A18.17,18.17 0 0 1 923.29,629.92" fill="none" stroke="#128895" stroke-width="1.84" />
+      <circle id="cell-c393" cx="486.00" cy="843.00" r="21.00" fill="url(#bubble)" stroke="#128895" stroke-width="1.47" opacity="1" />
+      <ellipse id="cell-e394" cx="480.12" cy="834.81" rx="6.72" ry="3.99" fill="white" opacity="0.72" transform="rotate(-27 480.12 834.81)" />
+      <path id="cell-p395" d="M502.29,846.17 A16.59,16.59 0 0 1 473.48,853.88" fill="none" stroke="#128895" stroke-width="1.68" />
+      <circle id="cell-c396" cx="469.00" cy="799.00" r="12.00" fill="url(#bubble)" stroke="#128895" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e397" cx="465.64" cy="794.32" rx="3.84" ry="2.28" fill="white" opacity="0.72" transform="rotate(-27 465.64 794.32)" />
+      <circle id="cell-c398" cx="245.00" cy="582.00" r="18.00" fill="url(#bubble)" stroke="#128895" stroke-width="1.26" opacity="1" />
+      <ellipse id="cell-e399" cx="239.96" cy="574.98" rx="5.76" ry="3.42" fill="white" opacity="0.72" transform="rotate(-27 239.96 574.98)" />
+      <path id="cell-p400" d="M258.96,584.71 A14.22,14.22 0 0 1 234.27,591.33" fill="none" stroke="#128895" stroke-width="1.6" />
+      <circle id="cell-c401" cx="256.00" cy="364.00" r="11.00" fill="url(#bubble)" stroke="#128895" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e402" cx="252.92" cy="359.71" rx="3.52" ry="2.09" fill="white" opacity="0.72" transform="rotate(-27 252.92 359.71)" />
+      <circle id="cell-c403" cx="717.00" cy="322.00" r="9.00" fill="url(#bubble)" stroke="#128895" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e404" cx="714.48" cy="318.49" rx="2.88" ry="1.71" fill="white" opacity="0.72" transform="rotate(-27 714.48 318.49)" />
+      <circle id="cell-c405" cx="771.00" cy="520.00" r="14.00" fill="url(#bubble)" stroke="#128895" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e406" cx="767.08" cy="514.54" rx="4.48" ry="2.66" fill="white" opacity="0.72" transform="rotate(-27 767.08 514.54)" />
+      <circle id="cell-c407" cx="854.00" cy="627.00" r="21.00" fill="url(#amber)" stroke="#D47637" stroke-width="1.47" opacity="1" />
+      <ellipse id="cell-e408" cx="848.12" cy="618.81" rx="6.72" ry="3.99" fill="white" opacity="0.72" transform="rotate(-27 848.12 618.81)" />
+      <path id="cell-p409" d="M870.29,630.17 A16.59,16.59 0 0 1 841.48,637.88" fill="none" stroke="#D47637" stroke-width="1.68" />
+      <circle id="cell-c410" cx="809.00" cy="597.00" r="13.00" fill="url(#amber)" stroke="#D47637" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e411" cx="805.36" cy="591.93" rx="4.16" ry="2.47" fill="white" opacity="0.72" transform="rotate(-27 805.36 591.93)" />
+      <circle id="cell-c412" cx="950.00" cy="467.00" r="16.00" fill="url(#amber)" stroke="#D47637" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e413" cx="945.52" cy="460.76" rx="5.12" ry="3.04" fill="white" opacity="0.72" transform="rotate(-27 945.52 460.76)" />
+      <path id="cell-p414" d="M962.41,469.41 A12.64,12.64 0 0 1 940.46,475.29" fill="none" stroke="#D47637" stroke-width="1.6" />
+      <circle id="cell-c415" cx="740.00" cy="799.00" r="12.00" fill="url(#amber)" stroke="#D47637" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e416" cx="736.64" cy="794.32" rx="3.84" ry="2.28" fill="white" opacity="0.72" transform="rotate(-27 736.64 794.32)" />
+      <circle id="cell-c417" cx="353.00" cy="374.00" r="12.00" fill="url(#amber)" stroke="#D47637" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e418" cx="349.64" cy="369.32" rx="3.84" ry="2.28" fill="white" opacity="0.72" transform="rotate(-27 349.64 369.32)" />
+      <circle id="cell-c419" cx="464.00" cy="315.00" r="14.00" fill="url(#amber)" stroke="#D47637" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e420" cx="460.08" cy="309.54" rx="4.48" ry="2.66" fill="white" opacity="0.72" transform="rotate(-27 460.08 309.54)" />
+      <circle id="cell-c421" cx="699.00" cy="870.00" r="24.00" fill="url(#amber)" stroke="#D47637" stroke-width="1.68" opacity="1" />
+      <ellipse id="cell-e422" cx="692.28" cy="860.64" rx="7.68" ry="4.56" fill="white" opacity="0.72" transform="rotate(-27 692.28 860.64)" />
+      <path id="cell-p423" d="M717.61,873.62 A18.96,18.96 0 0 1 684.69,882.44" fill="none" stroke="#D47637" stroke-width="1.92" />
+      <circle id="cell-c424" cx="328.00" cy="708.00" r="13.00" fill="url(#amber)" stroke="#D47637" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e425" cx="324.36" cy="702.93" rx="4.16" ry="2.47" fill="white" opacity="0.72" transform="rotate(-27 324.36 702.93)" />
+      <circle id="cell-c426" cx="520.00" cy="874.00" r="12.00" fill="url(#indigo)" stroke="#3C61A8" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e427" cx="516.64" cy="869.32" rx="3.84" ry="2.28" fill="white" opacity="0.72" transform="rotate(-27 516.64 869.32)" />
+      <circle id="cell-c428" cx="526.00" cy="834.00" r="7.00" fill="url(#indigo)" stroke="#3C61A8" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e429" cx="524.04" cy="831.27" rx="2.24" ry="1.33" fill="white" opacity="0.72" transform="rotate(-27 524.04 831.27)" />
+      <circle id="cell-c430" cx="743.00" cy="433.00" r="11.00" fill="url(#indigo)" stroke="#3C61A8" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e431" cx="739.92" cy="428.71" rx="3.52" ry="2.09" fill="white" opacity="0.72" transform="rotate(-27 739.92 428.71)" />
+      <circle id="cell-c432" cx="423.00" cy="216.00" r="9.00" fill="url(#indigo)" stroke="#3C61A8" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e433" cx="420.48" cy="212.49" rx="2.88" ry="1.71" fill="white" opacity="0.72" transform="rotate(-27 420.48 212.49)" />
+      <circle id="cell-c434" cx="225.00" cy="543.00" r="9.00" fill="url(#indigo)" stroke="#3C61A8" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e435" cx="222.48" cy="539.49" rx="2.88" ry="1.71" fill="white" opacity="0.72" transform="rotate(-27 222.48 539.49)" />
+      <circle id="cell-c436" cx="610.00" cy="888.00" r="12.00" fill="url(#indigo)" stroke="#3C61A8" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e437" cx="606.64" cy="883.32" rx="3.84" ry="2.28" fill="white" opacity="0.72" transform="rotate(-27 606.64 883.32)" />
+      <circle id="cell-c438" cx="797.00" cy="548.00" r="11.00" fill="url(#indigo)" stroke="#3C61A8" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e439" cx="793.92" cy="543.71" rx="3.52" ry="2.09" fill="white" opacity="0.72" transform="rotate(-27 793.92 543.71)" />
+      <circle id="cell-c440" cx="720.00" cy="358.00" r="7.00" fill="url(#indigo)" stroke="#3C61A8" stroke-width="1.2" opacity="1" />
+      <ellipse id="cell-e441" cx="718.04" cy="355.27" rx="2.24" ry="1.33" fill="white" opacity="0.72" transform="rotate(-27 718.04 355.27)" />
+    </g>
+    <g id="Free-ribosomes">
+      <circle id="cell-c442" cx="564.00" cy="833.00" r="3.29" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c443" cx="553.00" cy="839.00" r="4.47" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c444" cx="569.00" cy="844.00" r="4.45" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c445" cx="604.00" cy="849.00" r="3.34" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c446" cx="593.00" cy="855.00" r="4.42" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c447" cx="609.00" cy="860.00" r="4.13" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c448" cx="231.00" cy="483.00" r="3.87" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c449" cx="220.00" cy="489.00" r="4.26" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c450" cx="236.00" cy="494.00" r="4.77" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c451" cx="692.00" cy="786.00" r="3.31" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c452" cx="681.00" cy="792.00" r="3.78" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c453" cx="697.00" cy="797.00" r="3.39" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c454" cx="816.00" cy="511.00" r="4.09" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c455" cx="805.00" cy="517.00" r="4.97" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c456" cx="821.00" cy="522.00" r="3.96" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c457" cx="361.00" cy="744.00" r="4.21" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c458" cx="350.00" cy="750.00" r="3.61" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c459" cx="366.00" cy="755.00" r="4.93" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c460" cx="557.00" cy="885.00" r="4.49" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c461" cx="546.00" cy="891.00" r="4.36" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c462" cx="562.00" cy="896.00" r="3.77" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c463" cx="477.00" cy="299.00" r="3.70" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c464" cx="466.00" cy="305.00" r="4.21" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c465" cx="482.00" cy="310.00" r="3.59" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c466" cx="823.00" cy="666.00" r="3.90" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c467" cx="812.00" cy="672.00" r="3.73" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c468" cx="828.00" cy="677.00" r="3.35" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c469" cx="313.00" cy="384.00" r="4.73" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c470" cx="302.00" cy="390.00" r="4.97" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c471" cx="318.00" cy="395.00" r="4.62" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c472" cx="840.00" cy="557.00" r="4.31" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c473" cx="829.00" cy="563.00" r="3.47" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c474" cx="845.00" cy="568.00" r="4.99" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c475" cx="707.00" cy="828.00" r="3.90" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c476" cx="696.00" cy="834.00" r="5.08" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c477" cx="712.00" cy="839.00" r="4.39" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c478" cx="440.00" cy="802.00" r="4.84" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c479" cx="429.00" cy="808.00" r="4.51" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c480" cx="445.00" cy="813.00" r="3.28" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c481" cx="949.00" cy="588.00" r="4.25" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c482" cx="938.00" cy="594.00" r="4.36" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c483" cx="954.00" cy="599.00" r="4.60" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c484" cx="771.00" cy="568.00" r="4.34" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c485" cx="760.00" cy="574.00" r="3.73" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c486" cx="776.00" cy="579.00" r="3.29" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c487" cx="774.00" cy="860.00" r="4.23" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c488" cx="763.00" cy="866.00" r="4.10" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c489" cx="779.00" cy="871.00" r="5.10" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c490" cx="258.00" cy="619.00" r="5.00" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c491" cx="247.00" cy="625.00" r="4.15" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c492" cx="263.00" cy="630.00" r="4.31" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c493" cx="711.00" cy="197.00" r="4.94" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c494" cx="700.00" cy="203.00" r="4.73" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c495" cx="716.00" cy="208.00" r="3.89" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c496" cx="424.00" cy="336.00" r="4.77" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c497" cx="413.00" cy="342.00" r="3.38" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c498" cx="429.00" cy="347.00" r="4.64" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c499" cx="545.00" cy="312.00" r="4.49" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c500" cx="534.00" cy="318.00" r="3.96" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c501" cx="550.00" cy="323.00" r="4.29" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c502" cx="775.00" cy="210.00" r="3.56" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c503" cx="764.00" cy="216.00" r="3.62" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c504" cx="780.00" cy="221.00" r="3.92" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c505" cx="884.00" cy="656.00" r="3.74" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c506" cx="873.00" cy="662.00" r="3.98" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c507" cx="889.00" cy="667.00" r="4.97" fill="#1B5180" stroke="#D5FFFF" stroke-width="1.2" />
+      <circle id="cell-c508" cx="841.64" cy="610.44" r="3.07" fill="#7CD2D1" opacity="0.76" />
+      <circle id="cell-c509" cx="756.77" cy="851.36" r="2.82" fill="#4879B3" opacity="0.76" />
+      <circle id="cell-c510" cx="345.78" cy="457.51" r="2.39" fill="#4879B3" opacity="0.76" />
+      <circle id="cell-c511" cx="668.77" cy="840.03" r="4.22" fill="#4879B3" opacity="0.76" />
+      <circle id="cell-c512" cx="641.42" cy="885.60" r="4.31" fill="#FFFFFF" opacity="0.76" />
+      <circle id="cell-c513" cx="581.16" cy="299.73" r="4.97" fill="#5BB6C5" opacity="0.76" />
+      <circle id="cell-c514" cx="324.84" cy="430.46" r="5.06" fill="#7CD2D1" opacity="0.76" />
+      <circle id="cell-c515" cx="462.28" cy="825.12" r="4.75" fill="#7CD2D1" opacity="0.76" />
+      <circle id="cell-c516" cx="932.11" cy="568.32" r="4.19" fill="#FFFFFF" opacity="0.76" />
+      <circle id="cell-c517" cx="456.75" cy="775.91" r="2.08" fill="#FFFFFF" opacity="0.76" />
+      <circle id="cell-c518" cx="772.50" cy="861.17" r="4.97" fill="#7CD2D1" opacity="0.76" />
+      <circle id="cell-c519" cx="348.40" cy="713.10" r="4.21" fill="#7CD2D1" opacity="0.76" />
+      <circle id="cell-c520" cx="923.89" cy="581.48" r="4.37" fill="#5BB6C5" opacity="0.76" />
+      <circle id="cell-c521" cx="561.65" cy="791.31" r="3.70" fill="#4879B3" opacity="0.76" />
+      <circle id="cell-c522" cx="352.94" cy="507.09" r="2.85" fill="#5BB6C5" opacity="0.76" />
+      <circle id="cell-c523" cx="541.63" cy="847.33" r="2.11" fill="#4879B3" opacity="0.76" />
+      <circle id="cell-c524" cx="676.42" cy="246.90" r="3.45" fill="#4879B3" opacity="0.76" />
+      <circle id="cell-c525" cx="956.17" cy="549.08" r="3.86" fill="#7CD2D1" opacity="0.76" />
+      <circle id="cell-c526" cx="613.65" cy="810.98" r="1.94" fill="#7CD2D1" opacity="0.76" />
+      <circle id="cell-c527" cx="695.49" cy="834.01" r="2.17" fill="#7CD2D1" opacity="0.76" />
+      <circle id="cell-c528" cx="590.96" cy="806.17" r="2.55" fill="#4879B3" opacity="0.76" />
+      <circle id="cell-c529" cx="463.19" cy="851.80" r="3.95" fill="#5BB6C5" opacity="0.76" />
+      <circle id="cell-c530" cx="584.75" cy="841.15" r="3.64" fill="#FFFFFF" opacity="0.76" />
+      <circle id="cell-c531" cx="878.25" cy="456.61" r="3.43" fill="#5BB6C5" opacity="0.76" />
+      <circle id="cell-c532" cx="447.27" cy="234.52" r="2.66" fill="#4879B3" opacity="0.76" />
+      <circle id="cell-c533" cx="389.34" cy="741.08" r="2.89" fill="#5BB6C5" opacity="0.76" />
+      <circle id="cell-c534" cx="471.90" cy="260.50" r="3.54" fill="#5BB6C5" opacity="0.76" />
+      <circle id="cell-c535" cx="674.56" cy="800.34" r="1.77" fill="#FFFFFF" opacity="0.76" />
+      <circle id="cell-c536" cx="591.77" cy="812.35" r="4.01" fill="#FFFFFF" opacity="0.76" />
+      <circle id="cell-c537" cx="331.73" cy="544.69" r="3.70" fill="#5BB6C5" opacity="0.76" />
+      <circle id="cell-c538" cx="302.78" cy="696.98" r="2.38" fill="#7CD2D1" opacity="0.76" />
+      <circle id="cell-c539" cx="312.06" cy="518.53" r="4.82" fill="#5BB6C5" opacity="0.76" />
+      <circle id="cell-c540" cx="629.58" cy="284.73" r="5.09" fill="#5BB6C5" opacity="0.76" />
+      <circle id="cell-c541" cx="955.08" cy="590.61" r="3.28" fill="#FFFFFF" opacity="0.76" />
+      <circle id="cell-c542" cx="537.77" cy="288.48" r="1.99" fill="#5BB6C5" opacity="0.76" />
+      <circle id="cell-c543" cx="318.40" cy="439.34" r="4.45" fill="#FFFFFF" opacity="0.76" />
+      <circle id="cell-c544" cx="534.75" cy="830.23" r="5.10" fill="#FFFFFF" opacity="0.76" />
+      <circle id="cell-c545" cx="644.33" cy="255.19" r="3.55" fill="#4879B3" opacity="0.76" />
+      <circle id="cell-c546" cx="430.72" cy="371.98" r="4.96" fill="#4879B3" opacity="0.76" />
+      <circle id="cell-c547" cx="706.34" cy="841.69" r="3.61" fill="#FFFFFF" opacity="0.76" />
+      <circle id="cell-c548" cx="482.89" cy="851.36" r="4.48" fill="#4879B3" opacity="0.76" />
+      <circle id="cell-c549" cx="452.75" cy="235.76" r="1.84" fill="#5BB6C5" opacity="0.76" />
+      <circle id="cell-c550" cx="686.54" cy="224.98" r="4.49" fill="#7CD2D1" opacity="0.76" />
+      <circle id="cell-c551" cx="334.89" cy="483.17" r="4.05" fill="#5BB6C5" opacity="0.76" />
+      <circle id="cell-c552" cx="966.79" cy="570.07" r="4.80" fill="#5BB6C5" opacity="0.76" />
+      <circle id="cell-c553" cx="284.34" cy="392.26" r="2.22" fill="#7CD2D1" opacity="0.76" />
+      <circle id="cell-c554" cx="423.54" cy="718.21" r="2.15" fill="#5BB6C5" opacity="0.76" />
+      <circle id="cell-c555" cx="478.78" cy="760.24" r="4.73" fill="#7CD2D1" opacity="0.76" />
+      <circle id="cell-c556" cx="480.10" cy="809.19" r="3.76" fill="#4879B3" opacity="0.76" />
+      <circle id="cell-c557" cx="832.20" cy="616.16" r="3.78" fill="#FFFFFF" opacity="0.76" />
+      <circle id="cell-c558" cx="456.67" cy="824.14" r="4.39" fill="#5BB6C5" opacity="0.76" />
+      <circle id="cell-c559" cx="903.54" cy="456.35" r="4.03" fill="#7CD2D1" opacity="0.76" />
+      <circle id="cell-c560" cx="364.20" cy="370.20" r="4.20" fill="#FFFFFF" opacity="0.76" />
+      <circle id="cell-c561" cx="740.95" cy="856.85" r="2.52" fill="#5BB6C5" opacity="0.76" />
+      <circle id="cell-c562" cx="564.57" cy="259.91" r="3.89" fill="#4879B3" opacity="0.76" />
+      <circle id="cell-c563" cx="556.16" cy="898.73" r="2.04" fill="#7CD2D1" opacity="0.76" />
+      <circle id="cell-c564" cx="293.52" cy="626.45" r="3.09" fill="#4879B3" opacity="0.76" />
+      <circle id="cell-c565" cx="295.80" cy="412.11" r="3.19" fill="#4879B3" opacity="0.76" />
+      <circle id="cell-c566" cx="241.67" cy="545.89" r="4.87" fill="#5BB6C5" opacity="0.76" />
+      <circle id="cell-c567" cx="694.45" cy="887.19" r="4.78" fill="#7CD2D1" opacity="0.76" />
+      <circle id="cell-c568" cx="409.53" cy="848.18" r="2.96" fill="#FFFFFF" opacity="0.76" />
+    </g>
+  </g>
+  <g data-ai-layer="07  ·  Annotations">
+    <g id="key-mito">
+      <path id="cell-p569" d="M64,147 L253,147 L356,273" fill="none" stroke="#FFF" stroke-width="5.9" opacity="0.94" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p570" d="M64,147 L253,147 L356,273" fill="none" stroke="#143452" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+      <circle id="cell-c571" cx="356.00" cy="273.00" r="7.10" fill="#F17041" stroke="white" stroke-width="3" />
+      <text id="label-mito" x="62.00" y="103.00" font-family="PingFang SC" font-size="27" font-weight="bold" text-anchor="start" fill="#143452">线粒体</text>
+      <text id="caption-mito" x="62.00" y="128.00" font-family="Arial" font-size="19.5" font-weight="normal" text-anchor="start" fill="#45627D">Mitochondrion</text>
+    </g>
+    <g id="key-membrane">
+      <path id="cell-p572" d="M613,89 L613,136" fill="none" stroke="#FFF" stroke-width="5.9" opacity="0.94" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p573" d="M613,89 L613,136" fill="none" stroke="#143452" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+      <circle id="cell-c574" cx="613.00" cy="136.00" r="7.10" fill="#127A88" stroke="white" stroke-width="3" />
+      <text id="label-membrane" x="613.00" y="51.00" font-family="PingFang SC" font-size="27" font-weight="bold" text-anchor="middle" fill="#143452">细胞膜</text>
+      <text id="caption-membrane" x="613.00" y="76.00" font-family="Arial" font-size="19.5" font-weight="normal" text-anchor="middle" fill="#45627D">Cell membrane</text>
+    </g>
+    <g id="key-golgi">
+      <path id="cell-p575" d="M1131,147 L965,147 L858,300" fill="none" stroke="#FFF" stroke-width="5.9" opacity="0.94" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p576" d="M1131,147 L965,147 L858,300" fill="none" stroke="#143452" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+      <circle id="cell-c577" cx="858.00" cy="300.00" r="7.10" fill="#CD425E" stroke="white" stroke-width="3" />
+      <text id="label-golgi" x="1134.00" y="103.00" font-family="PingFang SC" font-size="27" font-weight="bold" text-anchor="end" fill="#143452">高尔基体</text>
+      <text id="caption-golgi" x="1134.00" y="128.00" font-family="Arial" font-size="19.5" font-weight="normal" text-anchor="end" fill="#45627D">Golgi apparatus</text>
+    </g>
+    <g id="key-nucleus">
+      <path id="cell-p578" d="M46,517 L387,517 L474,489" fill="none" stroke="#FFF" stroke-width="5.9" opacity="0.94" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p579" d="M46,517 L387,517 L474,489" fill="none" stroke="#143452" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+      <circle id="cell-c580" cx="474.00" cy="489.00" r="7.10" fill="#694CC4" stroke="white" stroke-width="3" />
+      <text id="label-nucleus" x="44.00" y="473.00" font-family="PingFang SC" font-size="27" font-weight="bold" text-anchor="start" fill="#143452">细胞核</text>
+      <text id="caption-nucleus" x="44.00" y="498.00" font-family="Arial" font-size="19.5" font-weight="normal" text-anchor="start" fill="#45627D">Nucleus</text>
+    </g>
+    <g id="key-lysosome">
+      <path id="cell-p581" d="M1154,551 L983,551 L917,538" fill="none" stroke="#FFF" stroke-width="5.9" opacity="0.94" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p582" d="M1154,551 L983,551 L917,538" fill="none" stroke="#143452" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+      <circle id="cell-c583" cx="917.00" cy="538.00" r="7.10" fill="#B44C9D" stroke="white" stroke-width="3" />
+      <text id="label-lysosome" x="1157.00" y="506.00" font-family="PingFang SC" font-size="27" font-weight="bold" text-anchor="end" fill="#143452">溶酶体</text>
+      <text id="caption-lysosome" x="1157.00" y="531.00" font-family="Arial" font-size="19.5" font-weight="normal" text-anchor="end" fill="#45627D">Lysosome</text>
+    </g>
+    <g id="key-er">
+      <path id="cell-p584" d="M66,944 L158,944 L248,727 L313,659" fill="none" stroke="#FFF" stroke-width="5.9" opacity="0.94" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p585" d="M66,944 L158,944 L248,727 L313,659" fill="none" stroke="#143452" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+      <circle id="cell-c586" cx="313.00" cy="659.00" r="7.10" fill="#1C7F9B" stroke="white" stroke-width="3" />
+      <text id="label-er" x="65.00" y="985.00" font-family="PingFang SC" font-size="27" font-weight="bold" text-anchor="start" fill="#143452">粗面内质网</text>
+      <text id="caption-er" x="65.00" y="1010.00" font-family="Arial" font-size="19.5" font-weight="normal" text-anchor="start" fill="#45627D">Rough ER</text>
+    </g>
+    <g id="key-ribosome">
+      <path id="cell-p587" d="M595,991 L595,876 L571,833" fill="none" stroke="#FFF" stroke-width="5.9" opacity="0.94" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p588" d="M595,991 L595,876 L571,833" fill="none" stroke="#143452" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+      <circle id="cell-c589" cx="571.00" cy="833.00" r="7.10" fill="#164E78" stroke="white" stroke-width="3" />
+      <text id="label-ribosome" x="595.00" y="1034.00" font-family="PingFang SC" font-size="27" font-weight="bold" text-anchor="middle" fill="#143452">核糖体</text>
+      <text id="caption-ribosome" x="595.00" y="1059.00" font-family="Arial" font-size="19.5" font-weight="normal" text-anchor="middle" fill="#45627D">Ribosome</text>
+    </g>
+    <g id="key-vesicle">
+      <path id="cell-p590" d="M1132,944 L956,944 L887,751" fill="none" stroke="#FFF" stroke-width="5.9" opacity="0.94" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="cell-p591" d="M1132,944 L956,944 L887,751" fill="none" stroke="#143452" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+      <circle id="cell-c592" cx="887.00" cy="751.00" r="7.10" fill="#00847B" stroke="white" stroke-width="3" />
+      <text id="label-vesicle" x="1133.00" y="985.00" font-family="PingFang SC" font-size="27" font-weight="bold" text-anchor="end" fill="#143452">囊泡</text>
+      <text id="caption-vesicle" x="1133.00" y="1010.00" font-family="Arial" font-size="19.5" font-weight="normal" text-anchor="end" fill="#45627D">Vesicle</text>
+    </g>
+  </g>
+</svg>
